@@ -73,7 +73,6 @@ Use `--policy strict-options` with a separate output path to repeat the reasonin
 
 ## Citation
 
-Truc Nguyen Thi Le and Phuoc Nguyen T. H. *Answer Reliability Beyond Vote Counts in Multi-Agent Debate*. Manuscript.
 
 ## License
 
