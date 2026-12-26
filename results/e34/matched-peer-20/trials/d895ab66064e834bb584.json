@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "d895ab66064e834bb584",
+    "block": "b3fedc9f0d03e57d",
+    "question": "strategyqa:strategyqa_39",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the invention of reliable long-distance communication methods such as telephones or radios.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1110381496,
+        "prompt_tokens": 116,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: Yes\nREASONING: Modern telecommunications make it possible to speak to someone 100 miles away.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1546131343,
+        "prompt_tokens": 85,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nThe speed of sound is approximately 768 miles per hour, which means that sound waves can travel 100 miles in approximately 0.13 hours, allowing for a conversation to take place.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1821121245,
+        "prompt_tokens": 106,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the widespread use of communication technologies that could transmit messages over 100 miles.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 197977689,
+        "prompt_tokens": 148,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: Gauss lived in the 18th and 19th centuries, long before modern telecommunications, but the question is about his ability to speak, not the means of communication.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2116131940,
+        "prompt_tokens": 117,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nThe question does not provide any information about Carl Friedrich Gauss's ability to speak or any physical limitations that would prevent him from communicating with someone 100 miles away.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1895003035,
+        "prompt_tokens": 138,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the invention of reliable long-distance communication methods such as telephones or radios.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 50107391,
+        "prompt_tokens": 148,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: Sound waves can travel 100 miles under the right conditions, such as using a megaphone or a powerful speaker system.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 552691147,
+        "prompt_tokens": 117,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nReasoning: The speed of sound is approximately 768 miles per hour, which is sufficient to cover a 100-mile distance in about 0.13 hours, allowing for a conversation.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 33922397,
+        "prompt_tokens": 138,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

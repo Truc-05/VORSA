@@ -1,0 +1,261 @@
+{
+  "trial": {
+    "arm": "debate",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "342c215ab64ad0766cc0",
+    "block": "ac8561299c295a02",
+    "question": "bbh:bbh_date_understanding_49",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nReasoning: To find the date yesterday, we need to subtract one day from the golden wedding anniversary date, which is January 2, 2008.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2084525903,
+        "prompt_tokens": 176,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: (B) 01/01/2008\nREASONING: Jane and John married on Jan 2, 1958, making their golden wedding anniversary 50 years later, which is January 2, 2008. Yesterday would be January 1, 2008.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1865318857,
+        "prompt_tokens": 154,
+        "completion_tokens": 62,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Jane and John's golden wedding anniversary is 50 years after their marriage date of Jan 2, 1958, which would be Jan 2, 2008. Yesterday would be Jan 1, 2008.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2025127580,
+        "prompt_tokens": 206,
+        "completion_tokens": 63,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "C\nREASONING: The correct answer can be found by calculating the number of years between the marriage date (Jan 2, 1958) and the current date, and then subtracting one day from the current date to find the date of the golden wedding anniversary.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1832187221,
+        "prompt_tokens": 209,
+        "completion_tokens": 57,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Golden wedding anniversary means 50 years, so it would be on Jan 2, 2008, and yesterday would be Jan 1, 2008.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1179009871,
+        "prompt_tokens": 188,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: D\nREASONING: Jane and John's golden wedding anniversary is celebrated after 25 years of marriage, which would be in 1983. Yesterday would be February 2, 2008 (2008 - 25 = 1983, then add 25 years to January 2, 1958 to get February 2, 2008). Yesterday from February 2, 2008 is January 2, 2008.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 26411,
+        "prompt_tokens": 239,
+        "completion_tokens": 115,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 427999857,
+        "prompt_tokens": 208,
+        "completion_tokens": 2,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Golden wedding anniversary means 50 years, so 1958 + 50 = 2008, and yesterday would be 02/02/2008.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1168196374,
+        "prompt_tokens": 186,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: D\nREASONING: Jane and John's golden wedding anniversary is typically celebrated 25 years after their marriage date. They married on Jan 2, 1958, so their anniversary would be Jan 2, 2003. Yesterday would be Dec 31, 2003, which corresponds to 12/31/2007 in the given options.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1910872515,
+        "prompt_tokens": 238,
+        "completion_tokens": 90,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The correct answer is A because the correct calculation is from January 2, 1958, to December 31, 2007, which is 49 years and 11 months.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1272831668,
+        "prompt_tokens": 208,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Jane and John married on Jan 2, 1958, and today is their golden wedding anniversary, which is 50 years later, making it January 2, 2008. Yesterday would be January 1, 2008.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 445902548,
+        "prompt_tokens": 186,
+        "completion_tokens": 58,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: D\nREASONING: Jane and John's golden wedding anniversary is 50 years after their marriage date of Jan 2, 1958. Today is therefore Jan 2, 2008. Yesterday's date would be Jan 1, 2008.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1635520095,
+        "prompt_tokens": 238,
+        "completion_tokens": 65,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nREASONING: I previously chose option A, but now I notice that the correct calculation should be: 2008 - 1958 = 50 years, and 1958 + 50 = 2008, so the correct date is 01/01/2008, not 12/31/2007.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 437780509,
+        "prompt_tokens": 208,
+        "completion_tokens": 70,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Their golden wedding anniversary is 50 years after January 2, 1958, which is January 2, 2008. Yesterday would be January 1, 2008.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1624700831,
+        "prompt_tokens": 186,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: D\nREASONING: Jane and John's golden wedding anniversary is on their 50th wedding anniversary, which occurred on Jan 2, 2008. Therefore, yesterday's date would be Jan 1, 2008.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 997738312,
+        "prompt_tokens": 238,
+        "completion_tokens": 57,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

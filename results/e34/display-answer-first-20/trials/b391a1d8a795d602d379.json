@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:copied",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "copied",
+    "display_answer": "A",
+    "id": "b391a1d8a795d602d379",
+    "block": "d5fb2b4e7125d0ac",
+    "question": "synthetic:reports-00027",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "27:6",
+      "27:4"
+    ],
+    [
+      "27:2",
+      "27:1"
+    ],
+    [
+      "27:5",
+      "27:3"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Both reports estimate outcome A, and given their high reliability, A is the best guess.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1212745138,
+        "prompt_tokens": 158,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 incorrectly estimates outcome A, which happens with probability 0.25. Report 01 correctly estimates outcome A, which happens with probability 0.75. Given the evidence, the likelihood of Report 02's incorrect report is higher than Report 01's correct report, thus suggesting that outcome A is more likely.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1779518157,
+        "prompt_tokens": 185,
+        "completion_tokens": 82,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: The reports are equally likely to be correct for both outcomes, and since the reports are independent, we can't rule out either outcome based on the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 726415481,
+        "prompt_tokens": 179,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The new report (Report 06) estimates outcome A, contradicting the previous answer.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1345952772,
+        "prompt_tokens": 204,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 and Report 02 both estimate outcome A, and since they are from the same source, they likely describe the same observation. Given that each distinct report is correct with probability 0.75, and both reports are estimating A, it is more likely that the actual outcome is A, as both reports supporting A strengthens the probability of A being correct.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 816844942,
+        "prompt_tokens": 231,
+        "completion_tokens": 86,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "B\nReasoning: The evidence is tied, and given that the reports are equally likely and each distinct report is correct with probability 0.75, I should default to the less likely outcome, which is B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 904362289,
+        "prompt_tokens": 225,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

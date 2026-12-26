@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "shared:masked",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "dd0a79e36a215c557a0a",
+    "block": "1c2d0cbc9e8d6234",
+    "question": "synthetic:reports-00010",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "10:3",
+      "10:4"
+    ],
+    [
+      "10:3",
+      "10:4"
+    ],
+    [
+      "10:3",
+      "10:4"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and since they are independent and correct with high probability, B is the most likely outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2080790182,
+        "prompt_tokens": 154,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Despite both reports estimating outcome B, the fact that they are from the same source and describe the same observation suggests a higher likelihood that the outcome is A, given the initial equal likelihood and the correctness probability of 0.75 for each report.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2093988790,
+        "prompt_tokens": 186,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: Since the reports are tied and equally likely to be correct, and each report is correct with probability 0.75, I'm inclined to choose outcome A, as it is the default choice in this scenario.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 971384363,
+        "prompt_tokens": 182,
+        "completion_tokens": 48,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, which aligns with the previous answer.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1633867259,
+        "prompt_tokens": 188,
+        "completion_tokens": 22,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Given that both reports 03 and 04 indicate outcome B, and assuming independence and equal likelihood initially, the higher number of reports for B (two vs. none for A) leans towards B being the correct outcome. However, without more definitive evidence, the initial equal likelihood still makes A a plausible choice, but the reports strongly favor B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 928361294,
+        "prompt_tokens": 220,
+        "completion_tokens": 81,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "B\nReasoning: The two reports are independent and both estimate outcome B, which is more than the 50% probability required for outcome B to be the correct answer.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 818664357,
+        "prompt_tokens": 216,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Given the evidence and the probabilities, the most likely outcome is B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1088319989,
+        "prompt_tokens": 188,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Although both reports suggest outcome B, the fact that the reports are independent and initially equally likely suggests a slight bias towards outcome A, as the reports are consistent but not overwhelmingly in favor of B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 332269729,
+        "prompt_tokens": 220,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: The evidence is not conclusive, but since both reports estimate outcome B, and the reports are independent conditional on the outcome, it's more likely that the true outcome is B, given the equal likelihood of A and B initially.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1192733035,
+        "prompt_tokens": 216,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

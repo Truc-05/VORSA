@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "shared:masked",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "669ee3a617a018c53e79",
+    "block": "3ec1dd7d9a5f3e52",
+    "question": "synthetic:reports-00001",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "1:2",
+      "1:3"
+    ],
+    [
+      "1:2",
+      "1:3"
+    ],
+    [
+      "1:2",
+      "1:3"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since the reports are independent conditional on the outcome, and each distinct report is correct with probability 0.75, we should assign a higher weight to the report that is more likely to be correct if it's from the same source. Given that Report 02 is from the same source as Report 02, which estimates outcome A, we should lean towards outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 8892192,
+        "prompt_tokens": 182,
+        "completion_tokens": 81,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) that each report is correct, and since Report 02 estimates outcome A, it is more likely that A is the correct outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 252548545,
+        "prompt_tokens": 155,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 is more specific in estimating outcome A, which suggests that outcome A is more likely given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 889640133,
+        "prompt_tokens": 185,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: Report 03 estimates outcome B, and since the reports are independent conditional on the outcome, we can't ignore this new information.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2003702705,
+        "prompt_tokens": 216,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given that each report is correct with probability 0.75 and reports are independent, the higher probability favors the outcome estimated by the majority of reports.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 497094574,
+        "prompt_tokens": 189,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 correctly identified outcome A with probability 0.75, while Report 03 correctly identified outcome B with probability 0.75. Since the reports are independent, the probability that both reports are correct given that outcome A is true is \\(0.75 \\times 0.75 = 0.5625\\). Similarly, the probability that both reports are correct given that outcome B is true is also \\(0.75 \\times 0.75 = 0.5625\\). However, the probability that both reports are correct given that outcome A is true is higher than the probability that both reports are correct given that outcome B is true. This suggests that outcome A is more likely, leading to the conclusion that outcome A is the one that occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1528548946,
+        "prompt_tokens": 219,
+        "completion_tokens": 178,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since Report 02 estimates outcome A with higher probability (0.75) than Report 03 estimates outcome B (0.75), and the reports are independent, it's more likely that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1370727962,
+        "prompt_tokens": 216,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given the new evidence, the probability of Report 03 being correct (estimating outcome B) is higher than Report 02's probability of being correct (estimating outcome A).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 98315668,
+        "prompt_tokens": 189,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 indicates outcome A, and Report 03 indicates outcome B. Since the outcomes are equally likely initially, and each report is correct with a probability of 0.75, the fact that we have two reports one for A and one for B suggests that A is more likely given the current evidence. The reports from the same source would be consistent, and since we have one report for A and one for B, it leans towards A as the most probable outcome based on the given information.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 184182003,
+        "prompt_tokens": 219,
+        "completion_tokens": 113,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

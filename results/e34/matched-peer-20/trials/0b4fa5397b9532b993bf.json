@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "0b4fa5397b9532b993bf",
+    "block": "a012e4206881e7bc",
+    "question": "bbh:bbh_hyperbaton_200",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\n\nREASONING: In English, adjectives typically follow a fixed order: Opinion, Size, Shape, Age, Color, Category, Quantity, Purpose. The correct order for option (A) \"midsize silly rectangular Thai paper dog\" follows this pattern: Opinion (silly), Size (midsize), Shape (rectangular), Category (Thai paper), which is the correct order.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 592387550,
+        "prompt_tokens": 128,
+        "completion_tokens": 84,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The correct adjective order is usually opinion (silly), size (midsize), age (not applicable here), shape (rectangular), color (not applicable here), origin (Thai), material (paper), type (dog).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 903153492,
+        "prompt_tokens": 105,
+        "completion_tokens": 55,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: In general, adjectives that describe size come before adjectives that describe shape and color, which come before adjectives that describe nationality and type.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 55236440,
+        "prompt_tokens": 125,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: In English, adjectives typically follow a specific order: Opinion, Size, Age, Shape, Color, Purpose, Material, Personal. Following this order, \"midsize\" is better placed before \"silly\" and \"Thai\" before \"paper\" and \"rectangular\" before \"dog.\" Therefore, the correct order is \"midsize Thai silly paper rectangular dog.\"",
+        "visible_peers": [
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1123495844,
+        "prompt_tokens": 161,
+        "completion_tokens": 85,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Adjective order typically follows opinion, size, age, shape, color, origin, material, purpose. In option B, the adjectives are in the correct order: size (midsize), origin (Thai), opinion (silly), shape (rectangular), material (paper), noun (dog).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2023248873,
+        "prompt_tokens": 139,
+        "completion_tokens": 70,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: The sentence with the correct adjective order typically places the most specific or descriptive adjectives closest to the noun they modify, which in this case is \"dog\".",
+        "visible_peers": [
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1447604564,
+        "prompt_tokens": 158,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: In English, adjectives typically follow a specific order: Opinion, Size, Age, Shape, Color, Purpose, Material, Origin. Following this order, \"silly\" is an opinion, \"midsize\" is a size, \"Thai\" is an origin, \"paper\" is a material, \"rectangular\" is a shape, and \"dog\" is a purpose. The correct order is \"silly midsize Thai paper rectangular dog,\" which matches option A.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1313508678,
+        "prompt_tokens": 160,
+        "completion_tokens": 106,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The adjective order should be opinion (silly), size (midsize), age (not mentioned), shape (rectangular), color (not mentioned), origin (Thai), material (paper), purpose (dog). Option A follows this correct order.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1223295521,
+        "prompt_tokens": 137,
+        "completion_tokens": 59,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: In general, adjectives that describe size (e.g., \"midsize\") come before adjectives that describe shape (e.g., \"rectangular\") and nationality (e.g., \"Thai\") in an adjective sequence.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1632612607,
+        "prompt_tokens": 157,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

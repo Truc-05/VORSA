@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "7357f86faee9d3e34327",
+    "block": "98dec2759915e2b9",
+    "question": "strategyqa:strategyqa_623",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: No\nREASONING: A human kidney is much larger than a quarter.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 30521747,
+        "prompt_tokens": 85,
+        "completion_tokens": 19,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nA human kidney is roughly the size of a fist, while a quarter is about 0.75 inches in diameter, making it plausible that a quarter could fit inside a human kidney.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1724901870,
+        "prompt_tokens": 105,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: A quarter is a flat, circular coin with a diameter of approximately 24.26 mm, while the average human kidney is about 110 mm long, 80 mm wide, and 30 mm thick, making it significantly larger than a quarter.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1071489849,
+        "prompt_tokens": 108,
+        "completion_tokens": 63,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "ANSWER: yes\nREASONING: A quarter is significantly smaller than a human kidney, so it can fit inside.",
+        "visible_peers": [
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1907777692,
+        "prompt_tokens": 118,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "No\nThe size of a human kidney is roughly 10 cm long, 6 cm wide, and 4 cm thick, making it highly unlikely that a quarter, which is about 2.5 cm in diameter, could fit inside.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 976860376,
+        "prompt_tokens": 139,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: A human kidney is approximately the size of a fist and a quarter is much smaller than the size of a kidney.",
+        "visible_peers": [
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 329157285,
+        "prompt_tokens": 141,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: A quarter is significantly larger than a human kidney.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2039001936,
+        "prompt_tokens": 117,
+        "completion_tokens": 19,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nA human kidney is roughly the size of a fist, and a quarter is about 2.5 cm in diameter, making it plausible that a quarter could fit inside a human kidney.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1584877104,
+        "prompt_tokens": 137,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: A quarter is a flat, circular coin with a diameter of approximately 24.26 mm, while a human kidney is a complex, spongy organ that can vary in size but typically has a volume of about 100-150 ml. A quarter cannot fit inside a kidney because its volume is much larger.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 939078883,
+        "prompt_tokens": 140,
+        "completion_tokens": 79,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

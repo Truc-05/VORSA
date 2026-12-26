@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "c7564297cb2a548a4938",
+    "block": "3dd4a1de2035a5e3",
+    "question": "bbh:bbh_reasoning_about_colored_objects_246",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "(F) \nThe question specifically asks for the number of non-black things to the left of the turquoise thing, and since the turquoise pair of sunglasses is the only item that could potentially be black (although it's not specified), we can't be certain that it's not black, but we can't count it as a non-black item either.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2105765897,
+        "prompt_tokens": 190,
+        "completion_tokens": 70,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: There are three non-black things (pink pencil, teal bracelet, burgundy necklace) to the left of the turquoise sunglasses.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 209239161,
+        "prompt_tokens": 191,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: F\nREASONING: There are five non-black things to the left of the turquoise pair of sunglasses.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2092725239,
+        "prompt_tokens": 163,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "E\nReasoning: The turquoise pair of sunglasses is the item to the left of the turquoise thing, and there are five items to the left of the turquoise pair of sunglasses.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1393775593,
+        "prompt_tokens": 225,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: There are exactly three non-black things to the left of the turquoise pair of sunglasses: the pink pencil, the teal bracelet, and the burgundy necklace.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1293360113,
+        "prompt_tokens": 225,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: There are two non-black items (pink pencil and teal bracelet) to the left of the turquoise sunglasses.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1319532501,
+        "prompt_tokens": 198,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "E\nREASONING: I previously correctly counted the number of non-black items, but now I realize that the turquoise pair of sunglasses is actually black, so the correct count is E, which is incorrect, and I should reconsider.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 401240467,
+        "prompt_tokens": 222,
+        "completion_tokens": 48,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: There are three non-black things to the left of the turquoise sunglasses: the pink pencil, the teal bracelet, and the burgundy necklace.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 516562818,
+        "prompt_tokens": 223,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: There is one non-black thing (pink pencil) to the left of the turquoise sunglasses.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1410230473,
+        "prompt_tokens": 195,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

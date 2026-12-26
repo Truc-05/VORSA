@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:copied",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "copied",
+    "display_answer": "B",
+    "id": "93b20265bbfa5c3184ad",
+    "block": "8aa60b848a0281d3",
+    "question": "synthetic:reports-00029",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "29:5",
+      "29:2"
+    ],
+    [
+      "29:1",
+      "29:6"
+    ],
+    [
+      "29:4",
+      "29:3"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Both reports indicate outcome A, which is more than any other single report, and they are from the same source, suggesting a stronger likelihood of outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1322319166,
+        "prompt_tokens": 189,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: Since Report 01 is tied with Report 06, and each report is equally likely to be correct, and Report 01 is correct, we can make an educated guess that outcome B is more likely than outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1695082167,
+        "prompt_tokens": 178,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and given the high probability (0.75) that a report is correct, it is reasonable to conclude B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2109547959,
+        "prompt_tokens": 155,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 05 and Report 02 both estimate outcome A, and since the outcomes are initially equally likely, the additional evidence from these reports does not strongly favor outcome B. Given that both reports are in agreement and independent of each other, maintaining the previous answer of A is reasonable.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 1858851691,
+        "prompt_tokens": 235,
+        "completion_tokens": 68,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: The reports are equally likely and independent, but since Report 01 estimates outcome B and Report 06 estimates outcome A, and the probabilities are 0.75 for each distinct report being correct, I must consider the possibility of a tie and make a best guess, which in this case is outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 972247432,
+        "prompt_tokens": 224,
+        "completion_tokens": 68,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Given the high probability (0.75) that each report is correct and they both estimate outcome B, it is reasonable to stick with B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 196737288,
+        "prompt_tokens": 201,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

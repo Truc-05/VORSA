@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:copied",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "copied",
+    "display_answer": "B",
+    "id": "b6da55bee6ee93480385",
+    "block": "32657a4a37b06e6f",
+    "question": "synthetic:reports-00035",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "35:1",
+      "35:5"
+    ],
+    [
+      "35:4",
+      "35:6"
+    ],
+    [
+      "35:3",
+      "35:2"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: The initial probabilities are equal, and since each report is correct with probability 0.75, the reports from different sources provide independent evidence that tips the balance in favor of outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 137254838,
+        "prompt_tokens": 179,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Report 06 is the second report to estimate outcome B, while Report 04 only supports outcome A. Given that each report is correct with probability 0.75, the second report to support a particular outcome is more indicative of that outcome. Therefore, the evidence strongly supports outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1321261511,
+        "prompt_tokens": 185,
+        "completion_tokens": 71,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and since they are correct with high probability, B is the best guess.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1490770839,
+        "prompt_tokens": 158,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The majority of reports (4 out of 7) estimate outcome A, making it the more likely outcome given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 846664467,
+        "prompt_tokens": 225,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 04 is more specific and directly states outcome A, while Report 06 suggests outcome B. Given that each report is correct with a probability of 0.75, and assuming the reports are independent, the probability that Report 04 is correct is higher (0.75) than the probability that Report 06 is correct (0.75). Therefore, based on the more specific and direct indication from Report 04, the most likely outcome is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 909580954,
+        "prompt_tokens": 231,
+        "completion_tokens": 111,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The evidence is tied between A and B, but given the high probability of correct reports (0.75), it leans slightly towards A as a best guess.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 797626168,
+        "prompt_tokens": 204,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

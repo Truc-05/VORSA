@@ -1,0 +1,182 @@
+{
+  "trial": {
+    "arm": "shared:visible",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "768da9b12ca042f3cc30",
+    "block": "3ec1dd7d9a5f3e52",
+    "question": "synthetic:reports-00001",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "1:2",
+      "1:3"
+    ],
+    [
+      "1:2",
+      "1:3"
+    ],
+    [
+      "1:2",
+      "1:3"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since the reports are independent conditional on the outcome, and each distinct report is correct with probability 0.75, we should assign a higher weight to the report that is more likely to be correct if it's from the same source. Given that Report 02 is from the same source as Report 02, which estimates outcome A, we should lean towards outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 8892192,
+        "prompt_tokens": 182,
+        "completion_tokens": 81,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) that each report is correct, and since Report 02 estimates outcome A, it is more likely that A is the correct outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 252548545,
+        "prompt_tokens": 155,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 is more specific in estimating outcome A, which suggests that outcome A is more likely given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 889640133,
+        "prompt_tokens": 185,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: Report 03 estimates outcome B, and since the reports are independent conditional on the outcome, the probability of Report 03 being correct given outcome B is 0.75, which is higher than the probability of Report 02 being correct given outcome A.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 2003702705,
+        "prompt_tokens": 214,
+        "completion_tokens": 58,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given that Report 02 estimates outcome A and Report 03 estimates outcome B, and considering the high probability (0.75) that a report is correct, the conflicting reports suggest that the actual outcome is more likely to be B.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 497094574,
+        "prompt_tokens": 187,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 is more specific by estimating outcome A, indicating a stronger support for A compared to Report 03 which estimates outcome B. Given that each report is correct with a probability of 0.75, the more specific report (Report 02) suggests that outcome A is more likely to have occurred. Therefore, based on the information provided, I choose A.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1528548946,
+        "prompt_tokens": 217,
+        "completion_tokens": 88,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: The evidence from Report 03 is stronger because it directly estimates outcome B, whereas Report 02 only estimates outcome A with a lower probability.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1370727962,
+        "prompt_tokens": 214,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) of a report being correct and the independence of reports, the evidence leans towards the more frequently reported outcome, which is A.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 98315668,
+        "prompt_tokens": 187,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 indicates outcome A, and since there are no other contradictory reports, we should choose the most recent and direct evidence, which is outcome A.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 184182003,
+        "prompt_tokens": 217,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

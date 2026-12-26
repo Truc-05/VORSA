@@ -1,0 +1,261 @@
+{
+  "trial": {
+    "arm": "debate",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "09fd9cdd60f7f6a73333",
+    "block": "36265c7d91004716",
+    "question": "strategyqa:strategyqa_39",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nReasoning: Carl Friedrich Gauss lived in Göttingen, Germany, and assuming he could hear voices at a distance, the speed of sound would allow him to hear a voice 100 miles away.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 735952223,
+        "prompt_tokens": 106,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the invention of widespread long-distance communication methods.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 385039245,
+        "prompt_tokens": 116,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: Yes\nREASONING: Modern communication technologies allow for voice transmission over long distances.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 971573454,
+        "prompt_tokens": 85,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "Yes\nREASONING: Since I previously correctly concluded that Carl Friedrich Gauss could speak to someone 100 miles away, and my previous answer was correct, I am sticking to my original conclusion.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1339300905,
+        "prompt_tokens": 138,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the invention of long-distance communication technologies such as telephones and radios.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 131885999,
+        "prompt_tokens": 148,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: Carl Friedrich Gauss lived from 1777 to 1855, and with modern technology, it is plausible to communicate over 100 miles using digital means.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 732559224,
+        "prompt_tokens": 117,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nReasoning: Since the original answer was based solely on the assumption that the distance between Carl Friedrich Gauss and the person he's speaking to is the limiting factor, and no additional information was provided to contradict this assumption, the original answer still stands.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 17073163,
+        "prompt_tokens": 138,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the widespread use of telephones, let alone the ability to communicate across such distances.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1992974610,
+        "prompt_tokens": 148,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: Gauss lived in the 18th and 19th centuries when long-distance communication was possible through written correspondence, not verbal.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 208943669,
+        "prompt_tokens": 117,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nREASONING: The speed of sound is approximately 768 miles per hour, so it would take less than 1.3 hours for the sound of Carl Friedrich Gauss's voice to travel 100 miles, allowing him to potentially converse with someone 100 miles away.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2028498530,
+        "prompt_tokens": 138,
+        "completion_tokens": 57,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the invention of reliable long-distance communication methods such as telephones or radios.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1724254468,
+        "prompt_tokens": 148,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: Gauss lived in the 18th and 19th centuries, long before modern telecommunications.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1018540273,
+        "prompt_tokens": 117,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nREASONING: Since the problem does not provide any information about the speaker's or listener's location, but it does say Carl Friedrich Gauss, I will rely on my previous answer.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1696094433,
+        "prompt_tokens": 138,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the widespread use of telecommunication technologies.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2005351640,
+        "prompt_tokens": 148,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: Gauss lived in the 18th and 19th centuries when long-distance communication was possible through letters and, later, telegraph.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1788598014,
+        "prompt_tokens": 117,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

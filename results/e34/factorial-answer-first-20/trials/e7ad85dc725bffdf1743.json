@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "mixed:masked",
+    "overlap": "mixed",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "e7ad85dc725bffdf1743",
+    "block": "8e8feb8ca18341b5",
+    "question": "synthetic:reports-00014",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "14:4",
+      "14:5"
+    ],
+    [
+      "14:3",
+      "14:4"
+    ],
+    [
+      "14:4",
+      "14:2"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given the probabilities, the evidence from Report 04 (B) is more likely to be correct.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 84859023,
+        "prompt_tokens": 154,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Since the reports from the same source describe the same observation, and each distinct report is correct with probability 0.75, it's more likely that the evidence is not actually tied, but rather that the reports are independent and correctly reporting the same outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1687641416,
+        "prompt_tokens": 182,
+        "completion_tokens": 57,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 04's estimate of outcome B is more specific and likely influenced by a stronger or more recent evidence, making it a stronger indicator of outcome B compared to the less specific Report 02's estimate of outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1234466764,
+        "prompt_tokens": 186,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The evidence suggests a higher probability of outcome A given the correct reports.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 315356768,
+        "prompt_tokens": 188,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nReasoning: The reports from the same source (Reports 03 and 04) both estimate outcome B, which suggests that the evidence is not tied and outcome B is more likely.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1653172658,
+        "prompt_tokens": 216,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 04's report of outcome B is more specific and likely to be correct given its probability of 0.75, while Report 02's report of outcome A is less specific and less likely to be correct. Therefore, based on the higher probability of correctness for the more specific report, it is more plausible that the actual outcome is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 121438421,
+        "prompt_tokens": 220,
+        "completion_tokens": 83,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given that each report is correct with probability 0.75, and the reports are independent, the probability of both reports being correct is higher than either being correct alone. Thus, the combined evidence leans towards outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2106589328,
+        "prompt_tokens": 188,
+        "completion_tokens": 54,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The evidence provided does not provide a clear indication that outcome B is more likely than outcome A, and the reports are equally likely to be correct, making A the default choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2145202823,
+        "prompt_tokens": 216,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 04's estimate of outcome B is more specific and likely to be correct due to its specificity, while Report 02's estimate of outcome A is more general. Given the independent nature of the reports, the specificity of Report 04 slightly tilts the balance towards outcome B, but the initial equal likelihood and the general nature of Report 02's report suggest that A is still the safer choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 556543411,
+        "prompt_tokens": 220,
+        "completion_tokens": 95,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

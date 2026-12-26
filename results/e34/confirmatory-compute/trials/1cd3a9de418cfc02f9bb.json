@@ -1,0 +1,155 @@
+{
+  "trial": {
+    "arm": "independent",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": true,
+    "id": "1cd3a9de418cfc02f9bb",
+    "block": "1324f26df0b532f4",
+    "question": "gsm8k:gsm8k_1293",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "gsm8k",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "250000.0",
+        "correct": false,
+        "raw_text": "250000\nThe company produces 5000 bars per day and sells them for $2 per bar, so in 14 days it produces 5000 * 14 = 70000 bars, and then multiplies this by the selling price to get the total revenue.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 888698260,
+        "prompt_tokens": 141,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "28000.0",
+        "correct": false,
+        "raw_text": "ANSWER: 28000\nREASONING: The company produces 5000 bars per day and sells them for $2 each, so in two weeks (14 days), it produces 5000 * 14 = 70000 bars. At $2 per bar, the total revenue is 70000 * 2 = $140000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 711534005,
+        "prompt_tokens": 119,
+        "completion_tokens": 71,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "<answer>\n200000\n<one sentence>\nThe company produces 5000 bars per day and sells them at $2 each. In two weeks (14 days), they produce 5000 bars/day * 14 days = 70000 bars. Selling each bar for $2 results in a total revenue of 70000 bars * $2/bar = $140000. However, the question asks for the amount received from selling all produced bars, which is $2/bar * 14 days * 5000 bars/day = $140000, but since they sell all bars produced, it's $2/bar * 70000 bars = $140000. The correct interpretation is the total sales from selling all produced bars, which is $2/bar * 70000 bars = $140000 for the first 14 days, but since the question asks for two weeks, it's $2/bar * 14 days * 5000 bars/day = $140000. Correctly, it's $2/bar * ",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1752069785,
+        "prompt_tokens": 151,
+        "completion_tokens": 256,
+        "stop_reason": "length"
+      }
+    ],
+    [
+      {
+        "bucket": "50000.0",
+        "correct": false,
+        "raw_text": "50000\nThe company produces 5000 bars per day, and since there are 7 days in a week, it produces 5000 * 7 = 35000 bars per week. For two weeks, it produces 35000 * 2 = 70000 bars, and selling each bar for $2 results in a total revenue of 70000 * 2 = 140000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 585981463,
+        "prompt_tokens": 141,
+        "completion_tokens": 83,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "28000.0",
+        "correct": false,
+        "raw_text": "ANSWER: 28000\nREASONING: The company produces 5000 bars a day and sells them for $2 each, so in two weeks (14 days), it produces 5000 x 14 = 70000 bars. At $2 per bar, it earns 70000 x 2 = $140000. However, the question asks for the money received from selling bars produced in two weeks, not the total production. Therefore, the total earnings in two weeks are 70000 bars x $2/bar = $140000. But since we are asked for the money received from selling produced bars, we must consider the total production over two weeks, which is 70000 bars x $2/bar = $140000. \n\nANSWER: 140000\nREASONING: The calculation correctly considers the total earnings from selling the produced bars over two weeks.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 559947730,
+        "prompt_tokens": 119,
+        "completion_tokens": 179,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "<answer>\n200000\n<one sentence>\nThe company produces and sells 5000 bars per day at $2 per bar, so in two weeks (14 days), they will receive 5000 bars/day * $2/bar * 14 days = $200000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 948969075,
+        "prompt_tokens": 151,
+        "completion_tokens": 71,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "62500.0",
+        "correct": false,
+        "raw_text": "62500\nThe company produces 5000 bars per day and sells them for $2 each, so the total revenue per day is 5000 * 2 = 10000, and the total revenue for two weeks (14 days) is 10000 * 14 = 140000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1693710297,
+        "prompt_tokens": 141,
+        "completion_tokens": 62,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "140000.0",
+        "correct": true,
+        "raw_text": "ANSWER: 140000\nREASONING: The company produces 5000 bars per day, sells them for $2 each, and there are 14 days in two weeks, so 5000 bars/day * $2/bar * 14 days = $140,000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 19551017,
+        "prompt_tokens": 119,
+        "completion_tokens": 58,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "<answer>\n420000\n<one sentence> The company produces and sells 5000 bars/day * $2/bar = $10,000/day. Over two weeks (14 days), they receive $10,000/day * 14 days = $140,000. However, since the question asks for the amount received for selling produced chocolate bars, and not the profit, the daily sales amount is the correct answer, which is $10,000/day, leading to $10,000/day * 14 days = $140,000. The mistake is in interpreting the question, and the correct daily sales amount is $10,000, which is the amount received for selling produced chocolate bars during two weeks.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1835808340,
+        "prompt_tokens": 151,
+        "completion_tokens": 177,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

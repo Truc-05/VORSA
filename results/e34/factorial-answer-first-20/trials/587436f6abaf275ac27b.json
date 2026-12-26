@@ -1,0 +1,182 @@
+{
+  "trial": {
+    "arm": "mixed:visible",
+    "overlap": "mixed",
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "587436f6abaf275ac27b",
+    "block": "a8fa4e3a51270d19",
+    "question": "synthetic:reports-00011",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "11:3",
+      "11:5"
+    ],
+    [
+      "11:6",
+      "11:3"
+    ],
+    [
+      "11:3",
+      "11:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Since both reports from the same source estimate outcome A, and each report is correct with a probability of 0.75, it is more likely that both reports are correct, further supporting outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1620362240,
+        "prompt_tokens": 189,
+        "completion_tokens": 51,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Given the probabilities, B is favored despite conflicting reports.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1986171999,
+        "prompt_tokens": 155,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: Since the reports are equally likely and each distinct report is correct with probability 0.75, and both reports estimate outcome A, the probability of outcome A given the evidence is at least 0.75, making it the more likely choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1785221239,
+        "prompt_tokens": 178,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Both reports independently estimate outcome A, and since each report is correct with a probability of 0.75, having two reports supporting A strengthens the likelihood of A being the correct outcome.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1071016473,
+        "prompt_tokens": 221,
+        "completion_tokens": 48,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Given the higher probability of a report being correct (0.75), the evidence leans towards outcome B.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1182423261,
+        "prompt_tokens": 187,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: Since both reports estimate outcome A and are independent conditional on the outcome, and each report is correct with probability 0.75, the probability of outcome A given the reports is higher than outcome B.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 857230878,
+        "prompt_tokens": 210,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 03 and Report 05 both estimate outcome A, and since the outcomes are initially equally likely, having both reports supporting A increases the confidence in A being the correct outcome.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1457729983,
+        "prompt_tokens": 221,
+        "completion_tokens": 48,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Given the higher probability of a report being correct (0.75), the conflicting reports suggest a reevaluation towards the more likely outcome, A.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1584845196,
+        "prompt_tokens": 187,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: Since both reports estimate outcome A and are equally likely, and given that each distinct report is correct with a probability of 0.75, the probability of both reports being correct is 0.75 * 0.75 = 0.5625, which is higher than the probability of either report being correct (0.75), indicating that outcome A is more likely.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 2119306427,
+        "prompt_tokens": 210,
+        "completion_tokens": 83,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

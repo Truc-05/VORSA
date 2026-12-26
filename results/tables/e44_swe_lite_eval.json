@@ -1,0 +1,554 @@
+{
+  "split": "eval",
+  "index_sha256": "7a21f37b8bc179c7db5beeb14e88ac538ba283455c776e6b2535bbfb6e3551b4",
+  "protocol": {
+    "seed": 2026,
+    "sample_per_repository": 12,
+    "depth": 5,
+    "import_bm25_seeds": 5,
+    "rrf_depth": 20,
+    "rrf_offset": 20
+  },
+  "overall": {
+    "sampled_issues": 12,
+    "eligible_issues": 12,
+    "metrics": {
+      "bm25": {
+        "hit_at_5": 8,
+        "hit_at_1": 4,
+        "macro_recall_at_5": 0.6666666666666666
+      },
+      "symbols": {
+        "hit_at_5": 10,
+        "hit_at_1": 8,
+        "macro_recall_at_5": 0.8333333333333334
+      },
+      "imports": {
+        "hit_at_5": 0,
+        "hit_at_1": 0,
+        "macro_recall_at_5": 0.0
+      },
+      "rrf": {
+        "hit_at_5": 9,
+        "hit_at_1": 2,
+        "macro_recall_at_5": 0.75
+      }
+    },
+    "rrf_rescued_vs_bm25": [
+      "scikit-learn__scikit-learn-10508"
+    ],
+    "rrf_harmed_vs_bm25": [],
+    "symbol_or_import_rescue_in_union": [
+      "scikit-learn__scikit-learn-25747",
+      "scikit-learn__scikit-learn-10508"
+    ],
+    "excluded_issues": []
+  },
+  "by_repository": {
+    "scikit-learn/scikit-learn": {
+      "sampled_issues": 12,
+      "eligible_issues": 12,
+      "metrics": {
+        "bm25": {
+          "hit_at_5": 8,
+          "hit_at_1": 4,
+          "macro_recall_at_5": 0.6666666666666666
+        },
+        "symbols": {
+          "hit_at_5": 10,
+          "hit_at_1": 8,
+          "macro_recall_at_5": 0.8333333333333334
+        },
+        "imports": {
+          "hit_at_5": 0,
+          "hit_at_1": 0,
+          "macro_recall_at_5": 0.0
+        },
+        "rrf": {
+          "hit_at_5": 9,
+          "hit_at_1": 2,
+          "macro_recall_at_5": 0.75
+        }
+      },
+      "rrf_rescued_vs_bm25": [
+        "scikit-learn__scikit-learn-10508"
+      ],
+      "rrf_harmed_vs_bm25": [],
+      "symbol_or_import_rescue_in_union": [
+        "scikit-learn__scikit-learn-25747",
+        "scikit-learn__scikit-learn-10508"
+      ],
+      "excluded_issues": []
+    }
+  },
+  "cases": [
+    {
+      "issue": "scikit-learn__scikit-learn-11040",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "96a02f3934952d486589dddd3f00b40d5a5ab5f2",
+      "inventory_size": 231,
+      "gold": [
+        "sklearn/neighbors/base.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/neighbors/lof.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/neighbors/base.py",
+          "sklearn/neighbors/unsupervised.py",
+          "sklearn/cluster/mean_shift_.py"
+        ],
+        "symbols": [
+          "sklearn/neighbors/base.py",
+          "sklearn/neighbors/nearest_centroid.py",
+          "sklearn/neighbors/unsupervised.py",
+          "sklearn/linear_model/stochastic_gradient.py",
+          "sklearn/datasets/samples_generator.py"
+        ],
+        "imports": [
+          "sklearn/neighbors/__init__.py",
+          "sklearn/base.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/utils/validation.py",
+          "sklearn/neighbors/graph.py"
+        ],
+        "rrf": [
+          "sklearn/utils/validation.py",
+          "sklearn/neighbors/base.py",
+          "sklearn/neighbors/unsupervised.py",
+          "sklearn/neighbors/graph.py",
+          "sklearn/linear_model/stochastic_gradient.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-11281",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "4143356c3c51831300789e4fdf795d83716dbab6",
+      "inventory_size": 232,
+      "gold": [
+        "sklearn/mixture/base.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/pipeline.py",
+          "sklearn/preprocessing/data.py",
+          "sklearn/cluster/spectral.py",
+          "sklearn/linear_model/ridge.py"
+        ],
+        "symbols": [
+          "sklearn/cluster/k_means_.py",
+          "sklearn/linear_model/base.py",
+          "sklearn/model_selection/_search.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/externals/funcsigs.py"
+        ],
+        "imports": [
+          "sklearn/base.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/utils/validation.py",
+          "sklearn/externals/joblib/__init__.py",
+          "sklearn/externals/__init__.py"
+        ],
+        "rrf": [
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/linear_model/stochastic_gradient.py",
+          "sklearn/cluster/k_means_.py",
+          "sklearn/linear_model/base.py",
+          "sklearn/pipeline.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-25500",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "4db04923a754b6a2defa1b172f55d492b85d165e",
+      "inventory_size": 254,
+      "gold": [
+        "sklearn/isotonic.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/calibration.py",
+          "sklearn/utils/_testing.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/utils/_show_versions.py"
+        ],
+        "symbols": [
+          "sklearn/calibration.py",
+          "sklearn/linear_model/_stochastic_gradient.py",
+          "sklearn/model_selection/_validation.py",
+          "sklearn/pipeline.py",
+          "sklearn/utils/parallel.py"
+        ],
+        "imports": [
+          "sklearn/__init__.py",
+          "sklearn/utils/fixes.py",
+          "sklearn/utils/validation.py",
+          "sklearn/utils/multiclass.py",
+          "sklearn/base.py"
+        ],
+        "rrf": [
+          "sklearn/model_selection/_validation.py",
+          "sklearn/pipeline.py",
+          "sklearn/calibration.py",
+          "sklearn/__init__.py",
+          "sklearn/utils/estimator_checks.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-12471",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "02dc9ed680e7f53f1b0d410dcdd37341c7958eb1",
+      "inventory_size": 265,
+      "gold": [
+        "sklearn/preprocessing/_encoders.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/preprocessing/_encoders.py",
+          "sklearn/utils/_show_versions.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/preprocessing/label.py",
+          "sklearn/utils/testing.py"
+        ],
+        "symbols": [
+          "sklearn/preprocessing/_encoders.py",
+          "sklearn/preprocessing/label.py",
+          "sklearn/utils/_show_versions.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/utils/testing.py"
+        ],
+        "imports": [
+          "sklearn/__init__.py",
+          "sklearn/_build_utils/__init__.py",
+          "sklearn/base.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/preprocessing/__init__.py"
+        ],
+        "rrf": [
+          "sklearn/utils/validation.py",
+          "sklearn/preprocessing/_encoders.py",
+          "sklearn/utils/_show_versions.py",
+          "sklearn/preprocessing/label.py",
+          "sklearn/utils/estimator_checks.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-14894",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "fdbaa58acbead5a254f2e6d597dc1ab3b947f4c6",
+      "inventory_size": 235,
+      "gold": [
+        "sklearn/svm/base.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/svm/base.py",
+          "sklearn/svm/classes.py",
+          "sklearn/kernel_approximation.py",
+          "sklearn/linear_model/ridge.py",
+          "sklearn/utils/estimator_checks.py"
+        ],
+        "symbols": [
+          "sklearn/svm/base.py",
+          "sklearn/datasets/openml.py",
+          "sklearn/utils/_show_versions.py",
+          "sklearn/utils/validation.py",
+          "sklearn/utils/estimator_checks.py"
+        ],
+        "imports": [
+          "sklearn/base.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/utils/validation.py",
+          "sklearn/utils/extmath.py",
+          "sklearn/svm/__init__.py"
+        ],
+        "rrf": [
+          "sklearn/svm/base.py",
+          "sklearn/metrics/pairwise.py",
+          "sklearn/utils/validation.py",
+          "sklearn/svm/classes.py",
+          "sklearn/utils/estimator_checks.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-13496",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "3aefc834dce72e850bff48689bea3c7dff5f3fad",
+      "inventory_size": 266,
+      "gold": [
+        "sklearn/ensemble/iforest.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/ensemble/forest.py",
+          "sklearn/ensemble/bagging.py",
+          "sklearn/ensemble/gradient_boosting.py",
+          "sklearn/ensemble/iforest.py",
+          "sklearn/linear_model/passive_aggressive.py"
+        ],
+        "symbols": [
+          "sklearn/ensemble/forest.py",
+          "sklearn/ensemble/base.py",
+          "sklearn/ensemble/bagging.py",
+          "sklearn/ensemble/iforest.py",
+          "sklearn/ensemble/voting_classifier.py"
+        ],
+        "imports": [
+          "sklearn/base.py",
+          "sklearn/ensemble/__init__.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/utils/validation.py",
+          "sklearn/tree/__init__.py"
+        ],
+        "rrf": [
+          "sklearn/linear_model/stochastic_gradient.py",
+          "sklearn/ensemble/forest.py",
+          "sklearn/ensemble/bagging.py",
+          "sklearn/ensemble/base.py",
+          "sklearn/ensemble/iforest.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-25747",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "2c867b8f822eb7a684f0d5c4359e4426e1c9cfe0",
+      "inventory_size": 254,
+      "gold": [
+        "sklearn/utils/_set_output.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/utils/_testing.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/utils/validation.py",
+          "sklearn/datasets/_openml.py",
+          "sklearn/base.py"
+        ],
+        "symbols": [
+          "sklearn/utils/_set_output.py",
+          "sklearn/pipeline.py",
+          "sklearn/compose/_column_transformer.py",
+          "sklearn/utils/validation.py",
+          "sklearn/externals/_arff.py"
+        ],
+        "imports": [
+          "sklearn/__init__.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/utils/fixes.py",
+          "sklearn/utils/discovery.py",
+          "sklearn/utils/multiclass.py"
+        ],
+        "rrf": [
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/compose/_column_transformer.py",
+          "sklearn/utils/validation.py",
+          "sklearn/pipeline.py",
+          "sklearn/datasets/_openml.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-15512",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "b8a4da8baa1137f173e7035f104067c7d2ffde22",
+      "inventory_size": 232,
+      "gold": [
+        "sklearn/cluster/_affinity_propagation.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/cluster/_affinity_propagation.py",
+          "sklearn/cluster/_k_means.py",
+          "sklearn/linear_model/_least_angle.py",
+          "sklearn/datasets/_openml.py",
+          "sklearn/cluster/_mean_shift.py"
+        ],
+        "symbols": [
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/cluster/_affinity_propagation.py",
+          "sklearn/exceptions.py",
+          "sklearn/mixture/_base.py",
+          "sklearn/utils/__init__.py"
+        ],
+        "imports": [
+          "sklearn/utils/__init__.py",
+          "sklearn/base.py",
+          "sklearn/exceptions.py",
+          "sklearn/cluster/__init__.py",
+          "sklearn/utils/validation.py"
+        ],
+        "rrf": [
+          "sklearn/utils/__init__.py",
+          "sklearn/cluster/_spectral.py",
+          "sklearn/cluster/_affinity_propagation.py",
+          "sklearn/exceptions.py",
+          "sklearn/cluster/_k_means.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-13779",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "b34751b7ed02b2cfcc36037fb729d4360480a299",
+      "inventory_size": 226,
+      "gold": [
+        "sklearn/ensemble/voting.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/ensemble/voting.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/linear_model/ridge.py",
+          "sklearn/ensemble/forest.py",
+          "sklearn/linear_model/stochastic_gradient.py"
+        ],
+        "symbols": [
+          "sklearn/ensemble/voting.py",
+          "sklearn/ensemble/forest.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/datasets/base.py",
+          "sklearn/ensemble/base.py"
+        ],
+        "imports": [
+          "sklearn/base.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/preprocessing/__init__.py",
+          "sklearn/utils/_joblib.py",
+          "sklearn/utils/validation.py"
+        ],
+        "rrf": [
+          "sklearn/base.py",
+          "sklearn/linear_model/base.py",
+          "sklearn/ensemble/voting.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/ensemble/forest.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-10508",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "c753b77ac49e72ebc0fe5e3c2369fe628f975017",
+      "inventory_size": 228,
+      "gold": [
+        "sklearn/preprocessing/label.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/utils/testing.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/preprocessing/data.py",
+          "sklearn/externals/joblib/memory.py",
+          "sklearn/utils/__init__.py"
+        ],
+        "symbols": [
+          "sklearn/preprocessing/label.py",
+          "sklearn/externals/joblib/memory.py",
+          "sklearn/preprocessing/imputation.py",
+          "sklearn/preprocessing/data.py",
+          "sklearn/utils/estimator_checks.py"
+        ],
+        "imports": [
+          "sklearn/base.py",
+          "sklearn/externals/joblib/__init__.py",
+          "sklearn/externals/__init__.py",
+          "sklearn/datasets/__init__.py",
+          "sklearn/datasets/mldata.py"
+        ],
+        "rrf": [
+          "sklearn/preprocessing/label.py",
+          "sklearn/externals/joblib/memory.py",
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/preprocessing/data.py",
+          "sklearn/base.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-14983",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "06632c0d185128a53c57ccc73b25b6408e90bb89",
+      "inventory_size": 233,
+      "gold": [
+        "sklearn/model_selection/_split.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/utils/_show_versions.py",
+          "sklearn/model_selection/_split.py",
+          "sklearn/utils/testing.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/model_selection/_search.py"
+        ],
+        "symbols": [
+          "sklearn/model_selection/_split.py",
+          "sklearn/utils/_show_versions.py",
+          "sklearn/utils/testing.py",
+          "sklearn/model_selection/__init__.py",
+          "sklearn/externals/_scipy_linalg.py"
+        ],
+        "imports": [
+          "sklearn/__init__.py",
+          "sklearn/base.py",
+          "sklearn/model_selection/_validation.py",
+          "sklearn/utils/fixes.py",
+          "sklearn/utils/validation.py"
+        ],
+        "rrf": [
+          "sklearn/model_selection/__init__.py",
+          "sklearn/model_selection/_split.py",
+          "sklearn/utils/_show_versions.py",
+          "sklearn/utils/testing.py",
+          "sklearn/__init__.py"
+        ]
+      }
+    },
+    {
+      "issue": "scikit-learn__scikit-learn-15535",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "70b0ddea992c01df1a41588fa9e2d130fb6b13f8",
+      "inventory_size": 233,
+      "gold": [
+        "sklearn/metrics/cluster/_supervised.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sklearn/utils/estimator_checks.py",
+          "sklearn/metrics/cluster/_supervised.py",
+          "sklearn/metrics/_scorer.py",
+          "sklearn/utils/__init__.py",
+          "sklearn/feature_selection/_mutual_info.py"
+        ],
+        "symbols": [
+          "sklearn/metrics/cluster/_supervised.py",
+          "sklearn/feature_selection/_mutual_info.py",
+          "sklearn/utils/random.py",
+          "sklearn/random_projection.py",
+          "sklearn/model_selection/_validation.py"
+        ],
+        "imports": [
+          "sklearn/utils/validation.py",
+          "sklearn/metrics/cluster/__init__.py",
+          "sklearn/utils/fixes.py",
+          "sklearn/base.py",
+          "sklearn/model_selection/_validation.py"
+        ],
+        "rrf": [
+          "sklearn/utils/validation.py",
+          "sklearn/utils/_testing.py",
+          "sklearn/metrics/cluster/_supervised.py",
+          "sklearn/feature_selection/_mutual_info.py",
+          "sklearn/utils/fixes.py"
+        ]
+      }
+    }
+  ]
+}

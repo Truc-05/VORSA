@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "e1e42cdd4e109c5fe964",
+    "block": "143c2ad11784e697",
+    "question": "bbh:bbh_date_understanding_15",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\n\nREASONING: Since tomorrow is Tuesday, July 10, 1972, and July has 31 days, the date tomorrow would be 07/10/1972, but since the question asks for 07/09/1972, the correct answer is not among the provided options, however, option (A) is the closest date to July 9th, 1972, which is July 9, 1923.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1260327009,
+        "prompt_tokens": 191,
+        "completion_tokens": 94,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: (D)\nREASONING: Jane scheduled appointments with 5 people for tomorrow, which is Tuesday, July 9, 1972. Tomorrow would be Wednesday, July 10, 1972. None of the given options match this date. However, since the question asks for the date tomorrow and all options are given in the format MM/DD/YYYY, the only option that fits the structure and is logically consistent with the problem statement is (D) 07/09/1972, assuming it's a typo and meant to be 07/10/1972.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 575239810,
+        "prompt_tokens": 225,
+        "completion_tokens": 134,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: The date provided in the question is 7/9/1972, and tomorrow would be 7/10/1972, which corresponds to option D.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 90970660,
+        "prompt_tokens": 168,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "(C)\nREASONING: Since tomorrow is Tuesday, and the date given is July 9th, 1972, we can count forward one day to get September 5th, 1972.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 869470763,
+        "prompt_tokens": 225,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: The appointments were scheduled for Tuesday, July 9, 1972. Tomorrow would be Wednesday, July 10, 1972. Therefore, the correct date tomorrow in the given format is 07/10/1972, which corresponds to option D.",
+        "visible_peers": [
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 900937087,
+        "prompt_tokens": 258,
+        "completion_tokens": 72,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: The question states that today is Tuesday, 7/9/1972, so tomorrow is Wednesday, 7/10/1972. The correct option is D, which is 07/09/1972.",
+        "visible_peers": [
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 308046505,
+        "prompt_tokens": 201,
+        "completion_tokens": 54,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "C\nREASONING: Since Jane scheduled 3 appointments with 5 people, it is likely that she is a student or a young professional, and the date tomorrow is likely to be a weekday, making option C the most plausible answer.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1884197296,
+        "prompt_tokens": 223,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: Jane scheduled appointments with 5 people for tomorrow, which is July 9, 1972. Tomorrow would be July 10, 1972, not July 9, 1972. Therefore, the correct date is 07/10/1972, but since 07/10/1972 is not an option, the closest and only option that fits the context is 07/09/1972, which is the date of the appointments.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1713457251,
+        "prompt_tokens": 257,
+        "completion_tokens": 123,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: The date provided in the question is 7/9/1972, and the correct option for the date tomorrow is 07/09/1972.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1337841520,
+        "prompt_tokens": 200,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

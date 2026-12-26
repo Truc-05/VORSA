@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "9b9ed56c91b6bcef451d",
+    "block": "b3fedc9f0d03e57d",
+    "question": "strategyqa:strategyqa_39",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the invention of reliable long-distance communication methods such as telephones or radios.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1110381496,
+        "prompt_tokens": 116,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: Yes\nREASONING: Modern telecommunications make it possible to speak to someone 100 miles away.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1546131343,
+        "prompt_tokens": 85,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nThe speed of sound is approximately 768 miles per hour, which means that sound waves can travel 100 miles in approximately 0.13 hours, allowing for a conversation to take place.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1821121245,
+        "prompt_tokens": 106,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the widespread use of telecommunications.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 197977689,
+        "prompt_tokens": 150,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: Gauss lived in the 18th and 19th centuries, long before modern telecommunications.",
+        "visible_peers": [
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2116131940,
+        "prompt_tokens": 118,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "No.\n\nReasoning: The speed of sound is approximately 768 miles per hour, which means that the sound of a person's voice would not be audible 100 miles away, making it impossible for Carl Friedrich Gauss to speak to someone 100 miles away.",
+        "visible_peers": [
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1895003035,
+        "prompt_tokens": 139,
+        "completion_tokens": 53,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Carl Friedrich Gauss lived in the 18th and 19th centuries, long before the invention of reliable long-distance communication methods such as telephones or radios.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 50107391,
+        "prompt_tokens": 148,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: In Carl Friedrich Gauss's time, voice communication over long distances was not possible; however, the question is about the theoretical possibility, not historical fact.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 552691147,
+        "prompt_tokens": 117,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nREASONING: Since the question doesn't specify the medium of communication, and assuming a typical conversation requires both parties to be able to hear each other, the distance of 100 miles does not inherently prevent a conversation from occurring.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 33922397,
+        "prompt_tokens": 138,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

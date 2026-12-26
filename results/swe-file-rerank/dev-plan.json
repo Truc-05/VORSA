@@ -1,0 +1,890 @@
+{
+  "schema": 1,
+  "dataset_sha256": "7a21f37b8bc179c7db5beeb14e88ac538ba283455c776e6b2535bbfb6e3551b4",
+  "model": "qwen2.5:3b-instruct",
+  "settings": {
+    "temperature": 0.3,
+    "max_tokens": 72,
+    "num_ctx": 4096
+  },
+  "shortlist": "symbols_top5",
+  "issue_character_cap": 3200,
+  "source_context": "pre-fix_static",
+  "ranking": "observed_first_then_retrieval",
+  "pier_training": "reasoning_archive",
+  "retrieval_protocol": {
+    "seed": 2026,
+    "sample_per_repository": 12,
+    "depth": 5,
+    "import_bm25_seeds": 5,
+    "rrf_depth": 20,
+    "rrf_offset": 20
+  },
+  "split": "dev",
+  "window_seconds": 0,
+  "cases": [
+    {
+      "id": "f91df33fce40db8aebe7",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/backends/backend_pdf.py",
+        "S02": "lib/matplotlib/axes/_base.py",
+        "S03": "lib/matplotlib/cbook/__init__.py",
+        "S04": "lib/matplotlib/figure.py",
+        "S05": "lib/matplotlib/animation.py"
+      },
+      "file_issue": "[Bug]: Text label with empty line causes a \"TypeError: cannot unpack non-iterable NoneType object\" in PostScript backend\n### Bug summary\n\nWhen saving a figure with the PostScript backend, a\r\n> TypeError: cannot unpack non-iterable NoneType object\r\n\r\nhappens if the figure contains a multi-line text label with an empty line (see example).\n\n### Code for reproduction\n\n```python\nfrom matplotlib.figure import Figure\r\n\r\nfigure = Figure()\r\nax = figure.add_subplot(111)\r\n# ax.set_title('\\nLower title')  # this would cause an error as well\r\nax.annotate(text='\\nLower label', xy=(0, 0))\r\nfigure.savefig('figure.eps')\n```\n\n\n### Actual outcome\n\n$ ./venv/Scripts/python save_ps.py\r\nTraceback (most recent call last):\r\n  File \"C:\\temp\\matplotlib_save_ps\\save_ps.py\", line 7, in <module>\r\n    figure.savefig('figure.eps')\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\figure.py\", line 3272, in savefig\r\n    self.canvas.print_figure(fname, **kwargs)\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\backend_bases.py\", line 2338, in print_figure\r\n    result = print_method(\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\backend_bases.py\", line 2204, in <lambda>\r\n    print_method = functools.wraps(meth)(lambda *args, **kwargs: meth(\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\_api\\deprecation.py\", line 410, in wrapper\r\n    return func(*inner_args, **inner_kwargs)\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\backends\\backend_ps.py\", line 869, in _print_ps\r\n    printer(fmt, outfile, dpi=dpi, dsc_comments=dsc_comments,\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\backends\\backend_ps.py\", line 927, in _print_figure\r\n    self.figure.draw(renderer)\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\artist.py\", line 74, in draw_wrapper\r\n    result = draw(artist, renderer, *args, **kwargs)\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\artist.py\", line 51, in draw_wrapper\r\n    return draw(artist, renderer)\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\figure.py\", line 3069, in draw\r\n    mimage._draw_list_compositing_images(\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\image.py\", line 131, in _draw_list_compositing_images\r\n    a.draw(renderer)\r\n  File \"C:\\temp\\matplo\n[... omitted ...]\n(self, *args, **kwargs)\r\n  File \"C:\\temp\\matplotlib_save_ps\\venv\\lib\\site-packages\\matplotlib\\backends\\backend_ps.py\", line 673, in draw_text\r\n    for ps_name, xs_names in stream:\r\nTypeError: cannot unpack non-iterable NoneType object\r\n\n\n### Expected outcome\n\nThe figure can be saved as `figure.eps` without error.\n\n### Additional information\n\n- seems to happen if a text label or title contains a linebreak with an empty line\r\n- works without error for other backends such as PNG, PDF, SVG, Qt\r\n- works with matplotlib<=3.5.3\r\n- adding `if curr_stream:` before line 669 of `backend_ps.py` seems to fix the bug \n\n### Operating system\n\nWindows\n\n### Matplotlib Version\n\n3.6.0\n\n### Matplotlib Backend\n\n_No response_\n\n### Python version\n\n3.9.13\n\n### Jupyter version\n\n_No response_\n\n### Installation\n\npip\n",
+      "views": {
+        "metrics": [
+          "S01: pdf, draw, object, name, stream, image, backend, add, backends, canvas, figure, file, images, lib, matplotlib, png",
+          "S02: set, add, artist, args, call, contains, draw, image, images, line, title, wrapper, figure, lib, list, matplotlib",
+          "S03: call, file, contains, name, print, set, add, artist, backend, empty, kwargs, lib, list, lower, matplotlib, method",
+          "S04: set, add, dpi, draw, figure, artist, subplot, renderer, canvas, contains, lib, list, matplotlib, py, savefig, text",
+          "S05: draw, args, file, image, saved, artist, func, lib, list, matplotlib, name, post, py, save, saving, temp"
+        ],
+        "logs": [
+          "S01: 2432 for ft_object, start_x, kerns_or_chars in singlebyte_chunks: | 2433 ft_name = self.file.fontName(ft_object.fname) | 2434 self.file.output(ft_name, fontsize, Op.selectfont) | 2748  | 2749 def savefig(self, figure=None, **kwargs): | 2750 \"\"\"",
+          "S02: 239  | 240 def __call__(self, *args, data=None, **kwargs): | 241 self.axes._process_unit_info(kwargs=kwargs) | 1498 def images(self): | 1499 return self.ArtistList(self, 'images', 'add_image', | 1500 valid_types=mimage.AxesImage)",
+          "S03: 38 alternative=\"matplotlib.MatplotlibDeprecationWarning\")( | 39 property(lambda self: _api.deprecation.MatplotlibDeprecationWarning)) | 40 mplDeprecation = _api.deprecated( | 42 alternative=\"matplotlib.MatplotlibDeprecationWarning\")( | 43 property(lambda self: _api.deprecation.MatplotlibDeprecationWarning)) | 44 ",
+          "S04: 29 from matplotlib.backend_bases import ( | 30 DrawEvent, FigureCanvasBase, NonGuiException, MouseButton, _get_renderer) | 31 import matplotlib._api as _api | 3274  | 3275 self.canvas.print_figure(fname, **kwargs) | 3276 ",
+          "S05: 221 @contextlib.contextmanager | 222 def saving(self, fig, outfile, dpi, *args, **kwargs): | 223 \"\"\" | 228 # This particular sequence is what contextlib.contextmanager wants | 229 self.setup(fig, outfile, dpi, *args, **kwargs) | 230 try:"
+        ],
+        "traces": [
+          "S01: matplotlib.backend_bases.FigureCanvasBase, matplotlib.backends._backend_pdf_ps, matplotlib.backend_bases.FigureManagerBase, matplotlib.backend_bases.RendererBase, matplotlib.backends.backend_mixed.MixedModeRenderer",
+          "S02: matplotlib._api, matplotlib.artist, matplotlib.cbook._OrderedSet, matplotlib.image, matplotlib.text",
+          "S03: matplotlib._api, matplotlib.artist, matplotlib.artist.Artist, matplotlib, matplotlib._c_internal_utils",
+          "S04: matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases.DrawEvent, matplotlib.backend_bases.NonGuiException, matplotlib.backend_bases._get_renderer, matplotlib.backend_bases",
+          "S05: matplotlib._api, matplotlib, matplotlib._animation_data, matplotlib._animation_data.DISPLAY_TEMPLATE, matplotlib._animation_data.INCLUDED_FRAMES"
+        ]
+      }
+    },
+    {
+      "id": "a914ee4d53dc77d7b8e5",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/pyplot.py",
+        "S02": "lib/matplotlib/__init__.py",
+        "S03": "lib/matplotlib/backend_bases.py",
+        "S04": "lib/matplotlib/sphinxext/plot_directive.py",
+        "S05": "lib/matplotlib/figure.py"
+      },
+      "file_issue": "[Bug]: Unable to pickle figure with aligned labels\n### Bug summary\r\n\r\n Unable to pickle figure after calling `align_labels()`\r\n\r\n### Code for reproduction\r\n\r\n```python\r\nimport matplotlib.pyplot as plt\r\nimport pickle\r\n\r\nfig = plt.figure()\r\nax1 = fig.add_subplot(211)\r\nax2 = fig.add_subplot(212)\r\ntime=[0,1,2,3,4]\r\nspeed=[40000,4300,4500,4700,4800]\r\nacc=[10,11,12,13,14]\r\nax1.plot(time,speed)\r\nax1.set_ylabel('speed')\r\nax2.plot(time,acc)\r\nax2.set_ylabel('acc')\r\n\r\nfig.align_labels() ##pickling works after removing this line \r\n\r\npickle.dumps(fig)\r\nplt.show()\r\n```\r\n\r\n\r\n### Actual outcome\r\n```\r\nalign.py\", line 16\r\npickle.dumps(fig)\r\nTypeError: cannot pickle 'weakref.ReferenceType' object\r\n```\r\n### Expected outcome\r\n\r\nPickling successful\r\n\r\n### Additional information\r\n\r\n_No response_\r\n\r\n### Operating system\r\n\r\nWindows\r\n\r\n### Matplotlib Version\r\n\r\n3.7.0\r\n\r\n### Matplotlib Backend\r\n\r\n_No response_\r\n\r\n### Python version\r\n\r\n_No response_\r\n\r\n### Jupyter version\r\n\r\n_No response_\r\n\r\n### Installation\r\n\r\nNone\n",
+      "views": {
+        "metrics": [
+          "S01: figure, backend, plot, subplot, pyplot, set, fig, matplotlib, py, show, ylabel, draw, interactive, manager, fill, new",
+          "S02: backend, matplotlib, set, version, add, none, py, rc, file, params, data, dir, init, cache, config, context",
+          "S03: set, figure, show, add, backend, pyplot, fig, import, matplotlib, py, event, draw, init, path, base, mouse",
+          "S04: plot, labels, matplotlib, py, show, option, run, date, directive, file, boolean, clear, contains, context, copy, css",
+          "S05: set, add, figure, subplot, align, fig, labels, matplotlib, py, show, layout, dpi, constrained, axes, draw, init"
+        ],
+        "logs": [
+          "S01: 331 manager_pyplot_show = inspect.getattr_static(manager_class, \"pyplot_show\", None) | 332 base_pyplot_show = inspect.getattr_static(FigureManagerBase, \"pyplot_show\", None) | 333 if (show is None | 431 `.pyplot.savefig` before `.pyplot.show`. At the end of (a blocking) | 432 ``show()`` the figure is closed and thus unregistered from pyplot. Calling | 433 `.pyplot.savefig` afterwards would save a new and thus empty figure. This",
+          "S02: 15 In [1]: %matplotlib | 16 In [2]: import matplotlib.pyplot as plt | 17  | 22 working interactively. The exceptions to this suggestion are the pyplot | 23 functions `.pyplot.figure`, `.pyplot.subplot`, `.pyplot.subplots`, and | 24 `.pyplot.savefig`, which can greatly simplify scripting.  See",
+          "S03: 95 \"\"\" | 96 Import and return ``pyplot``, correctly setting the backend if one is | 97 already forced. | 2954 f\"Matplotlib is currently using {get_backend()}, which is a \" | 2955 f\"non-GUI backend, so cannot show the figure.\") | 2956 ",
+          "S04: 41 A plotting example: | 42 >>> import matplotlib.pyplot as plt | 43 >>> plt.plot([1, 2, 3], [4, 5, 6]) | 472 exec('import numpy as np\\n' | 473 'from matplotlib import pyplot as plt\\n', ns) | 474 else:",
+          "S05: 721 fig.add_subplot(231) | 722 ax1 = fig.add_subplot(2, 3, 1)  # equivalent but more general | 723  | 729 ax1.remove()  # delete ax1 from the figure | 730 fig.add_subplot(ax1)  # add ax1 back to the figure | 731 \"\"\""
+        ],
+        "traces": [
+          "S01: matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases.FigureManagerBase, matplotlib.axes.Subplot, matplotlib.backend_bases, matplotlib.backend_bases.MouseButton",
+          "S02: matplotlib._version, matplotlib.pyplot, matplotlib.rcsetup.validate_backend, matplotlib, matplotlib._api",
+          "S03: matplotlib.backend_managers, matplotlib.backend_managers.ToolManager, matplotlib.backend_tools, matplotlib.figure, matplotlib.figure.Figure",
+          "S04: matplotlib.backend_bases.FigureManagerBase, matplotlib.backend_bases, matplotlib.pyplot, matplotlib, matplotlib._pylab_helpers",
+          "S05: matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases, matplotlib.backend_bases.DrawEvent, matplotlib.backend_bases.MouseButton, matplotlib.backend_bases.NonGuiException"
+        ]
+      }
+    },
+    {
+      "id": "1f9e8ba24d1130106a21",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/ticker.py",
+        "S02": "lib/matplotlib/backend_tools.py",
+        "S03": "lib/matplotlib/projections/polar.py",
+        "S04": "lib/matplotlib/axes/_base.py",
+        "S05": "lib/matplotlib/axis.py"
+      },
+      "file_issue": "xlim_changed not emitted on shared axis\n<!--To help us understand and resolve your issue, please fill out the form to the best of your ability.-->\r\n<!--You can feel free to delete the sections that do not apply.-->\r\n\r\n### Bug report\r\n\r\n**Bug summary**\r\n\r\nWhen an axis is shared with another its registered \"xlim_changed\" callbacks does not get called when the change is induced by a shared axis (via sharex=). \r\n\r\nIn _base.py the set_xlim for sibling axis are called with emit=False:\r\n\r\n```\r\nmatplotlib/lib/matplotlib/axes/_base.py:\r\n\r\n/.../\r\ndef set_xlim(...)\r\n/.../\r\n        if emit:\r\n            self.callbacks.process('xlim_changed', self)\r\n            # Call all of the other x-axes that are shared with this one\r\n            for other in self._shared_x_axes.get_siblings(self):\r\n                if other is not self:\r\n                    other.set_xlim(self.viewLim.intervalx,\r\n                                   emit=False, auto=auto)\r\n```\r\n\r\nI'm very new to matplotlib, so perhaps there is a good reason for this? emit=False seems to disable both continued \"inheritance\" of axis (why?) and triggering of change callbacks (looking at the code above).\r\n\r\nIt seems like one would at least want to trigger the xlim_changed callbacks as they would be intended to react to any change in axis limits.\r\n\r\nEdit: Setting emit=True seems to introduce a recursion issue (not sure why but as inheritance seems to be passed along anyway it doesn't really matter). Moving the callback call to outside of the \"if emit:\"-statement seems to solve the issue as far as I can see when trying it out. Any reason to keep it inside the if-statement? \r\n\n",
+      "views": {
+        "metrics": [
+          "S01: set, call, view, limits, axis, auto, one, base, lib, matplotlib, py, init, format, formatter, locator, tick",
+          "S02: trigger, base, set, help, disable, all, axes, axis, lib, matplotlib, py, view, tool, init, figure, add",
+          "S03: set, axis, view, axes, call, limits, apply, lib, lim, matplotlib, py, init, transform, theta, polar, affine",
+          "S04: set, axes, view, axis, limits, lim, process, base, call, shared, xlim, apply, change, lib, matplotlib, py",
+          "S05: set, axis, view, apply, axes, shared, lib, lim, matplotlib, py, siblings, tick, position, label, update, default"
+        ],
+        "logs": [
+          "S01: 21 `MultipleLocator`. It is initialized with a base, e.g., 10, and it picks | 22 axis limits and ticks that are multiples of that base. | 23  | 59  | 60 If you want to override the default locator, use one of the above or a custom | 61 locator and pass it to the x- or y-axis instance. The relevant methods are::",
+          "S02: 76  | 77 A base tool, only implements `trigger` method or no method at all. | 78 The tool is instantiated by `matplotlib.backend_managers.ToolManager`. | 562 \"\"\" | 563 Make sure that ``self.home_views`` has an entry for all axes present | 564 in the figure.",
+          "S03: 467 if self._axes: | 468 if _is_full_circle_rad(*self._axes.viewLim.intervalx): | 469 rorigin = self._axes.get_rorigin() * self._axes.get_rsign() | 515 super().__init__(pad, pad, axes.figure.dpi_scale_trans) | 516 self.set_children(axes._realViewLim) | 517 self.axes = axes",
+          "S04: 1231 x0, x1 = other.get_xlim() | 1232 self.set_xlim(x0, x1, emit=False, auto=other.get_autoscalex_on()) | 1233 self.xaxis._scale = other.xaxis._scale | 3569  | 3570 def set_xlim(self, left=None, right=None, *, emit=True, auto=False, | 3571 xmin=None, xmax=None):",
+          "S05: 1178  | 1179 def _set_lim(self, v0, v1, *, emit=True, auto): | 1180 \"\"\" | 1240 if emit: | 1241 self.axes.callbacks.process(f\"{name}lim_changed\", self.axes) | 1242 # Call all of the other axes that are shared with this one"
+        ],
+        "traces": [
+          "S01: matplotlib, matplotlib._api, matplotlib.cbook, matplotlib.font_manager, matplotlib.transforms",
+          "S02: matplotlib, matplotlib._api, matplotlib._pylab_helpers, matplotlib._pylab_helpers.Gcf, matplotlib.backend_bases",
+          "S03: matplotlib.axes, matplotlib.axes.Axes, matplotlib.axis, matplotlib, matplotlib._api",
+          "S04: matplotlib.axis, matplotlib.cbook._OrderedSet, matplotlib, matplotlib._api, matplotlib._docstring",
+          "S05: matplotlib, matplotlib._api, matplotlib.artist, matplotlib.cbook, matplotlib.colors"
+        ]
+      }
+    },
+    {
+      "id": "6db16a692cbe76de7e88",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/_pylab_helpers.py",
+        "S02": "lib/matplotlib/backends/backend_nbagg.py",
+        "S03": "lib/matplotlib/backends/backend_webagg.py",
+        "S04": "lib/matplotlib/pyplot.py",
+        "S05": "lib/matplotlib/__init__.py"
+      },
+      "file_issue": "[Bug]: get_backend() clears figures from Gcf.figs if they were created under rc_context\n### Bug summary\r\n\r\ncalling `matplotlib.get_backend()` removes all figures from `Gcf` if the *first* figure in `Gcf.figs` was created in an `rc_context`.\r\n\r\n### Code for reproduction\r\n\r\n```python\r\nimport matplotlib.pyplot as plt\r\nfrom matplotlib import get_backend, rc_context\r\n\r\n# fig1 = plt.figure()  # <- UNCOMMENT THIS LINE AND IT WILL WORK\r\n# plt.ion()            # <- ALTERNATIVELY, UNCOMMENT THIS LINE AND IT WILL ALSO WORK\r\nwith rc_context():\r\n    fig2 = plt.figure()\r\nbefore = f'{id(plt._pylab_helpers.Gcf)} {plt._pylab_helpers.Gcf.figs!r}'\r\nget_backend()\r\nafter = f'{id(plt._pylab_helpers.Gcf)} {plt._pylab_helpers.Gcf.figs!r}'\r\n\r\nassert before == after, '\\n' + before + '\\n' + after\r\n```\r\n\r\n\r\n### Actual outcome\r\n\r\n```\r\n---------------------------------------------------------------------------\r\nAssertionError                            Traceback (most recent call last)\r\n<ipython-input-1-fa4d099aa289> in <cell line: 11>()\r\n      9 after = f'{id(plt._pylab_helpers.Gcf)} {plt._pylab_helpers.Gcf.figs!r}'\r\n     10 \r\n---> 11 assert before == after, '\\n' + before + '\\n' + after\r\n     12 \r\n\r\nAssertionError: \r\n94453354309744 OrderedDict([(1, <matplotlib.backends.backend_qt.FigureManagerQT object at 0x7fb33e26c220>)])\r\n94453354309744 OrderedDict()\r\n```\r\n\r\n### Expected outcome\r\n\r\nThe figure should not be missing from `Gcf`.  Consequences of this are, e.g, `plt.close(fig2)` doesn't work because `Gcf.destroy_fig()` can't find it.\r\n\r\n### Additional information\r\n\r\n_No response_\r\n\r\n### Operating system\r\n\r\nXubuntu\r\n\r\n### Matplotlib Version\r\n\r\n3.5.2\r\n\r\n### Matplotlib Backend\r\n\r\nQtAgg\r\n\r\n### Python version\r\n\r\nPython 3.10.4\r\n\r\n### Jupyter version\r\n\r\nn/a\r\n\r\n### Installation\r\n\r\nconda\n",
+      "views": {
+        "metrics": [
+          "S01: fig, all, destroy, manager, gcf, helpers, matplotlib, pylab, active, managers, set, draw, fignum, lib, new, num",
+          "S02: agg, backend, close, destroy, figure, backends, manager, matplotlib, comm, nb, canvas, create, init, py, send, binary",
+          "S03: agg, figure, backend, all, backends, close, figures, ipython, manager, matplotlib, web, init, page, send, application, binary",
+          "S04: figure, manager, backend, context, ion, rc, all, close, fig, gcf, matplotlib, pyplot, draw, interactive, enter, exit",
+          "S05: rc, backend, context, matplotlib, version, all, find, file, params, data, dir, init, cache, config, executable, info"
+        ],
+        "logs": [
+          "S01: 14  | 15 The canvas of a figure created through pyplot is associated with a figure | 16 manager, which handles the interaction between the figure and the backend. | 17 pyplot keeps track of figure managers using an identifier, the \"figure",
+          "S02: 18 from .backend_webagg_core import ( | 19 FigureCanvasWebAggCore, FigureManagerWebAgg, NavigationToolbar2WebAgg) | 20 from .backend_webagg_core import (  # noqa: F401 # pylint: disable=W0611 | 34 socket=manager.web_sockets) | 35 for manager in Gcf.get_all_fig_managers() | 36 ]",
+          "S03: 50  | 51 class FigureManagerWebAgg(core.FigureManagerWebAgg): | 52 _toolbar2_class = core.NavigationToolbar2WebAgg | 55 class FigureCanvasWebAgg(core.FigureCanvasWebAggCore): | 56 manager_class = FigureManagerWebAgg | 57 ",
+          "S04: 210 \"\"\" | 211 Close all open figures and set the Matplotlib backend. | 212  | 799  | 800 manager = _pylab_helpers.Gcf.get_fig_manager(num) | 801 if manager is None:",
+          "S05: 15 In [1]: %matplotlib | 16 In [2]: import matplotlib.pyplot as plt | 17  | 75 `~matplotlib.use` | 76 Setting the Matplotlib backend.  This should be called before any | 77 figure is created, because it is not possible to switch between"
+        ],
+        "traces": [
+          "S01: No internal imports in this view.",
+          "S02: matplotlib.backends.backend_webagg_core.FigureManagerWebAgg, matplotlib.backends.backend_webagg_core.FigureCanvasWebAggCore, matplotlib._pylab_helpers.Gcf, matplotlib.backends.backend_webagg_core.NavigationToolbar2WebAgg, matplotlib._pylab_helpers",
+          "S03: matplotlib._pylab_helpers.Gcf, matplotlib._pylab_helpers, matplotlib.backends.backend_webagg_core, matplotlib.backends.backend_webagg_core.TimerAsyncio, matplotlib.backends.backend_webagg_core.TimerTornado",
+          "S04: matplotlib._pylab_helpers, matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases, matplotlib.backend_bases.MouseButton, matplotlib.backends",
+          "S05: matplotlib._version, matplotlib.pyplot, matplotlib.rcsetup.validate_backend, matplotlib, matplotlib._api"
+        ]
+      }
+    },
+    {
+      "id": "faba85ef445cbe1e6426",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/cbook.py",
+        "S02": "lib/matplotlib/backends/backend_qt.py",
+        "S03": "lib/matplotlib/_api/deprecation.py",
+        "S04": "lib/matplotlib/colors.py",
+        "S05": "lib/matplotlib/backends/backend_webagg.py"
+      },
+      "file_issue": "[Bug]: NumPy 1.24 deprecation warnings\n### Bug summary\r\n\r\nStarting NumPy 1.24 I observe several deprecation warnings.\r\n\r\n\r\n### Code for reproduction\r\n\r\n```python\r\nimport matplotlib.pyplot as plt\r\nimport numpy as np\r\n\r\nplt.get_cmap()(np.empty((0, ), dtype=np.uint8))\r\n```\r\n\r\n\r\n### Actual outcome\r\n\r\n```\r\n/usr/lib/python3.10/site-packages/matplotlib/colors.py:730: DeprecationWarning: NumPy will stop allowing conversion of out-of-bound Python integers to integer arrays.  The conversion of 257 to uint8 will fail in the future.\r\nFor the old behavior, usually:\r\n    np.array(value).astype(dtype)`\r\nwill give the desired result (the cast overflows).\r\n  xa[xa > self.N - 1] = self._i_over\r\n/usr/lib/python3.10/site-packages/matplotlib/colors.py:731: DeprecationWarning: NumPy will stop allowing conversion of out-of-bound Python integers to integer arrays.  The conversion of 256 to uint8 will fail in the future.\r\nFor the old behavior, usually:\r\n    np.array(value).astype(dtype)`\r\nwill give the desired result (the cast overflows).\r\n  xa[xa < 0] = self._i_under\r\n/usr/lib/python3.10/site-packages/matplotlib/colors.py:732: DeprecationWarning: NumPy will stop allowing conversion of out-of-bound Python integers to integer arrays.  The conversion of 258 to uint8 will fail in the future.\r\nFor the old behavior, usually:\r\n    np.array(value).astype(dtype)`\r\nwill give the desired result (the cast overflows).\r\n  xa[mask_bad] = self._i_bad\r\n```\r\n\r\n### Expected outcome\r\n\r\nNo warnings.\r\n\r\n### Additional information\r\n\r\n_No response_\r\n\r\n### Operating system\r\n\r\nArchLinux\r\n\r\n### Matplotlib Version\r\n\r\n3.6.2\r\n\r\n### Matplotlib Backend\r\n\r\nQtAgg\r\n\r\n### Python version\r\n\r\nPython 3.10.9\r\n\r\n### Jupyter version\r\n\r\n_No response_\r\n\r\n### Installation\r\n\r\nLinux package manager\n",
+      "views": {
+        "metrics": [
+          "S01: array, backend, empty, lib, matplotlib, numpy, over, py, init, safe, contains, file, iter, path, pts, remove",
+          "S02: qt, backend, stop, lib, manager, matplotlib, py, value, event, draw, init, set, mouse, rubberband, timer, figure",
+          "S03: deprecation, warning, matplotlib, empty, lib, py, deprecated, wrapper, deprecate, finalize, parameter, set, delete, name, api, attribute",
+          "S04: colors, bad, over, under, array, empty, lib, matplotlib, py, value, init, norm, color, call, autoscale, inverse",
+          "S05: agg, backend, lib, manager, matplotlib, py, pyplot, web, figure, init, page, send, all, application, backends, binary"
+        ],
+        "logs": [
+          "S01: 1007 x = np.asanyarray(x) | 1008 except (np.VisibleDeprecationWarning, ValueError): | 1009 # NumPy 1.19 raises a warning about ragged arrays, but we want | 1606 return np.arange(y.shape[0], dtype=float), y | 1607 raise ValueError('Input could not be cast to an at-least-1D NumPy array') | 1608 ",
+          "S02: 9 from matplotlib.backend_bases import ( | 10 _Backend, FigureCanvasBase, FigureManagerBase, NavigationToolbar2, | 11 TimerBase, cursors, ToolContainerBase, MouseButton, | 1012 def trigger(self, *args): | 1013 QtWidgets.QMessageBox.information(None, \"Help\", self._get_help_html()) | 1014 ",
+          "S03: 19  | 20 class MatplotlibDeprecationWarning(DeprecationWarning): | 21 \"\"\"A class for issuing deprecation warnings for Matplotlib users.\"\"\" | 508 with warnings.catch_warnings(): | 509 warnings.simplefilter(\"ignore\", MatplotlibDeprecationWarning) | 510 yield",
+          "S04: 713 if mask_bad is None: | 714 mask_bad = np.isnan(xa) | 715 if not xa.dtype.isnative: | 1310 data = np.asarray(value) | 1311 result = np.ma.array(data, mask=mask, dtype=dtype, copy=True) | 1312 return result, is_scalar",
+          "S05: 28 except ImportError as err: | 29 raise RuntimeError(\"The WebAgg backend requires Tornado.\") from err | 30  | 52  | 53 class FigureManagerWebAgg(core.FigureManagerWebAgg): | 54 _toolbar2_class = core.NavigationToolbar2WebAgg"
+        ],
+        "traces": [
+          "S01: matplotlib, matplotlib._api, matplotlib._c_internal_utils, matplotlib.artist, matplotlib.artist.Artist",
+          "S02: matplotlib.backend_bases.FigureManagerBase, matplotlib.backends.qt_compat.__version__, matplotlib.backend_bases, matplotlib.backend_bases.CloseEvent, matplotlib.backend_bases.FigureCanvasBase",
+          "S03: matplotlib._api, matplotlib._api.classproperty, matplotlib._api.warn_external",
+          "S04: matplotlib._color_data.BASE_COLORS, matplotlib._color_data.CSS4_COLORS, matplotlib._color_data.TABLEAU_COLORS, matplotlib._color_data.XKCD_COLORS, matplotlib",
+          "S05: matplotlib.backend_bases, matplotlib.backend_bases._Backend, matplotlib.backends.backend_webagg_core, matplotlib.backends.backend_webagg_core.TimerAsyncio, matplotlib.backends.backend_webagg_core.TimerTornado"
+        ]
+      }
+    },
+    {
+      "id": "4cde1b192721f23da27b",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/backends/backend_pgf.py",
+        "S02": "lib/matplotlib/backends/backend_pdf.py",
+        "S03": "lib/matplotlib/backends/qt_editor/_formlayout.py",
+        "S04": "lib/matplotlib/sphinxext/plot_directive.py",
+        "S05": "lib/matplotlib/rcsetup.py"
+      },
+      "file_issue": "Add easily comparable version info to toplevel\n<!--\r\nWelcome! Thanks for thinking of a way to improve Matplotlib.\r\n\r\n\r\nBefore creating a new feature request please search the issues for relevant feature requests.\r\n-->\r\n\r\n### Problem\r\n\r\nCurrently matplotlib only exposes `__version__`.  For quick version checks, exposing either a `version_info` tuple (which can be compared with other tuples) or a `LooseVersion` instance (which can be properly compared with other strings) would be a small usability improvement.\r\n\r\n(In practice I guess boring string comparisons will work just fine until we hit mpl 3.10 or 4.10 which is unlikely to happen soon, but that feels quite dirty :))\r\n<!--\r\nProvide a clear and concise description of the problem this feature will solve. \r\n\r\nFor example:\r\n* I'm always frustrated when [...] because [...]\r\n* I would like it if [...] happened when I [...] because [...]\r\n* Here is a sample image of what I am asking for [...]\r\n-->\r\n\r\n### Proposed Solution\r\n\r\nI guess I slightly prefer `LooseVersion`, but exposing just a `version_info` tuple is much more common in other packages (and perhaps simpler to understand).  The hardest(?) part is probably just bikeshedding this point :-)\r\n<!-- Provide a clear and concise description of a way to accomplish what you want. For example:\r\n\r\n* Add an option so that when [...]  [...] will happen\r\n -->\r\n\r\n### Additional context and prior art\r\n\r\n`version_info` is a pretty common thing (citation needed).\r\n<!-- Add any other context or screenshots about the feature request here. You can also include links to examples of other programs that have something similar to your request. For example:\r\n\r\n* Another project [...] solved this by [...]\r\n-->\r\n\n",
+      "views": {
+        "metrics": [
+          "S01: image, new, option, add, common, matplotlib, pgf, draw, print, latex, init, path, height, pdf, width, backend",
+          "S02: image, new, string, info, add, context, like, matplotlib, write, pdf, draw, cmd, init, repr, path, object",
+          "S03: example, tuple, matplotlib, init, color, form, font, setup, update, widget, apply, create, dialog, layout, qfont, text",
+          "S04: option, clear, context, image, matplotlib, plot, run, date, directive, doctest, file, show, split, boolean, contains, copy",
+          "S05: any, like, matplotlib, string, strings, validate, color, validator, date, cycler, fontsize, greaterequal0, aspect, auto, axisbelow, backend"
+        ],
+        "logs": [
+          "S01: 127 Generate a TeX string that renders string *s* with font properties *prop*, | 128 also applying any required escapes to *s*. | 129 \"\"\" | 177 try: | 178 gs_info = mpl._get_executable_info(\"gs\") | 179 except mpl.ExecutableNotFoundError:",
+          "S02: 177 info = { | 178 'Creator': f'Matplotlib v{mpl.__version__}, https://matplotlib.org', | 179 'Producer': f'Matplotlib {backend} backend v{mpl.__version__}', | 180 'CreationDate': source_date,",
+          "S03: 28 NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT | 29 HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, | 30 WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING | 222 This is the desired behavior if the FormWidget is used as a widget | 223 alongside with other widgets such as a QComboBox, which also do | 224 not have a margin around them.",
+          "S04: 63 If provided, the code will be run in the context of all previous plot | 64 directives for which the ``:context:`` option was specified.  This only | 65 applies to inline code plot directives, not those run from files. If | 131 By default, the working directory will be changed to the directory of | 132 the example, so the code can get at its data files, if any.  Also its | 133 path will be added to `sys.path` so it can import any helper modules",
+          "S05: 10 The default values of the rc settings are set in the default matplotlibrc file. | 11 Any additions or deletions to the parameter set listed here should also be | 12 propagated to the :file:`matplotlibrc.template` in Matplotlib's root source | 108 raise ValueError( | 109 f\"Expected str or other non-set iterable, but got {s}\") | 110 if n is not None and len(val) != n:"
+        ],
+        "traces": [
+          "S01: matplotlib.backend_bases.GraphicsContextBase, matplotlib.backends.backend_pdf._create_pdf_info_dict, matplotlib, matplotlib._api, matplotlib._pylab_helpers",
+          "S02: matplotlib.backend_bases.GraphicsContextBase, matplotlib, matplotlib._api, matplotlib._path, matplotlib._pylab_helpers",
+          "S03: matplotlib, matplotlib._api, matplotlib.backends.qt_compat, matplotlib.backends.qt_compat.QtCore, matplotlib.backends.qt_compat.QtGui",
+          "S04: matplotlib, matplotlib._api, matplotlib._pylab_helpers, matplotlib.backend_bases, matplotlib.backend_bases.FigureManagerBase",
+          "S05: matplotlib.colors.is_color_like, matplotlib, matplotlib._api, matplotlib._enums, matplotlib._enums.CapStyle"
+        ]
+      }
+    },
+    {
+      "id": "3fbbb3acf0c8766675e3",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/backends/backend_pgf.py",
+        "S02": "lib/matplotlib/backends/backend_template.py",
+        "S03": "lib/matplotlib/cbook/__init__.py",
+        "S04": "lib/matplotlib/backend_bases.py",
+        "S05": "lib/matplotlib/backends/backend_macosx.py"
+      },
+      "file_issue": "[Bug]: DPI of a figure is doubled after unpickling on M1 Mac\n### Bug summary\r\n\r\nWhen a figure is unpickled, it's dpi is doubled. This behaviour happens every time and if done in a loop it can cause an `OverflowError`.\r\n\r\n### Code for reproduction\r\n\r\n```python\r\nimport numpy as np\r\nimport matplotlib\r\nimport matplotlib.pyplot as plt\r\nimport pickle\r\nimport platform\r\n\r\nprint(matplotlib.get_backend())\r\nprint('Matplotlib ver:', matplotlib.__version__)\r\nprint('Platform:', platform.platform())\r\nprint('System:', platform.system())\r\nprint('Release:', platform.release())\r\nprint('Python ver:', platform.python_version())\r\n\r\n\r\ndef dump_load_get_dpi(fig):\r\n    with open('sinus.pickle','wb') as file:\r\n        pickle.dump(fig, file)\r\n\r\n    with open('sinus.pickle', 'rb') as blob:\r\n        fig2 = pickle.load(blob)\r\n    return fig2, fig2.dpi\r\n\r\n\r\ndef run():\r\n    fig = plt.figure()\r\n    x = np.linspace(0,2*np.pi)\r\n    y = np.sin(x)\r\n\r\n    for i in range(32):\r\n        print(f'{i}: {fig.dpi}')\r\n        fig, dpi = dump_load_get_dpi(fig)\r\n\r\n\r\nif __name__ == '__main__':\r\n    run()\r\n```\r\n\r\n\r\n### Actual outcome\r\n\r\n```\r\nMacOSX\r\nMatplotlib ver: 3.5.2\r\nPlatform: macOS-12.4-arm64-arm-64bit\r\nSystem: Darwin\r\nRelease: 21.5.0\r\nPython ver: 3.9.12\r\n0: 200.0\r\n1: 400.0\r\n2: 800.0\r\n3: 1600.0\r\n4: 3200.0\r\n5: 6400.0\r\n6: 12800.0\r\n7: 25600.0\r\n8: 51200.0\r\n9: 102400.0\r\n10: 204800.0\r\n11: 409600.0\r\n12: 819200.0\r\n13: 1638400.0\r\n14: 3276800.0\r\n15: 6553600.0\r\n16: 13107200.0\r\n17: 26214400.0\r\n18: 52428800.0\r\n19: 104857600.0\r\n20: 209715200.0\r\n21: 419430400.0\r\nTraceback (most recent call last):\r\n  File \"/Users/wsykala/projects/matplotlib/example.py\", line 34, in <module>\r\n    run()\r\n  File \"/Users/wsykala/projects/matplotlib/example.py\", line 30, in run\r\n    fig, dpi = dump_load_get_dpi(fig)\r\n  File \"/Users/wsykala/projects/matplotlib/example.py\", line 20, in dump_load_get_dpi\r\n    fig2 = pickle.load(blob)\r\n  File \"/Users/wsykala/miniconda3/envs/playground/lib/python3.9/site-packages/matplotlib/figure.py\", line 2911, in __setstate__\r\n    mgr = plt._backend_mod.new_figure_manager_given_figure(num, self)\r\n  File \"/Users/wsykala/miniconda3/envs/playground/lib/python3.9/site-packages/matplotlib/backend_bases.py\", line 3499, in new_figure_manager_given_figure\r\n    canvas = cls.FigureCanvas(figure)\r\n  File \"/Users/wsykala/miniconda3/envs/playground/lib/python3.9/site-packages/matplotlib/backends/backend_macosx.py\", line \n[... omitted ...]\nself, width, height)\r\nOverflowError: signed integer is greater than maximum\r\n```\r\n\r\n### Expected outcome\r\n\r\n```\r\nMacOSX\r\nMatplotlib ver: 3.5.2\r\nPlatform: macOS-12.4-arm64-arm-64bit\r\nSystem: Darwin\r\nRelease: 21.5.0\r\nPython ver: 3.9.12\r\n0: 200.0\r\n1: 200.0\r\n2: 200.0\r\n3: 200.0\r\n4: 200.0\r\n5: 200.0\r\n6: 200.0\r\n7: 200.0\r\n8: 200.0\r\n9: 200.0\r\n10: 200.0\r\n11: 200.0\r\n12: 200.0\r\n13: 200.0\r\n14: 200.0\r\n15: 200.0\r\n16: 200.0\r\n17: 200.0\r\n18: 200.0\r\n19: 200.0\r\n20: 200.0\r\n21: 200.0\r\n22: 200.0\r\n```\r\n\r\n### Additional information\r\n\r\nThis seems to happen only on M1 MacBooks and the version of python doesn't matter.\r\n\r\n### Operating system\r\n\r\nOS/X\r\n\r\n### Matplotlib Version\r\n\r\n3.5.2\r\n\r\n### Matplotlib Backend\r\n\r\nMacOSX\r\n\r\n### Python version\r\n\r\n3.9.12\r\n\r\n### Jupyter version\r\n\r\n_No response_\r\n\r\n### Installation\r\n\r\npip\n",
+      "views": {
+        "metrics": [
+          "S01: print, height, width, backend, canvas, new, backends, figure, lib, manager, matplotlib, py, run, pgf, draw, latex",
+          "S02: canvas, figure, height, width, backend, backends, lib, manager, matplotlib, new, print, py, template, draw, text, context",
+          "S03: call, file, name, print, backend, lib, matplotlib, module, new, numpy, open, py, setstate, init, array, grouper",
+          "S04: figure, canvas, new, release, manager, backend, height, width, loop, print, backends, bases, call, done, given, import",
+          "S05: mac, figure, backend, backends, canvas, lib, macosx, manager, matplotlib, py, draw, init, close, idle, rubberband, timer"
+        ],
+        "logs": [
+          "S01: 20 from matplotlib.backend_bases import ( | 21 _Backend, FigureCanvasBase, FigureManagerBase, RendererBase | 22 ) | 402 figure : `matplotlib.figure.Figure` | 403 Matplotlib figure to initialize height, width and dpi from. | 404 fh : file-like",
+          "S02: 88  | 89 def get_canvas_width_height(self): | 90 # docstring inherited | 141 For image backends - is not required. | 142 For GUI backends - show() is usually the last line of a pyplot script and | 143 tells the backend that it is time to draw.  In interactive mode, this",
+          "S03: 513 filename ends with .npy or .npz, *asfileobj* is True, and *np_load* is | 514 True, the file is loaded with `numpy.load`.  *np_load* currently defaults | 515 to False but will default to True in a future release. | 2154 return (name[9:] if name.startswith(\"module://\") | 2155 else \"matplotlib.backends.backend_{}\".format(name.lower())) | 2156 ",
+          "S04: 3506 fig = fig_cls(*args, **kwargs) | 3507 return cls.new_figure_manager_given_figure(num, fig) | 3508  | 3509 @classmethod | 3510 def new_figure_manager_given_figure(cls, num, figure): | 3511 \"\"\"Create a new figure manager instance for the given figure.\"\"\"",
+          "S05: 148 self._shown = False | 149 _macosx.FigureManager.__init__(self, canvas) | 150 icon_path = str(cbook._get_data_path('images/matplotlib.pdf')) | 151 _macosx.FigureManager.set_icon(icon_path) | 152 FigureManagerBase.__init__(self, canvas, num) | 153 if self.toolbar is not None:"
+        ],
+        "traces": [
+          "S01: matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases.FigureManagerBase, matplotlib.backend_bases, matplotlib.backend_bases.RendererBase, matplotlib.backend_bases._Backend",
+          "S02: matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases.FigureManagerBase, matplotlib.backend_bases, matplotlib.backend_bases.GraphicsContextBase, matplotlib.backend_bases.RendererBase",
+          "S03: matplotlib, matplotlib._api, matplotlib._c_internal_utils, matplotlib.artist, matplotlib.artist.Artist",
+          "S04: matplotlib.backend_managers.ToolManager, matplotlib.backend_managers, matplotlib.backend_tools, matplotlib.figure, matplotlib.figure.Figure",
+          "S05: matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases.FigureManagerBase, matplotlib.backends.backend_agg.FigureCanvasAgg, matplotlib.backend_bases, matplotlib.backend_bases.NavigationToolbar2"
+        ]
+      }
+    },
+    {
+      "id": "aea643429919f34db094",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/_tight_bbox.py",
+        "S02": "lib/matplotlib/_tight_layout.py",
+        "S03": "lib/matplotlib/figure.py",
+        "S04": "lib/matplotlib/pyplot.py",
+        "S05": "lib/matplotlib/layout_engine.py"
+      },
+      "file_issue": "[Bug]: Constrained layout UserWarning even when False\n### Bug summary\r\n\r\nWhen using layout settings such as `plt.subplots_adjust` or `bbox_inches='tight`, a UserWarning is produced due to incompatibility with constrained_layout, even if constrained_layout = False. This was not the case in previous versions.\r\n\r\n### Code for reproduction\r\n\r\n```python\r\nimport matplotlib.pyplot as plt\r\nimport numpy as np\r\na = np.linspace(0,2*np.pi,100)\r\nb = np.sin(a)\r\nc = np.cos(a)\r\nfig,ax = plt.subplots(1,2,figsize=(8,2),constrained_layout=False)\r\nax[0].plot(a,b)\r\nax[1].plot(a,c)\r\nplt.subplots_adjust(wspace=0)\r\n```\r\n\r\n\r\n### Actual outcome\r\n\r\nThe plot works fine but the warning is generated\r\n\r\n`/var/folders/ss/pfgdfm2x7_s4cyw2v0b_t7q80000gn/T/ipykernel_76923/4170965423.py:7: UserWarning: This figure was using a layout engine that is incompatible with subplots_adjust and/or tight_layout; not calling subplots_adjust.\r\n  plt.subplots_adjust(wspace=0)`\r\n\r\n### Expected outcome\r\n\r\nno warning\r\n\r\n### Additional information\r\n\r\nWarning disappears when constrained_layout=False is removed\r\n\r\n### Operating system\r\n\r\nOS/X\r\n\r\n### Matplotlib Version\r\n\r\n3.6.0\r\n\r\n### Matplotlib Backend\r\n\r\n_No response_\r\n\r\n### Python version\r\n\r\n_No response_\r\n\r\n### Jupyter version\r\n\r\n_No response_\r\n\r\n### Installation\r\n\r\nconda\n",
+      "views": {
+        "metrics": [
+          "S01: bbox, adjust, figure, matplotlib, py, tight, lib, process, rasterizing, restore",
+          "S02: adjust, layout, tight, figure, matplotlib, py, auto, subplotpars, lib, list, subplotspec",
+          "S03: layout, constrained, figure, engine, tight, inches, subplots, adjust, bbox, fig, matplotlib, py, set, add, dpi, axes",
+          "S04: figure, backend, plot, subplots, adjust, fig, layout, matplotlib, py, pyplot, tight, draw, interactive, manager, fill, new",
+          "S05: engine, layout, adjust, constrained, matplotlib, py, tight, execute, init, set, colorbar, compatible, gridspec, holder, lib, place"
+        ],
+        "logs": [
+          "S01: 7  | 8 def adjust_bbox(fig, bbox_inches, fixed_dpi=None): | 9 \"\"\" | 72  | 73 def process_figure_for_rasterizing(fig, bbox_inches_restore, fixed_dpi=None): | 74 \"\"\"",
+          "S02: 84 tight_bbox_raw = Bbox.union(bb) | 85 tight_bbox = fig.transFigure.inverted().transform_bbox(tight_bbox_raw) | 86  | 274 subplot_list = list(ss_to_subplots.values()) | 275 ax_bbox_list = [ss.get_position(fig) for ss in ss_to_subplots] | 276 ",
+          "S03: 38 from matplotlib.layout_engine import ( | 39 ConstrainedLayoutEngine, TightLayoutEngine, LayoutEngine, | 40 PlaceHolderLayoutEngine | 1315 \"This figure was using a layout engine that is \" | 1316 \"incompatible with subplots_adjust and/or tight_layout; \" | 1317 \"not calling subplots_adjust.\")",
+          "S04: 29 y = np.sin(x) | 30 fig, ax = plt.subplots() | 31 ax.plot(x, y) | 707  | 708 layout : {'constrained', 'tight', `.LayoutEngine`, None}, default: None | 709 The layout mechanism for positioning of plot elements to avoid",
+          "S05: 11  | 12 Matplotlib supplies two layout engines, `.TightLayoutEngine` and | 13 `.ConstrainedLayoutEngine`.  Third parties can create their own layout engine | 47 not (see `.colorbar.make_axes`); | 48 - ``engine.adjust_compatible`` stops `.Figure.subplots_adjust` from being | 49 run if it is not compatible with the layout engine."
+        ],
+        "traces": [
+          "S01: matplotlib.transforms.Bbox, matplotlib.transforms.TransformedBbox, matplotlib.transforms, matplotlib.transforms.Affine2D",
+          "S02: matplotlib.transforms.Bbox, matplotlib, matplotlib._api, matplotlib.artist, matplotlib.font_manager",
+          "S03: matplotlib.layout_engine.ConstrainedLayoutEngine, matplotlib.layout_engine.TightLayoutEngine, matplotlib._tight_layout, matplotlib._tight_layout.get_subplotspec_list, matplotlib.backend_bases.FigureCanvasBase",
+          "S04: matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases, matplotlib.backend_bases.MouseButton, matplotlib.figure, matplotlib.figure.Figure",
+          "S05: matplotlib._tight_layout.get_tight_layout_figure, matplotlib._constrained_layout, matplotlib._constrained_layout.do_constrained_layout, matplotlib._tight_layout, matplotlib._tight_layout.get_subplotspec_list"
+        ]
+      }
+    },
+    {
+      "id": "35a39d1d407b8c7e5e74",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "lib/matplotlib/font_manager.py",
+        "S02": "lib/matplotlib/backends/backend_gtk4.py",
+        "S03": "lib/matplotlib/style/core.py",
+        "S04": "lib/matplotlib/__init__.py",
+        "S05": "lib/matplotlib/colors.py"
+      },
+      "file_issue": "[Bug]: Setting matplotlib.pyplot.style.library['seaborn-colorblind'] result in key error on matplotlib v3.6.1\n### Bug summary\n\nI have code that executes:\r\n```\r\nimport matplotlib.pyplot as plt\r\nthe_rc = plt.style.library[\"seaborn-colorblind\"]\r\n```\r\n\r\nUsing version 3.4.3 of matplotlib, this works fine. I recently installed my code on a machine with matplotlib version 3.6.1 and upon importing my code, this generated a key error for line `the_rc = plt.style.library[\"seaborn-colorblind\"]` saying \"seaborn-colorblind\" was a bad key.\n\n### Code for reproduction\n\n```python\nimport matplotlib.pyplot as plt\r\nthe_rc = plt.style.library[\"seaborn-colorblind\"]\n```\n\n\n### Actual outcome\n\nTraceback (most recent call last):\r\nKeyError: 'seaborn-colorblind'\n\n### Expected outcome\n\nseaborn-colorblind should be set as the matplotlib library style and I should be able to continue plotting with that style.\n\n### Additional information\n\n- Bug occurs with matplotlib version 3.6.1\r\n- Bug does not occur with matplotlib version 3.4.3\r\n- Tested on MacOSX and Ubuntu (same behavior on both)\n\n### Operating system\n\nOS/X\n\n### Matplotlib Version\n\n3.6.1\n\n### Matplotlib Backend\n\nMacOSX\n\n### Python version\n\n3.9.7\n\n### Jupyter version\n\n_No response_\n\n### Installation\n\npip\n",
+      "views": {
+        "metrics": [
+          "S01: set, style, installed, matplotlib, system, font, fonts, score, weight, default, fontconfig, json, size, win32, family, stretch",
+          "S02: key, backend, set, call, matplotlib, response, event, gtk4, draw, figure, add, button, init, notify, toolitem, trigger",
+          "S03: style, library, matplotlib, update, user, apply, base, blacklisted, context, core, dict, directory, fix, getattr, iter, lib",
+          "S04: rc, backend, matplotlib, version, set, file, params, data, dir, init, cache, config, context, executable, info, interactive",
+          "S05: call, set, bad, matplotlib, same, init, norm, color, autoscale, inverse, none, rgb, vcenter, blend, colormap, colors"
+        ],
+        "logs": [
+          "S01: 161 \"/Network/Library/Fonts/\", | 162 \"/System/Library/Fonts/\", | 163 # fonts installed via MacPorts | 299 for domain, base_dirs in [ | 300 (winreg.HKEY_LOCAL_MACHINE, [win32FontDirectory()]),  # System. | 301 (winreg.HKEY_CURRENT_USER, MSUserFontDirectories),  # User.",
+          "S02: 80 style_ctx.add_provider(css, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION) | 81 style_ctx.add_class(\"matplotlib-canvas\") | 82  | 87 # docstring inherited | 88 self.set_cursor_from_name(_backend_gtk.mpl_to_gtk_cursor_name(cursor)) | 89 ",
+          "S03: 1 \"\"\" | 2 Core functions and attributes for the matplotlib style library: | 3  | 49 o = {} | 50 for key in d:  # prevent triggering RcParams.__getitem__('backend') | 51 if key in STYLE_BLACKLIST:",
+          "S04: 15 In [1]: %matplotlib | 16 In [2]: import matplotlib.pyplot as plt | 17  | 75 `~matplotlib.use` | 76 Setting the Matplotlib backend.  This should be called before any | 77 figure is created, because it is not possible to switch between",
+          "S05: 785  | 786 def set_bad(self, color='k', alpha=None): | 787 \"\"\"Set the color for masked values.\"\"\" | 815  | 816 def set_extremes(self, *, bad=None, under=None, over=None): | 817 \"\"\""
+        ],
+        "traces": [
+          "S01: matplotlib, matplotlib._afm, matplotlib._api, matplotlib._fontconfig_pattern, matplotlib._fontconfig_pattern.generate_fontconfig_pattern",
+          "S02: matplotlib.backend_bases.KeyEvent, matplotlib.backend_bases, matplotlib.backend_bases.FigureCanvasBase, matplotlib.backend_bases.LocationEvent, matplotlib.backend_bases.MouseEvent",
+          "S03: matplotlib.rcParamsDefault, matplotlib.rc_params_from_file, matplotlib, matplotlib._api, matplotlib._docstring",
+          "S04: matplotlib._version, matplotlib.pyplot, matplotlib.rcsetup.validate_backend, matplotlib.style.core, matplotlib.style.core.STYLE_BLACKLIST",
+          "S05: matplotlib, matplotlib._api, matplotlib._cm, matplotlib._color_data, matplotlib._color_data.BASE_COLORS"
+        ]
+      }
+    },
+    {
+      "id": "254b27097cb761497457",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/matrices/sparse.py",
+        "S02": "sympy/tensor/array/ndim_array.py",
+        "S03": "sympy/tensor/array/dense_ndim_array.py",
+        "S04": "sympy/tensor/array/array_derivatives.py",
+        "S05": "sympy/codegen/ast.py"
+      },
+      "file_issue": "sympy.Array([]) fails, while sympy.Matrix([]) works\nSymPy 1.4 does not allow to construct empty Array (see code below). Is this the intended behavior?\r\n\r\n```\r\n>>> import sympy\r\nKeyboardInterrupt\r\n>>> import sympy\r\n>>> from sympy import Array\r\n>>> sympy.__version__\r\n'1.4'\r\n>>> a = Array([])\r\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 1, in <module>\r\n  File \"/Users/hcui7/miniconda3/envs/a/lib/python3.7/site-packages/sympy/tensor/array/dense_ndim_array.py\", line 130, in __new__\r\n    return cls._new(iterable, shape, **kwargs)\r\n  File \"/Users/hcui7/miniconda3/envs/a/lib/python3.7/site-packages/sympy/tensor/array/dense_ndim_array.py\", line 136, in _new\r\n    shape, flat_list = cls._handle_ndarray_creation_inputs(iterable, shape, **kwargs)\r\n  File \"/Users/hcui7/miniconda3/envs/a/lib/python3.7/site-packages/sympy/tensor/array/ndim_array.py\", line 142, in _handle_ndarray_creation_inputs\r\n    iterable, shape = cls._scan_iterable_shape(iterable)\r\n  File \"/Users/hcui7/miniconda3/envs/a/lib/python3.7/site-packages/sympy/tensor/array/ndim_array.py\", line 127, in _scan_iterable_shape\r\n    return f(iterable)\r\n  File \"/Users/hcui7/miniconda3/envs/a/lib/python3.7/site-packages/sympy/tensor/array/ndim_array.py\", line 120, in f\r\n    elems, shapes = zip(*[f(i) for i in pointer])\r\nValueError: not enough values to unpack (expected 2, got 0)\r\n```\r\n\r\n@czgdp1807 \n",
+      "views": {
+        "metrics": [
+          "S01: list, matrix, creation, handle, inputs, new, py, sympy, solve, sparse, cholesky, mutable, row, triangular, applyfunc, col",
+          "S02: array, iterable, new, shape, creation, handle, inputs, ndarray, ndim, py, scan, sympy, tensor, eval, check, index",
+          "S03: array, new, dense, ndim, py, sympy, tensor, dim, immutable, mutable, setitem, eval, free, getitem, kind, reshape",
+          "S04: call, array, shape, matrix, new, py, sympy, tensor, derive, scalar, derivative, matexpr, default, derivatives, dispatch, eval",
+          "S05: construct, new, kwargs, call, iterable, pointer, py, sympy, type, assignment, augmented, check, function, base, body, int"
+        ],
+        "logs": [
+          "S01: 51 >>> SparseMatrix(2, 2, [1, 2]) | 52 Traceback (most recent call last): | 53 ... | 67 >>> SparseMatrix(2, 2, [[1, 2, 3]]) | 68 Traceback (most recent call last): | 69 ...",
+          "S02: 141  | 142 def __new__(cls, iterable, shape=None, **kwargs): | 143 from sympy.tensor.array import ImmutableDenseNDimArray | 207 @classmethod | 208 def _handle_ndarray_creation_inputs(cls, iterable=None, shape=None, **kwargs): | 209 from sympy.matrices.matrices import MatrixBase",
+          "S03: 140 def _new(cls, iterable, shape, **kwargs): | 141 shape, flat_list = cls._handle_ndarray_creation_inputs(iterable, shape, **kwargs) | 142 shape = Tuple(*map(_sympify, shape)) | 169 def _new(cls, iterable, shape, **kwargs): | 170 shape, flat_list = cls._handle_ndarray_creation_inputs(iterable, shape, **kwargs) | 171 flat_list = flatten(flat_list)",
+          "S04: 17  | 18 def __new__(cls, expr, *variables, **kwargs): | 19 obj = super().__new__(cls, expr, *variables, **kwargs) | 20 if isinstance(obj, ArrayDerivative):",
+          "S05: 991 >>> uint8.cast_check(-1)   # doctest: +ELLIPSIS | 992 Traceback (most recent call last): | 993 ... | 1000 >>> float32.cast_check(v10)  # doctest: +ELLIPSIS | 1001 Traceback (most recent call last): | 1002 ..."
+        ],
+        "traces": [
+          "S01: sympy.matrices.immutable.ImmutableSparseMatrix, sympy.matrices.matrices.MatrixBase, sympy.matrices.repmatrix.MutableRepMatrix, sympy.matrices.repmatrix.RepMatrix, sympy.core.containers",
+          "S02: sympy.tensor.array.ImmutableDenseNDimArray, sympy.tensor.array, sympy.tensor.array.SparseNDimArray, sympy.tensor.array.array_derivatives, sympy.tensor.array.array_derivatives.ArrayDerivative",
+          "S03: sympy.tensor.array.mutable_ndim_array, sympy.tensor.array.mutable_ndim_array.MutableNDimArray, sympy.tensor.array.ndim_array, sympy.tensor.array.ndim_array.ArrayKind, sympy.tensor.array.ndim_array.ImmutableNDimArray",
+          "S04: sympy.tensor.array.ndim_array, sympy.tensor.array.ndim_array.NDimArray, sympy.tensor.array.arrayop, sympy.tensor.array.arrayop.derive_by_array, sympy.matrices.common.MatrixCommon",
+          "S05: sympy.matrices.expressions.matexpr.MatrixElement, sympy.matrices.expressions.matexpr.MatrixSymbol, sympy.tensor.indexed, sympy.tensor.indexed.Indexed, sympy.utilities.iterables.iterable"
+        ]
+      }
+    },
+    {
+      "id": "93703d031155fb71eb6c",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/parsing/c/c_parser.py",
+        "S02": "sympy/utilities/_compilation/util.py",
+        "S03": "sympy/geometry/point.py",
+        "S04": "sympy/parsing/sympy_parser.py",
+        "S05": "sympy/geometry/plane.py"
+      },
+      "file_issue": "simpify gives `Imaginary coordinates are not permitted.` with evaluate(False)\n## Issue\r\n`with evaluate(False)` crashes unexpectedly with `Point2D`\r\n\r\n## Code\r\n```python\r\nimport sympy as sp\r\nwith sp.evaluate(False):\r\n  sp.S('Point2D(Integer(1),Integer(2))')\r\n```\r\n\r\n## Error\r\n```\r\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 1, in <module>\r\n  File \"/home/avinash/.local/lib/python3.8/site-packages/sympy/core/sympify.py\", line 472, in sympify\r\n    expr = parse_expr(a, local_dict=locals, transformations=transformations, evaluate=evaluate)\r\n  File \"/home/avinash/.local/lib/python3.8/site-packages/sympy/parsing/sympy_parser.py\", line 1026, in parse_expr\r\n    raise e from ValueError(f\"Error from parse_expr with transformed code: {code!r}\")\r\n  File \"/home/avinash/.local/lib/python3.8/site-packages/sympy/parsing/sympy_parser.py\", line 1017, in parse_expr\r\n    rv = eval_expr(code, local_dict, global_dict)\r\n  File \"/home/avinash/.local/lib/python3.8/site-packages/sympy/parsing/sympy_parser.py\", line 911, in eval_expr\r\n    expr = eval(\r\n  File \"<string>\", line 1, in <module>\r\n  File \"/home/avinash/.local/lib/python3.8/site-packages/sympy/geometry/point.py\", line 912, in __new__\r\n    args = Point(*args, **kwargs)\r\n  File \"/home/avinash/.local/lib/python3.8/site-packages/sympy/geometry/point.py\", line 153, in __new__\r\n    raise ValueError('Imaginary coordinates are not permitted.')\r\nValueError: Imaginary coordinates are not permitted.\r\n```\r\n\r\nHowever, it works without `with evaluate(False)`. Both of following commands work\r\n```python\r\nsp.S('Point2D(Integer(1),Integer(2))')\r\nsp.S('Point2D(Integer(1),Integer(2))', evaluate=False)\r\n```\n",
+      "views": {
+        "metrics": [
+          "S01: expr, parse, parser, call, integer, parsing, py, string, sympy, transform, decl, literal, stmt, init, operator, compound",
+          "S02: file, import, module, py, string, sympy, sha256, abspath, binary, command, compilation, compile, compiler, copy, cplus, depth",
+          "S03: new, coordinates, point, eval, geometry, point2, py, sympy, contains, direction, distance, collinear, dimension, intersection, scale, transform",
+          "S04: expr, evaluate, false, sympy, call, eval, parse, parser, parsing, py, implicit, application, multiplication, auto, convert, equals",
+          "S05: line, point, eval, geometry, new, py, sympy, value, plane, perpendicular, parallel, projection, ambient, angle, arbitrary, between"
+        ],
+        "logs": [
+          "S01: 3  | 4 cin = import_module('clang.cindex', import_kwargs = {'fromlist': ['cindex']}) | 5  | 8 C++ code into SymPy expression | 9 The module serves as a backend for SymPyExpression to parse C code | 10 It is also dependent on Clang's AST and SymPy's Codegen AST.",
+          "S02: 102 if not os.path.exists(src):  # Make sure source file extists | 103 raise FileNotFoundError(\"Source: `{}` does not exist\".format(src)) | 104  | 205  | 206 def import_module_from_file(filename, only_if_newer_than=None): | 207 \"\"\" Imports Python extension (from shared object file)",
+          "S03: 155 if any(a.is_number and im(a) for a in coords): | 156 raise ValueError('Imaginary coordinates are not permitted.') | 157 if not all(isinstance(a, Expr) for a in coords): | 409  | 410 >>> from sympy.geometry import Point, Line | 411 >>> p1, p2 = Point(1, 1), Point(4, 5)",
+          "S04: 325  | 326 >>> from sympy.parsing.sympy_parser import (parse_expr, | 327 ... standard_transformations, function_exponentiation) | 380  | 381 >>> from sympy.parsing.sympy_parser import (parse_expr, _token_splittable, | 382 ... standard_transformations, implicit_multiplication,",
+          "S05: 74 raise ValueError('Normal vector cannot be zero vector') | 75 return GeometryEntity.__new__(cls, p1, normal_vector, **kwargs) | 76  | 155  | 156 >>> from sympy.geometry import Plane, Ray | 157 >>> from sympy.abc import u, v, t, r"
+        ],
+        "traces": [
+          "S01: sympy.core.sympify, sympy.core.sympify.sympify, sympy.external.import_module, sympy.codegen.ast.FunctionCall, sympy.codegen.ast.Integer",
+          "S02: sympy.testing.pytest, sympy.testing.pytest.XFAIL",
+          "S03: sympy.core.Expr, sympy.core.parameters.global_parameters, sympy.core.sympify, sympy.core, sympy.core.S",
+          "S04: sympy.core, sympy.core.Symbol, sympy.core.basic, sympy.core.basic.Basic, sympy.core.function",
+          "S05: sympy.geometry.line, sympy.geometry.line.Line, sympy.geometry.line.Line3D, sympy.geometry.line.LinearEntity, sympy.geometry.line.LinearEntity3D"
+        ]
+      }
+    },
+    {
+      "id": "a43fe99525d93317f512",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/printing/mathml.py",
+        "S02": "sympy/codegen/ast.py",
+        "S03": "sympy/utilities/lambdify.py",
+        "S04": "sympy/printing/llvmjitcode.py",
+        "S05": "sympy/printing/theanocode.py"
+      },
+      "file_issue": "mathml printer for IndexedBase required\nWriting an `Indexed` object to MathML fails with a `TypeError` exception: `TypeError: 'Indexed' object is not iterable`:\r\n\r\n```\r\nIn [340]: sympy.__version__\r\nOut[340]: '1.0.1.dev'\r\n\r\nIn [341]: from sympy.abc import (a, b)\r\n\r\nIn [342]: sympy.printing.mathml(sympy.IndexedBase(a)[b])\r\n---------------------------------------------------------------------------\r\nTypeError                                 Traceback (most recent call last)\r\n<ipython-input-342-b32e493b70d3> in <module>()\r\n----> 1 sympy.printing.mathml(sympy.IndexedBase(a)[b])\r\n\r\n/dev/shm/gerrit/venv/stable-3.5/lib/python3.5/site-packages/sympy/printing/mathml.py in mathml(expr, **settings)\r\n    442 def mathml(expr, **settings):\r\n    443     \"\"\"Returns the MathML representation of expr\"\"\"\r\n--> 444     return MathMLPrinter(settings).doprint(expr)\r\n    445 \r\n    446 \r\n\r\n/dev/shm/gerrit/venv/stable-3.5/lib/python3.5/site-packages/sympy/printing/mathml.py in doprint(self, expr)\r\n     36         Prints the expression as MathML.\r\n     37         \"\"\"\r\n---> 38         mathML = Printer._print(self, expr)\r\n     39         unistr = mathML.toxml()\r\n     40         xmlbstr = unistr.encode('ascii', 'xmlcharrefreplace')\r\n\r\n/dev/shm/gerrit/venv/stable-3.5/lib/python3.5/site-packages/sympy/printing/printer.py in _print(self, expr, *args, **kwargs)\r\n    255                 printmethod = '_print_' + cls.__name__\r\n    256                 if hasattr(self, printmethod):\r\n--> 257                     return getattr(self, printmethod)(expr, *args, **kwargs)\r\n    258             # Unknown object, fall back to the emptyPrinter.\r\n    259             return self.emptyPrinter(expr)\r\n\r\n/dev/shm/gerrit/venv/stable-3.5/lib/python3.5/site-packages/sympy/printing/mathml.py in _print_Basic(self, e)\r\n    356     def _print_Basic(self, e):\r\n    357         x = self.dom.createElement(self.mathml_tag(e))\r\n--> 358         for arg in e:\r\n    359             x.appendChild(self._print(arg))\r\n    360         return x\r\n\r\nTypeError: 'Indexed' object is not iterable\r\n```\r\n\r\nIt also fails for more complex expressions where at least one element is Indexed.\n",
+      "views": {
+        "metrics": [
+          "S01: print, mathml, base, math, ml, printer, basic, tag, create, doprint, empty, printing, py, sympy, infinity, op",
+          "S02: type, base, complex, print, args, call, element, expr, iterable, kwargs, py, sympy, assignment, construct, augmented, check",
+          "S03: print, printer, args, doprint, expr, import, module, py, sympy, evaluator, flat, ident, indexes, lambdify, namespace, safe",
+          "S04: print, create, printer, args, base, empty, expr, indexed, printing, py, sympy, llvm, function, init, jit, add",
+          "S05: print, printer, basic, create, doprint, empty, printing, py, sympy, matrix, theano, mat, slice, symbol, applied, block"
+        ],
+        "logs": [
+          "S01: 260 x = self.dom.createElement('apply') | 261 x.appendChild(self.dom.createElement(self.mathml_tag(e))) | 262  | 303 x = self.dom.createElement('apply') | 304 x.appendChild(self.dom.createElement(self.mathml_tag(e))) | 305 bvar_elem = self.dom.createElement('bvar')",
+          "S02: 265 if isinstance(arg, Token): | 266 return printer._print(arg, *args, joiner=self._joiner(k, il), **kwargs) | 267 else: | 956 >>> uint8.cast_check(-1)   # doctest: +ELLIPSIS | 957 Traceback (most recent call last): | 958 ...",
+          "S03: 487 >>> g(x + 1) | 488 Traceback (most recent call last): | 489 ... | 641 >>> f(0) | 642 Traceback (most recent call last): | 643 ...",
+          "S04: 29 '''Convert expressions to LLVM IR''' | 30 def __init__(self, module, builder, fn, *args, **kwargs): | 31 self.func_arg_map = kwargs.pop(\"func_arg_map\", {}) | 33 raise ImportError(\"llvmlite is required for LLVMJITPrinter\") | 34 super(LLVMJitPrinter, self).__init__(*args, **kwargs) | 35 self.fp_type = ll.DoubleType()",
+          "S05: 151 op = mapping[type(expr)] | 152 children = [self._print(arg, **kwargs) for arg in expr.args] | 153 return op(*children) | 175 def _print_MatMul(self, expr, **kwargs): | 176 children = [self._print(arg, **kwargs) for arg in expr.args] | 177 result = children[0]"
+        ],
+        "traces": [
+          "S01: sympy.printing.printer, sympy.printing.printer.Printer, sympy.printing.conventions, sympy.printing.conventions.requires_partial, sympy.printing.conventions.split_super_sub",
+          "S02: sympy.matrices.expressions.matexpr.MatrixElement, sympy.printing.printer, sympy.printing.printer.printer_context, sympy.core.basic, sympy.core.basic.Basic",
+          "S03: sympy.printing.lambdarepr.NumExprPrinter, sympy.printing.pycode.NumPyPrinter, sympy.printing.pycode.SciPyPrinter, sympy.printing.pycode.SymPyPrinter, sympy.external.import_module",
+          "S04: sympy.IndexedBase, sympy.external.import_module, sympy.printing.printer, sympy.printing.printer.Printer, sympy",
+          "S05: sympy.external.import_module, sympy.printing.printer, sympy.printing.printer.Printer, sympy, sympy.core.compatibility"
+        ]
+      }
+    },
+    {
+      "id": "0ba71ce436930c5a817c",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/polys/monomials.py",
+        "S02": "sympy/printing/cxx.py",
+        "S03": "sympy/polys/rings.py",
+        "S04": "sympy/polys/polytools.py",
+        "S05": "sympy/polys/multivariate_resultants.py"
+      },
+      "file_issue": "itermonomials returns incorrect monomials when using min_degrees argument\n`itermonomials` returns incorrect monomials when using optional `min_degrees` argument\r\n\r\nFor example, the following code introduces three symbolic variables and generates monomials with max and min degree of 3:\r\n\r\n\r\n```\r\nimport sympy as sp\r\nfrom sympy.polys.orderings import monomial_key\r\n\r\nx1, x2, x3 = sp.symbols('x1, x2, x3')\r\nstates = [x1, x2, x3]\r\nmax_degrees = 3\r\nmin_degrees = 3\r\nmonomials = sorted(sp.itermonomials(states, max_degrees, min_degrees=min_degrees), \r\n                   key=monomial_key('grlex', states))\r\nprint(monomials)\r\n```\r\nThe code returns `[x3**3, x2**3, x1**3]`, when it _should_ also return monomials such as `x1*x2**2, x2*x3**2, etc...` that also have total degree of 3. This behaviour is inconsistent with the documentation that states that \r\n\r\n> A generator of all monomials `monom` is returned, such that either `min_degree <= total_degree(monom) <= max_degree`...\r\n\r\nThe monomials are also missing when `max_degrees` is increased above `min_degrees`.\n",
+      "views": {
+        "metrics": [
+          "S01: monomial, itermonomials, max, min, monomials, polys, sympy, div, gcd, lcm, mul, pow, init, ldiv, build, count",
+          "S02: print, using, max, min, sympy, printer, attach, cxx, method, base, beta, cxx11, cxx17, cxx98, ei, init",
+          "S03: monom, degree, degrees, monomial, generator, key, max, polys, sorted, symbols, sympy, ground, term, drop, gcd, new",
+          "S04: degree, all, symbols, key, monomial, polys, symbolic, total, max, sorted, sympy, list, poly, factor, roots, sqf",
+          "S05: degree, degrees, max, monomials, polys, sympy, dixon, resultant, init, ksy, matrix, certain, coefficients, columns, delete, entries"
+        ],
+        "logs": [
+          "S01: 20  | 21 A generator of all monomials ``monom`` is returned, such that | 22 either | 49 >>> from sympy.polys.monomials import itermonomials | 50 >>> from sympy.polys.orderings import monomial_key | 51 >>> from sympy.abc import x, y",
+          "S02: 65  | 66 def _attach_print_method(cls, sympy_name, func_name): | 67 meth_name = '_print_%s' % sympy_name | 68 if hasattr(cls, meth_name):",
+          "S03: 1813 >>> from sympy.polys.domains import ZZ | 1814 >>> from sympy.polys.orderings import lex, grlex | 1815  | 1839 >>> from sympy.polys.domains import ZZ | 1840 >>> from sympy.polys.orderings import lex, grlex | 1841 ",
+          "S04: 4470  | 4471 sympy.polys.polytools.Poly.total_degree | 4472 degree_list | 4513 ======== | 4514 >>> from sympy import total_degree, Poly | 4515 >>> from sympy.abc import x, y",
+          "S05: 168 # list of column headers of the Dixon matrix. | 169 monomials = itermonomials(self.variables, max_degrees) | 170 monomials = sorted(monomials, reverse=True, | 302 # A list of the d_max of each polynomial. | 303 self.degrees = [total_degree(poly, *self.variables) for poly | 304 in self.polynomials]"
+        ],
+        "traces": [
+          "S01: sympy.polys.polyerrors, sympy.polys.polyerrors.ExactQuotientFailed, sympy.polys.polyutils, sympy.polys.polyutils.PicklableWithSlots, sympy.polys.polyutils.dict_from_expr",
+          "S02: sympy.Max, sympy.Min, sympy, sympy.codegen.ast, sympy.codegen.ast.Type",
+          "S03: sympy.polys.monomials.MonomialOps, sympy.polys.monomials, sympy.polys.orderings, sympy.polys.orderings.lex, sympy.core.symbol.symbols",
+          "S04: sympy.polys.orderings.monomial_key, sympy.polys.monomials.Monomial, sympy.polys.monomials, sympy.polys.orderings, sympy.polys",
+          "S05: sympy.polys.orderings.monomial_key, sympy.polys.monomials.itermonomials, sympy.polys.monomials.monomial_deg, sympy.polys.polytools.total_degree, sympy.polys.monomials"
+        ]
+      }
+    },
+    {
+      "id": "f1f897f431dbc98fb38c",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/external/importtools.py",
+        "S02": "sympy/polys/agca/homomorphisms.py",
+        "S03": "sympy/matrices/expressions/matmul.py",
+        "S04": "sympy/physics/quantum/matrixutils.py",
+        "S05": "sympy/utilities/lambdify.py"
+      },
+      "file_issue": "@ (__matmul__) should fail if one argument is not a matrix\n```\r\n>>> A = Matrix([[1, 2], [3, 4]])\r\n>>> B = Matrix([[2, 3], [1, 2]])\r\n>>> A@B\r\nMatrix([\r\n[ 4,  7],\r\n[10, 17]])\r\n>>> 2@B\r\nMatrix([\r\n[4, 6],\r\n[2, 4]])\r\n```\r\n\r\nRight now `@` (`__matmul__`) just copies `__mul__`, but it should actually only work if the multiplication is actually a matrix multiplication. \r\n\r\nThis is also how NumPy works\r\n\r\n```\r\n>>> import numpy as np\r\n>>> a = np.array([[1, 2], [3, 4]])\r\n>>> 2*a\r\narray([[2, 4],\r\n       [6, 8]])\r\n>>> 2@a\r\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 1, in <module>\r\nValueError: Scalar operands are not allowed, use '*' instead\r\n```\n",
+      "views": {
+        "metrics": [
+          "S01: import, module, py, sympy, debug, external, importtools",
+          "S02: module, mul, matrix, scalar, call, py, codomain, domain, quotient, restrict, homomorphism, image, kernel, add, apply, compose",
+          "S03: mul, matmul, only, py, eval, coeff, mat, matrices, adjoint, any, args, cnc, determinant, doit, entry, explicit",
+          "S04: matrix, numpy, py, scalar, scipy, sparse, sympy, product, tensor, eye, zero, zeros, dagger, flatten, matrixutils, ndarray",
+          "S05: array, import, module, py, lambdify, namespace, sub, args, expr, function, imp, implemented, isiter, lambdastr, present, sympy"
+        ],
+        "logs": [
+          "S01: 84  | 85 >>> numpy = import_module('numpy') | 86  | 87 >>> numpy = import_module('numpy', min_python_version=(2, 7), | 88 ... warn_old_version=False)",
+          "S02: 52 - _apply | 53 - _mul_scalar | 54 - _compose | 636 >>> homomorphism(S/[(0, x)], T, [0, [x**2, 0]]) | 637 Traceback (most recent call last): | 638 ...",
+          "S03: 21  | 22 >>> from sympy import MatMul, MatrixSymbol | 23 >>> A = MatrixSymbol('A', 5, 4) | 160  | 161 >>> from sympy import MatrixSymbol, eye, Matrix, MatMul, pprint | 162 >>> from sympy.matrices.expressions.matmul import merge_explicit",
+          "S04: 28  | 29 np = import_module('numpy') | 30 if not np: | 52 def sympy_to_numpy(m, **options): | 53 \"\"\"Convert a sympy Matrix/complex number to a numpy matrix or scalar.\"\"\" | 54 if not np:",
+          "S05: 101  | 102 The argument module has to be one of the following strings: \"math\", | 103 \"mpmath\", \"numpy\", \"sympy\", \"tensorflow\". | 162 If not specified differently by the user, ``modules`` defaults to | 163 ``[\"numpy\"]`` if NumPy is installed, and ``[\"math\", \"mpmath\", \"sympy\"]`` | 164 if it isn't, that is, SymPy functions are replaced as far as possible by"
+        ],
+        "traces": [
+          "S01: sympy.core.compatibility, sympy.core.compatibility.string_types",
+          "S02: sympy.matrices.Matrix, sympy.polys.agca.modules.FreeModule, sympy.polys.agca.modules.Module, sympy.polys.agca.modules.QuotientModule, sympy.polys.agca.modules.SubModule",
+          "S03: sympy.ImmutableMatrix, sympy.Mul, sympy.core.Mul, sympy.matrices.expressions.matexpr.MatrixExpr, sympy.matrices.expressions.matexpr.ZeroMatrix",
+          "S04: sympy.external.import_module, sympy.Matrix, sympy, sympy.Expr, sympy.I",
+          "S05: sympy.external.import_module, sympy.printing.pycode.NumPyPrinter, sympy.printing.lambdarepr.NumExprPrinter, sympy.printing.pycode.SymPyPrinter, sympy"
+        ]
+      }
+    },
+    {
+      "id": "444f33de5ba9d033b5fa",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/utilities/runtests.py",
+        "S02": "sympy/parsing/mathematica.py",
+        "S03": "sympy/printing/mathematica.py",
+        "S04": "sympy/interactive/session.py",
+        "S05": "sympy/matrices/expressions/matexpr.py"
+      },
+      "file_issue": "mathematica_code gives wrong output with Max\nIf I run the code\r\n\r\n```\r\nx = symbols('x')\r\nmathematica_code(Max(x,2))\r\n```\r\n\r\nthen I would expect the output `'Max[x,2]'` which is valid Mathematica code but instead I get `'Max(2, x)'` which is not valid Mathematica code.\n",
+      "views": {
+        "metrics": [
+          "S01: run, output, test, py, init, sym, doc, doctest, tests, write, check, dir, entering, exception, fail, file",
+          "S02: mathematica, convert, function, apply, args, check, compile, deco, dictionary, init, initialize, input, one, parse, parser, parsing",
+          "S03: mathematica, print, infinity, derivative, function, init, integral, list, mul, negative, pi, pow, printer, printing, py, sum",
+          "S04: run, symbols, init, session, int, automatic, enable, py, cell, console, handler, integer, interactive, ipython, make, message",
+          "S05: symbols, valid, eval, matrix, new, conjugate, entry, transpose, inverse, shape, adjoint, coeff, cols, derivative, determinant, doit"
+        ],
+        "logs": [
+          "S01: 103 \"\"\" | 104 s = self._checker.output_difference(example, got, self.optionflags) | 105 s = s.encode('raw_unicode_escape').decode('utf8', 'ignore') | 156  | 157 def run_in_subprocess_with_hash_randomization( | 158 function, function_args=(),",
+          "S02: 7  | 8 def mathematica(s, additional_translations=None): | 9 '''Users can add their own translation dictionary | 12 Out[1]: 2 | 13 In [2]: mathematica('F[7,5,3]', {'F[*x]':'Max(*x)*Min(*x)'}) | 14 Out[2]: 21",
+          "S03: 1 \"\"\" | 2 Mathematica code printer | 3 \"\"\" | 125  | 126 >>> from sympy import mathematica_code as mcode, symbols, sin | 127 >>> x = symbols('x')",
+          "S04: 12 from sympy import * | 13 x, y, z, t = symbols('x y z t') | 14 k, m, n = symbols('k m n', integer=True) | 15 f, g, h = symbols('f g h', cls=Function)",
+          "S05: 208 from sympy import symbols, Dummy, Lambda, Trace | 209 i, j, m, n = symbols(\"i j m n\", cls=Dummy) | 210 M = self._entry(i, j, expand=False) | 276  | 277 def valid_index(self, i, j): | 278 def is_valid(idx):"
+        ],
+        "traces": [
+          "S01: sympy, sympy.core.cache, sympy.core.cache.USE_CACHE, sympy.core.cache.clear_cache, sympy.core.compatibility",
+          "S02: sympy, sympy.sympify",
+          "S03: sympy.printing.codeprinter, sympy.printing.codeprinter.CodePrinter, sympy.printing.precedence, sympy.printing.precedence.precedence, sympy.printing.str",
+          "S04: sympy, sympy.SYMPY_DEBUG, sympy.__version__, sympy.core.compatibility, sympy.core.compatibility.StringIO",
+          "S05: sympy.symbols, sympy, sympy.Add, sympy.Dummy, sympy.I"
+        ]
+      }
+    },
+    {
+      "id": "024151f9fa4bec1aeda4",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/functions/elementary/exponential.py",
+        "S02": "sympy/functions/elementary/miscellaneous.py",
+        "S03": "sympy/integrals/rubi/utility_function.py",
+        "S04": "sympy/functions/elementary/complexes.py",
+        "S05": "sympy/functions/elementary/piecewise.py"
+      },
+      "file_issue": "`refine()` does not understand how to simplify complex arguments\nJust learned about the refine-function, which would come in handy frequently for me.  But\r\n`refine()` does not recognize that argument functions simplify for real numbers.\r\n\r\n```\r\n>>> from sympy import *                                                     \r\n>>> var('a,x')                                                              \r\n>>> J = Integral(sin(x)*exp(-a*x),(x,0,oo))                                     \r\n>>> J.doit()\r\n\tPiecewise((1/(a**2 + 1), 2*Abs(arg(a)) < pi), (Integral(exp(-a*x)*sin(x), (x, 0, oo)), True))\r\n>>> refine(J.doit(),Q.positive(a))                                                 \r\n        Piecewise((1/(a**2 + 1), 2*Abs(arg(a)) < pi), (Integral(exp(-a*x)*sin(x), (x, 0, oo)), True))\r\n>>> refine(abs(a),Q.positive(a))                                            \r\n\ta\r\n>>> refine(arg(a),Q.positive(a))                                            \r\n\targ(a)\r\n```\r\nI cann't find any open issues identifying this.  Easy to fix, though.\r\n\r\n\n",
+      "views": {
+        "metrics": [
+          "S01: exp, real, complex, positive, abs, functions, refine, simplify, sin, sympy, eval, extended, base, rewrite, term, algebraic",
+          "S02: piecewise, positive, abs, arguments, find, function, functions, real, sympy, eval, rewrite, new, args, fdiff, heaviside, max",
+          "S03: function, simplify, integral, exp, sin, complex, fix, positive, doit, real, easy, find, pi, piecewise, sympy, cons",
+          "S04: abs, real, argument, complex, piecewise, arg, doit, functions, positive, simplify, sympy, eval, rewrite, conjugate, derivative, adjoint",
+          "S05: piecewise, simplify, arguments, doit, functions, integral, sympy, eval, cond, expr, rewrite, handler, new, adjoint, attr, clip"
+        ],
+        "logs": [
+          "S01: 47  | 48 >>> from sympy.functions import exp | 49 >>> from sympy.abc import x | 141  | 142 >>> from sympy import exp_polar, pi, I, exp | 143 ",
+          "S02: 135  | 136 >>> (x + 1/sqrt(x)).find(lambda i: i.is_Pow and abs(i.exp) is S.Half) | 137 {1/sqrt(x)} | 275  | 276 >>> from sympy import real_root | 277 >>> real_root(_)",
+          "S03: 58 False | 59 >>> from sympy.integrals.rubi.utility_function import rubi_exp | 60 >>> isinstance(rubi_exp(2), Pow) | 76  | 77 >>> from sympy.integrals.rubi.utility_function import rubi_exp, rubi_log | 78 >>> a = rubi_exp(2)",
+          "S04: 447 def _eval_rewrite_as_Abs(self, arg, **kwargs): | 448 return Piecewise((0, Eq(arg, 0)), (arg / Abs(arg), True)) | 449  | 1194  | 1195 >>> from sympy import exp_polar, principal_branch, oo, I, pi | 1196 >>> from sympy.abc import z",
+          "S05: 77  | 78 >>> from sympy import Piecewise, log, piecewise_fold | 79 >>> from sympy.abc import x, y | 1126  | 1127 >>> from sympy.functions.elementary.piecewise import _clip | 1128 >>> from sympy import Tuple"
+        ],
+        "traces": [
+          "S01: sympy.core.function.ArgumentIndexError, sympy.functions.elementary.complexes.Abs, sympy.functions.elementary.trigonometric.sin, sympy.Abs, sympy.arg",
+          "S02: sympy.core.function.ArgumentIndexError, sympy.functions.elementary.complexes.Abs, sympy.functions.elementary.piecewise, sympy.functions.elementary.piecewise.Piecewise, sympy.core.Function",
+          "S03: sympy.functions.elementary.complexes.Abs, sympy.functions.sin, sympy.functions.special.elliptic_integrals.elliptic_pi, sympy.functions.special.hyper.TupleArg, sympy.Function",
+          "S04: sympy.core.function.ArgumentIndexError, sympy.core.numbers.oo, sympy.core.numbers.pi, sympy.functions.elementary.complexes.arg, sympy.functions.elementary.exponential.exp",
+          "S05: sympy.Integral, sympy.core.Function, sympy.core.numbers, sympy.core.numbers.NumberSymbol, sympy.core.numbers.Rational"
+        ]
+      }
+    },
+    {
+      "id": "be1ebe0c865c42ddc5b0",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/solvers/solvers.py",
+        "S02": "sympy/interactive/session.py",
+        "S03": "sympy/interactive/printing.py",
+        "S04": "sympy/polys/domains/realfield.py",
+        "S05": "sympy/polys/domains/domain.py"
+      },
+      "file_issue": "Wrong result with apart\n```\r\nPython 3.6.0 |Continuum Analytics, Inc.| (default, Dec 23 2016, 12:22:00) \r\nType \"copyright\", \"credits\" or \"license\" for more information.\r\n\r\nIPython 5.1.0 -- An enhanced Interactive Python.\r\n?         -> Introduction and overview of IPython's features.\r\n%quickref -> Quick reference.\r\nhelp      -> Python's own help system.\r\nobject?   -> Details about 'object', use 'object??' for extra details.\r\n\r\nIn [1]: from sympy import symbols\r\n\r\nIn [2]: a = symbols('a', real=True)\r\n\r\nIn [3]: t = symbols('t', real=True, negative=False)\r\n\r\nIn [4]: bug = a * (-t + (-t + 1) * (2 * t - 1)) / (2 * t - 1)\r\n\r\nIn [5]: bug.subs(a, 1)\r\nOut[5]: (-t + (-t + 1)*(2*t - 1))/(2*t - 1)\r\n\r\nIn [6]: bug.subs(a, 1).apart()\r\nOut[6]: -t + 1/2 - 1/(2*(2*t - 1))\r\n\r\nIn [7]: bug.subs(a, 1).apart(t)\r\nOut[7]: -t + 1/2 - 1/(2*(2*t - 1))\r\n\r\nIn [8]: bug.apart(t)\r\nOut[8]: -a*t\r\n\r\nIn [9]: import sympy; sympy.__version__\r\nOut[9]: '1.0'\r\n```\nWrong result with apart\n```\r\nPython 3.6.0 |Continuum Analytics, Inc.| (default, Dec 23 2016, 12:22:00) \r\nType \"copyright\", \"credits\" or \"license\" for more information.\r\n\r\nIPython 5.1.0 -- An enhanced Interactive Python.\r\n?         -> Introduction and overview of IPython's features.\r\n%quickref -> Quick reference.\r\nhelp      -> Python's own help system.\r\nobject?   -> Details about 'object', use 'object??' for extra details.\r\n\r\nIn [1]: from sympy import symbols\r\n\r\nIn [2]: a = symbols('a', real=True)\r\n\r\nIn [3]: t = symbols('t', real=True, negative=False)\r\n\r\nIn [4]: bug = a * (-t + (-t + 1) * (2 * t - 1)) / (2 * t - 1)\r\n\r\nIn [5]: bug.subs(a, 1)\r\nOut[5]: (-t + (-t + 1)*(2*t - 1))/(2*t - 1)\r\n\r\nIn [6]: bug.subs(a, 1).apart()\r\nOut[6]: -t + 1/2 - 1/(2*(2*t - 1))\r\n\r\nIn [7]: bug.subs(a, 1).apart(t)\r\nOut[7]: -t + 1/2 - 1/(2*(2*t - 1))\r\n\r\nIn [8]: bug.apart(t)\r\nOut[8]: -a*t\r\n\r\nIn [9]: import sympy; sympy.__version__\r\nOut[9]: '1.0'\r\n```\n",
+      "views": {
+        "metrics": [
+          "S01: system, quick, sympy, solve, linear, det, solvers, assumptions, base, bases, canonical, check, checksol, coeffs, cov, denoms",
+          "S02: interactive, python, symbols, sympy, init, session, int, automatic, enable, py, cell, console, handler, integer, ipython, make",
+          "S03: interactive, python, result, sympy, print, latex, printing, init, ipython, matplotlib, wrapper, display, displayhook, plain, png, preview",
+          "S04: sympy, python, real, default, field, gmpy, precision, qq, zz, almosteq, complex, domains, dps, eq, exact, gcd",
+          "S05: python, sympy, real, negative, symbols, type, field, ring, domain, gmpy, polynomial, algebraic, convert, ff, frac, gcdex"
+        ],
+        "logs": [
+          "S01: 428 system with as many zeros as possible; this is very expensive | 429 'quick=True (default is False)' | 430 when using particular=True, use a fast heuristic instead to find a | 2085 N = len(symbols) | 2086 bestsol = minsolve_linear_system(system, *symbols, quick=True) | 2087 n0 = len([x for x in bestsol.values() if x != 0])",
+          "S02: 61  | 62 args = shell_name, sympy_version, python_version, ARCH, ', '.join(info) | 63 message = \"%s console for SymPy %s (Python %s-%s) (%s)\\n\" % args | 99 >>> from __future__ import division | 100 >>> from sympy.interactive.session import int_to_Integer | 101 >>> from sympy import Integer",
+          "S03: 15 def _init_python_printing(stringify_func, **settings): | 16 \"\"\"Setup printing in Python interactive session. \"\"\" | 17 import sys | 314  | 315 >>> from sympy.interactive import init_printing | 316 >>> from sympy import Symbol, sqrt",
+          "S04: 1 \"\"\"Implementation of :class:`RealField` class. \"\"\" | 2  | 19  | 20 is_RealField = is_RR = True | 21 ",
+          "S05: 32 is_RationalField = is_QQ = False | 33 is_RealField = is_RR = False | 34 is_ComplexField = is_CC = False | 116 if isinstance(element, float): | 117 parent = RealField(tol=False) | 118 return self.convert_from(parent(element), parent)"
+        ],
+        "traces": [
+          "S01: sympy.core.compatibility.default_sort_key, sympy.solvers.bivariate.bivariate_type, sympy.solvers.polysys.solve_poly_system, sympy.core, sympy.core.Add",
+          "S02: sympy.__version__, sympy.external.import_module, sympy.interactive.printing, sympy.interactive.printing.init_printing, sympy",
+          "S03: sympy, sympy.Basic, sympy.core.basic, sympy.core.basic.Basic, sympy.core.compatibility",
+          "S04: sympy.core.numbers, sympy.core.numbers.Float, sympy.polys.domains, sympy.polys.domains.QQ, sympy.polys.domains.characteristiczero",
+          "S05: sympy.polys.domains.PythonIntegerRing, sympy.polys.domains.RealField, sympy.utilities.default_sort_key, sympy.core, sympy.core.Basic"
+        ]
+      }
+    },
+    {
+      "id": "0bfd4f0145e993f68497",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/printing/rust.py",
+        "S02": "sympy/logic/boolalg.py",
+        "S03": "sympy/printing/repr.py",
+        "S04": "sympy/printing/lambdarepr.py",
+        "S05": "sympy/printing/theanocode.py"
+      },
+      "file_issue": "Inconsistency when simplifying (-a)**x * a**(-x), a a positive integer\nCompare:\r\n\r\n```\r\n>>> a = Symbol('a', integer=True, positive=True)\r\n>>> e = (-a)**x * a**(-x)\r\n>>> f = simplify(e)\r\n>>> print(e)\r\na**(-x)*(-a)**x\r\n>>> print(f)\r\n(-1)**x\r\n>>> t = -S(10)/3\r\n>>> n1 = e.subs(x,t)\r\n>>> n2 = f.subs(x,t)\r\n>>> print(N(n1))\r\n-0.5 + 0.866025403784439*I\r\n>>> print(N(n2))\r\n-0.5 + 0.866025403784439*I\r\n```\r\n\r\nvs\r\n\r\n```\r\n>>> a = S(2)\r\n>>> e = (-a)**x * a**(-x)\r\n>>> f = simplify(e)\r\n>>> print(e)\r\n(-2)**x*2**(-x)\r\n>>> print(f)\r\n(-1)**x\r\n>>> t = -S(10)/3\r\n>>> n1 = e.subs(x,t)\r\n>>> n2 = f.subs(x,t)\r\n>>> print(N(n1))\r\n0.5 - 0.866025403784439*I\r\n>>> print(N(n2))\r\n-0.5 + 0.866025403784439*I\r\n```\n",
+      "views": {
+        "metrics": [
+          "S01: print, integer, symbol, true, matrix, rust, boolean, infinity, assignment, base, bool, caller, comment, const, declare, dummy",
+          "S02: simplify, integer, compare, symbol, true, eval, nnf, set, boolean, new, args, distribute, term, binary, check, cnf",
+          "S03: print, symbol, integer, true, element, function, rational, base, boolean, extension, field, frac, fraction, number, poly, predicate",
+          "S04: print, symbol, true, printer, boolean, lambdarepr, blacklisted, doprint, expr, false, function, imaginary, ite, lambda, max, min",
+          "S05: print, symbol, integer, matrix, theano, printer, slice, applied, basic, block, dense, derivative, dim, doprint, empty, factorial"
+        ],
+        "logs": [
+          "S01: 282 elif expr.is_number: | 283 return self._print(expr, _type=True) | 284 else: | 350  | 351 def _print_Integer(self, expr, _type=False): | 352 ret = super(RustCodePrinter, self)._print_Integer(expr)",
+          "S02: 116  | 117 def to_nnf(self, simplify=True): | 118 # override where necessary | 128 >>> from sympy import Symbol, Eq, Or, And | 129 >>> x = Symbol('x', real=True) | 130 >>> Eq(x, 0).as_set()",
+          "S03: 75  | 76 def _print_NumberSymbol(self, expr): | 77 return str(expr) | 78  | 79 def _print_Integer(self, expr): | 80 return 'Integer(%i)' % expr.p",
+          "S04: 48  | 49 def _print_BooleanTrue(self, expr): | 50 return \"True\" | 62  | 63 def _print_NumberSymbol(self, expr): | 64 return str(expr)",
+          "S05: 73  | 74 def _print_Symbol(self, s, dtypes={}, broadcastables={}): | 75 dtype = dtypes.get(s, 'floatX') | 105  | 106 def _print_MatrixSymbol(self, X, dtypes={}, **kwargs): | 107 dtype = dtypes.get(X, 'floatX')"
+        ],
+        "traces": [
+          "S01: sympy.core, sympy.core.Float, sympy.core.Lambda, sympy.core.Rational, sympy.core.S",
+          "S02: sympy.core.symbol, sympy.core.symbol.Symbol, sympy.simplify.simplify, sympy.simplify.simplify.simplify, sympy",
+          "S03: sympy.core.compatibility, sympy.core.compatibility.range, sympy.core.function, sympy.core.function.AppliedUndef, sympy.printing.printer",
+          "S04: sympy, sympy.Max, sympy.Min, sympy.Piecewise, sympy.external",
+          "S05: sympy, sympy.core.compatibility, sympy.core.compatibility.range, sympy.external, sympy.external.import_module"
+        ]
+      }
+    },
+    {
+      "id": "c52209fbb66637ea89d7",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/printing/lambdarepr.py",
+        "S02": "sympy/simplify/trigsimp.py",
+        "S03": "sympy/strategies/core.py",
+        "S04": "sympy/simplify/fu.py",
+        "S05": "sympy/codegen/ast.py"
+      },
+      "file_issue": "simplify(cos(x)**I): Invalid comparison of complex I (fu.py)\n```\r\n>>> from sympy import *\r\n>>> x = Symbol('x')\r\n>>> print(simplify(cos(x)**I))\r\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 1, in <module>\r\n  File \"/home/e/se/sympy/simplify/simplify.py\", line 587, in simplify\r\n    expr = trigsimp(expr, deep=True)\r\n  File \"/home/e/se/sympy/simplify/trigsimp.py\", line 508, in trigsimp\r\n    return trigsimpfunc(expr)\r\n  File \"/home/e/se/sympy/simplify/trigsimp.py\", line 501, in <lambda>\r\n    'matching': (lambda x: futrig(x)),\r\n  File \"/home/e/se/sympy/simplify/trigsimp.py\", line 1101, in futrig\r\n    e = bottom_up(e, lambda x: _futrig(x, **kwargs))\r\n  File \"/home/e/se/sympy/simplify/simplify.py\", line 1081, in bottom_up\r\n    rv = F(rv)\r\n  File \"/home/e/se/sympy/simplify/trigsimp.py\", line 1101, in <lambda>\r\n    e = bottom_up(e, lambda x: _futrig(x, **kwargs))\r\n  File \"/home/e/se/sympy/simplify/trigsimp.py\", line 1169, in _futrig\r\n    e = greedy(tree, objective=Lops)(e)\r\n  File \"/home/e/se/sympy/strategies/core.py\", line 115, in minrule\r\n    return min([rule(expr) for rule in rules], key=objective)\r\n  File \"/home/e/se/sympy/strategies/core.py\", line 115, in <listcomp>\r\n    return min([rule(expr) for rule in rules], key=objective)\r\n  File \"/home/e/se/sympy/strategies/core.py\", line 44, in chain_rl\r\n    expr = rule(expr)\r\n  File \"/home/e/se/sympy/simplify/fu.py\", line 566, in TR6\r\n    return _TR56(rv, cos, sin, lambda x: 1 - x, max=max, pow=pow)\r\n  File \"/home/e/se/sympy/simplify/fu.py\", line 524, in _TR56\r\n    return bottom_up(rv, _f)\r\n  File \"/home/e/se/sympy/simplify/simplify.py\", line 1081, in bottom_up\r\n    rv = F(rv)\r\n  File \"/home/e/se/sympy/simplify/fu.py\", line 504, in _f\r\n    if (rv.exp < 0) == True:\r\n  File \"/home/e/se/sympy/core/expr.py\", line 406, in __lt__\r\n    raise TypeError(\"Invalid comparison of complex %s\" % me)\r\nTypeError: Invalid comparison of complex I\r\n```\n",
+      "views": {
+        "metrics": [
+          "S01: print, expr, lambda, pow, py, symbol, sympy, true, boolean, lambdarepr, printer, blacklisted, doprint, false, function, imaginary",
+          "S02: trigsimp, futrig, exp, expr, py, simplify, sympy, groebnersimp, traverse, analyse, build, div, dotrig, eapply, exptrigsimp, fpowxgpow",
+          "S03: rl, chain, core, minrule, py, strategies, sympy, debug, null, one, safe, switch, condition, conditioned, exhaust, exhaustive",
+          "S04: fu, cos, pow, py, simplify, sin, sympy, tr56, tr6, ok, trig, addends, common, factorize, hyper, osborne",
+          "S05: type, max, min, complex, print, call, expr, kwargs, py, sympy, assignment, construct, augmented, check, function, base"
+        ],
+        "logs": [
+          "S01: 56  | 57 def _print_Pow(self, expr, **kwargs): | 58 # XXX Temporary workaround. Should python math printer be | 59 # isolated from PythonCodePrinter? | 60 return super(PythonCodePrinter, self)._print_Pow(expr, **kwargs) | 61 ",
+          "S02: 445  | 446 >>> from sympy import trigsimp, sin, cos, log | 447 >>> from sympy.abc import x, y | 640  | 641 >>> from sympy import trigsimp, sin, cos, log, cosh, sinh, tan, cot | 642 >>> from sympy.abc import x, y",
+          "S03: 41 \"\"\" | 42 def chain_rl(expr): | 43 for rule in rules: | 114 def minrule(expr): | 115 return min([rule(expr) for rule in rules], key=objective) | 116 return minrule",
+          "S04: 544 \"\"\" | 545 return _TR56(rv, sin, cos, lambda x: 1 - x, max=max, pow=pow) | 546  | 565 \"\"\" | 566 return _TR56(rv, cos, sin, lambda x: 1 - x, max=max, pow=pow) | 567 ",
+          "S05: 957 >>> uint8.cast_check(-1)   # doctest: +ELLIPSIS | 958 Traceback (most recent call last): | 959 ... | 966 >>> float32.cast_check(v10)  # doctest: +ELLIPSIS | 967 Traceback (most recent call last): | 968 ..."
+        ],
+        "traces": [
+          "S01: sympy.printing.pycode.NumPyPrinter, sympy.utilities.default_sort_key, sympy.printing.pycode, sympy.printing.pycode.MpmathPrinter, sympy.printing.pycode.PythonCodePrinter",
+          "S02: sympy.simplify.fu.TR6, sympy.strategies.tree.greedy, sympy.core.Expr, sympy.simplify.fu, sympy.simplify.fu.L",
+          "S03: sympy.core.compatibility, sympy.core.compatibility.get_function_name",
+          "S04: sympy.strategies.tree.greedy, sympy.core.expr, sympy.core.expr.Expr, sympy.core.power.Pow, sympy.core.symbol",
+          "S05: sympy.core.Symbol, sympy.core.expr, sympy.core.expr.Expr, sympy.core.relational.Lt, sympy.core"
+        ]
+      }
+    },
+    {
+      "id": "03daebbf7065f87f286a",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/physics/units/unitsystem.py",
+        "S02": "sympy/physics/units/quantities.py",
+        "S03": "sympy/physics/units/systems/si.py",
+        "S04": "sympy/physics/units/dimensions.py",
+        "S05": "sympy/physics/units/util.py"
+      },
+      "file_issue": "collect_factor_and_dimension does not detect equivalent dimensions in addition\nCode to reproduce:\r\n```python\r\nfrom sympy.physics import units\r\nfrom sympy.physics.units.systems.si import SI\r\n\r\nv1 = units.Quantity('v1')\r\nSI.set_quantity_dimension(v1, units.velocity)\r\nSI.set_quantity_scale_factor(v1, 2 * units.meter / units.second)\r\n\r\na1 = units.Quantity('a1')\r\nSI.set_quantity_dimension(a1, units.acceleration)\r\nSI.set_quantity_scale_factor(a1, -9.8 * units.meter / units.second**2)\r\n\r\nt1 = units.Quantity('t1')\r\nSI.set_quantity_dimension(t1, units.time)\r\nSI.set_quantity_scale_factor(t1, 5 * units.second)\r\n\r\nexpr1 = a1*t1 + v1\r\nSI._collect_factor_and_dimension(expr1)\r\n```\r\nResults in:\r\n```\r\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 1, in <module>\r\n  File \"C:\\Python\\Python310\\lib\\site-packages\\sympy\\physics\\units\\unitsystem.py\", line 179, in _collect_factor_and_dimension\r\n    raise ValueError(\r\nValueError: Dimension of \"v1\" is Dimension(velocity), but it should be Dimension(acceleration*time)\r\n```\n",
+      "views": {
+        "metrics": [
+          "S01: dimension, units, factor, quantity, collect, physics, py, scale, sympy, unitsystem, system, unit, consistent, default, derived, dim",
+          "S02: dimension, factor, set, scale, collect, physics, py, quantity, sympy, units, eval, constant, global, abbrev, abs, convert",
+          "S03: physics, py, si, sympy, systems, units",
+          "S04: quantity, dimension, factor, scale, set, dimensions, equivalent, physics, py, sympy, units, dim, dependencies, dimensional, dims, name",
+          "S05: dimensions, factor, physics, py, quantity, scale, sympy, units, add, check, conversion, convert, dict, expr, matrix, simplify"
+        ],
+        "logs": [
+          "S01: 29  | 30 def __init__(self, base_units, units=(), name=\"\", descr=\"\", dimension_system=None, derived_units: tD | 31  | 61  | 62 def extend(self, base, units=(), name=\"\", description=\"\", dimension_system=None, derived_units: tDic | 63 \"\"\"Extend the current system into a new one.",
+          "S02: 48 deprecated_since_version=\"1.3\", | 49 active_deprecations_target=\"deprecated-quantity-dimension-scale-factor\" | 50 ) | 226  | 227 >>> from sympy.physics.units import speed_of_light, meter, second | 228 >>> speed_of_light",
+          "S03: 124  | 125 SI.set_quantity_scale_factor(tesla, volt*second/meter**2) | 126  | 214 SI.set_quantity_dimension(acceleration_due_to_gravity, acceleration) | 215 SI.set_quantity_scale_factor(acceleration_due_to_gravity, 9.80665*meter/second**2) | 216 ",
+          "S04: 105  | 106 >>> from sympy.physics.units import Dimension | 107 >>> length = Dimension('length') | 125  | 126 >>> from sympy.physics.units.systems.si import dimsys_SI | 127 >>> dimsys_SI.get_dimensional_dependencies(velocity)",
+          "S05: 61  | 62 >>> from sympy.physics.units import speed_of_light, meter, gram, second, day | 63 >>> from sympy.physics.units import mile, newton, kilogram, atomic_mass_constant | 142  | 143 >>> from sympy.physics.units.util import quantity_simplify | 144 >>> from sympy.physics.units.prefixes import kilo"
+        ],
+        "traces": [
+          "S01: sympy.physics.units.dimensions.Dimension, sympy.physics.units.dimensions._QuantityMapper, sympy.physics.units.Quantity, sympy.physics.units.dimensions, sympy.physics.units.quantities.Quantity",
+          "S02: sympy.physics.units.dimensions._QuantityMapper, sympy.physics.units.dimensions, sympy.physics.units, sympy.physics.units.UnitSystem, sympy.physics.units.prefixes",
+          "S03: sympy.physics.units.definitions.dimension_definitions.acceleration, sympy.physics.units.definitions.dimension_definitions.time, sympy.physics.units.definitions.dimension_definitions.velocity, sympy.physics.units.Dimension, sympy.physics.units.DimensionSystem",
+          "S04: sympy.physics.units.Quantity, sympy.physics.units.quantities.Quantity, sympy.physics.units, sympy.physics.units.prefixes, sympy.physics.units.prefixes.Prefix",
+          "S05: sympy.physics.units.dimensions.Dimension, sympy.physics.units.dimensions.DimensionSystem, sympy.physics.units.dimensions, sympy.physics.units.quantities.Quantity, sympy.physics.units.unitsystem"
+        ]
+      }
+    },
+    {
+      "id": "c8e79c9302fda5fa34c4",
+      "services": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "files": {
+        "S01": "sympy/printing/pycode.py",
+        "S02": "sympy/functions/elementary/trigonometric.py",
+        "S03": "sympy/assumptions/handlers/sets.py",
+        "S04": "sympy/printing/repr.py",
+        "S05": "sympy/printing/rust.py"
+      },
+      "file_issue": "can't simplify sin/cos with Rational?\nlatest cloned sympy, python 3 on windows\r\nfirstly, cos, sin with symbols can be simplified; rational number can be simplified\r\n```python\r\nfrom sympy import *\r\n\r\nx, y = symbols('x, y', real=True)\r\nr = sin(x)*sin(y) + cos(x)*cos(y)\r\nprint(r)\r\nprint(r.simplify())\r\nprint()\r\n\r\nr = Rational(1, 50) - Rational(1, 25)\r\nprint(r)\r\nprint(r.simplify())\r\nprint()\r\n```\r\nsays\r\n```cmd\r\nsin(x)*sin(y) + cos(x)*cos(y)\r\ncos(x - y)\r\n\r\n-1/50\r\n-1/50\r\n```\r\n\r\nbut\r\n```python\r\nt1 = Matrix([sin(Rational(1, 50)), cos(Rational(1, 50)), 0])\r\nt2 = Matrix([sin(Rational(1, 25)), cos(Rational(1, 25)), 0])\r\nr = t1.dot(t2)\r\nprint(r)\r\nprint(r.simplify())\r\nprint()\r\n\r\nr = sin(Rational(1, 50))*sin(Rational(1, 25)) + cos(Rational(1, 50))*cos(Rational(1, 25))\r\nprint(r)\r\nprint(r.simplify())\r\nprint()\r\n\r\nprint(acos(r))\r\nprint(acos(r).simplify())\r\nprint()\r\n```\r\nsays\r\n```cmd\r\nsin(1/50)*sin(1/25) + cos(1/50)*cos(1/25)\r\nsin(1/50)*sin(1/25) + cos(1/50)*cos(1/25)\r\n\r\nsin(1/50)*sin(1/25) + cos(1/50)*cos(1/25)\r\nsin(1/50)*sin(1/25) + cos(1/50)*cos(1/25)\r\n\r\nacos(sin(1/50)*sin(1/25) + cos(1/50)*cos(1/25))\r\nacos(sin(1/50)*sin(1/25) + cos(1/50)*cos(1/25))\r\n```\r\n\r\n\n",
+      "views": {
+        "metrics": [
+          "S01: print, matrix, dot, number, python, rational, sympy, printer, py, infinity, base, const, format, function, known, mod",
+          "S02: real, sin, cos, acos, rational, sympy, eval, rewrite, term, fdiff, leading, pow, taylor, inverse, period, atan",
+          "S03: number, matrix, rational, real, sin, sympy, ask, handler, add, expr, mul, pow, exp, log, element, cot",
+          "S04: print, rational, number, matrix, python, sympy, true, element, function, base, boolean, extension, field, frac, fraction, poly",
+          "S05: print, matrix, number, rational, sympy, true, rust, boolean, infinity, assignment, base, bool, caller, comment, const, declare"
+        ],
+        "logs": [
+          "S01: 190 return '({lhs} {op} {rhs})'.format(op=expr.rel_op, lhs=lhs, rhs=rhs) | 191 return super(PythonCodePrinter, self)._print_Relational(expr) | 192  | 210  | 211 def _print_MatrixBase(self, expr): | 212 name = expr.__class__.__name__",
+          "S02: 215  | 216 >>> from sympy import sin, pi | 217 >>> from sympy.abc import x | 491  | 492 >>> from sympy import cos, pi | 493 >>> from sympy.abc import x",
+          "S03: 135  | 136 Rational = staticmethod(CommonHandler.AlwaysTrue) | 137  | 407  | 408 Number, sin, cos, log, exp, re, im, NumberSymbol, Abs, ImaginaryUnit = \\ | 409 [staticmethod(CommonHandler.AlwaysTrue)]*10 # they are all complex functions or expressions",
+          "S04: 72  | 73 def _print_RationalConstant(self, expr): | 74 return str(expr) | 136  | 137 def _print_PythonRational(self, expr): | 138 return \"%s(%d, %d)\" % (expr.__class__.__name__, expr.p, expr.q)",
+          "S05: 551  | 552 >>> from sympy import rust_code, symbols, Rational, sin, ceiling, Abs, Function | 553 >>> x, tau = symbols(\"x, tau\") | 608  | 609 >>> from sympy import Matrix, MatrixSymbol | 610 >>> mat = Matrix([x**2, Piecewise((x + 1, x > 0), (x, True)), sin(x)])"
+        ],
+        "traces": [
+          "S01: sympy.core, sympy.core.S, sympy.core.sympify, sympy.functions.elementary.piecewise, sympy.functions.elementary.piecewise.Piecewise",
+          "S02: sympy.core.numbers.Rational, sympy.utilities.iterables.numbered_symbols, sympy, sympy.Heaviside, sympy.Order",
+          "S03: sympy, sympy.I, sympy.assumptions, sympy.assumptions.Q, sympy.assumptions.ask",
+          "S04: sympy.core.compatibility, sympy.core.compatibility.range, sympy.core.function, sympy.core.function.AppliedUndef, sympy.printing.printer",
+          "S05: sympy.core.Rational, sympy.core, sympy.core.Float, sympy.core.Lambda, sympy.core.S"
+        ]
+      }
+    }
+  ],
+  "protocol_sha256": "9f3719460c2ecfad53eb70df925dae35eb5c1aba75c5c263801501155eec11eb",
+  "retrieval_sha256": "b75d7fea9dd9d87e46a681e32f159697f093508bc7fd2ef798ca052bda43c2b5"
+}

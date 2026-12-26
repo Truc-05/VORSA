@@ -1,0 +1,155 @@
+{
+  "trial": {
+    "arm": "independent",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": true,
+    "id": "adb440acddd4b28b07af",
+    "block": "999d382fd8d361dc",
+    "question": "gsm8k:gsm8k_1293",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "gsm8k",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "280000.0",
+        "correct": false,
+        "raw_text": "<answer>280000</answer>\n<one sentence>Reasoning: The company produces 5000 bars per day, so in two weeks (14 days), it produces 5000 bars/day * 14 days = 70000 bars. Selling each bar for $2, the total revenue is 70000 bars * $2/bar = $140000. However, there seems to be a miscalculation in the initial reasoning; the correct calculation should be: 5000 bars/day * 14 days = 70000 bars, and 70000 bars * $2/bar = $140000, which was mistakenly reported as $280000 in the initial reasoning. Correcting the mistake, the company will receive $140000 for selling the chocolate bars during two weeks.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 79139446,
+        "prompt_tokens": 147,
+        "completion_tokens": 201,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "85000.0",
+        "correct": false,
+        "raw_text": "85000\n\nThe company produces 5000 bars per day, so in two weeks (14 days), it produces 5000 * 14 = 70000 bars, and sells them for $2 each, resulting in a total revenue of 70000 * 2 = 85000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1070593062,
+        "prompt_tokens": 142,
+        "completion_tokens": 61,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "140000.0",
+        "correct": true,
+        "raw_text": "ANSWER: 140000\nREASONING: The company produces 5000 bars per day, and in two weeks (14 days), it produces 5000 * 14 = 70000 bars. At $2 per bar, it receives 70000 * 2 = $140000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 301474761,
+        "prompt_tokens": 122,
+        "completion_tokens": 62,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "To find out how much money the company will receive for selling produced chocolate bars during two weeks, we first need to calculate the daily revenue and then multiply it by the number of days in two weeks.\n\n1. Calculate daily revenue: The company produces 5000 bars per day and sells each bar for $2. So, daily revenue = 5000 bars/day * $2/bar = $10000/day.\n2. Calculate revenue for two weeks: There are 14 days in two weeks. So, total revenue for two weeks = $10000/day * 14 days = $140000.\n\nThe company will receive $140000 for selling produced chocolate bars during two weeks.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1554586852,
+        "prompt_tokens": 147,
+        "completion_tokens": 158,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "65000.0",
+        "correct": false,
+        "raw_text": "65000\nThe company produces 5000 bars per day, and there are 14 days in two weeks, so the total number of bars produced in two weeks is 5000 * 14 = 70000, but since the company sells all the produced bars, the total amount of money received is half of the total number of bars produced.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1805402812,
+        "prompt_tokens": 142,
+        "completion_tokens": 72,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "28000.0",
+        "correct": false,
+        "raw_text": "ANSWER: 28000\nREASONING: The company produces 5000 bars per day, sells them for $2 each, and there are 14 days in two weeks. 5000 bars/day * $2/bar * 14 days = $28000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1046154468,
+        "prompt_tokens": 122,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "140000.0",
+        "correct": true,
+        "raw_text": "ANSWER: 140000\nREASONING: The company produces 5000 bars per day, and sells each bar for $2. In two weeks (14 days), the company will produce 5000 bars/day * 14 days = 70000 bars. Selling each bar for $2, the total revenue will be 70000 bars * $2/bar = $140000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 129484325,
+        "prompt_tokens": 147,
+        "completion_tokens": 101,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "50000.0",
+        "correct": false,
+        "raw_text": "50000\nThe company sells all the produced bars for $2 per bar, so selling 5000 bars per day for two weeks (14 days) results in 5000 * 14 = 70000 bars, but since it can only produce 5000 bars per day, it will sell 5000 * 14 = 70000 bars, but since it can only produce 5000 bars per day, it will sell 5000 * 14 = 70000 / 2 = 35000 * 2 = 50000",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 635023898,
+        "prompt_tokens": 142,
+        "completion_tokens": 114,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "28000.0",
+        "correct": false,
+        "raw_text": "ANSWER: 28000\nREASONING: The company produces 5000 bars per day, so in two weeks (14 days), it produces 5000 * 14 = 70000 bars. At $2 per bar, the total revenue is 70000 * 2 = 140000 dollars. However, since the question asks for the money received for selling produced chocolate bars during two weeks, we should consider only the produced bars, not the revenue. Therefore, the answer is 70000 bars produced.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1531929639,
+        "prompt_tokens": 122,
+        "completion_tokens": 107,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

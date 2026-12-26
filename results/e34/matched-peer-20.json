@@ -1,0 +1,3381 @@
+{
+  "schema": 1,
+  "study": "matched-peer",
+  "corpus": "processed_benchmarks",
+  "settings": {
+    "rounds": 3,
+    "temperature": 0.4,
+    "max_tokens": 256,
+    "answer_first": true
+  },
+  "models": [
+    "qwen2.5:3b-instruct",
+    "phi4-mini:latest",
+    "llama3.2:3b"
+  ],
+  "judge_model": null,
+  "questions": {
+    "strategyqa:strategyqa_8": {
+      "question_id": "strategyqa_8",
+      "question": "Is Guitar Hero Beatles inappropriate for a US third grader?",
+      "ground_truth": "no",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_366": {
+      "question_id": "strategyqa_366",
+      "question": "Does Dragon Ball shows and movies fall short of Friday 13th number of projects?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_427": {
+      "question_id": "strategyqa_427",
+      "question": "Was Mercedes-Benz associated with the Nazis?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_495": {
+      "question_id": "strategyqa_495",
+      "question": "Could chives be mistaken for grass?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_623": {
+      "question_id": "strategyqa_623",
+      "question": "Can a quarter fit inside of a human kidney?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_74": {
+      "question_id": "strategyqa_74",
+      "question": "Did University of Pittsburgh founder have great deal in common with Judith Sheindlin?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_420": {
+      "question_id": "strategyqa_420",
+      "question": "Will Ronda Rousey hypothetically defeat X-Men's Colossus in a fight?",
+      "ground_truth": "no",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_115": {
+      "question_id": "strategyqa_115",
+      "question": "Did Queen Elizabeth The Queen Mother and her daughter share name with Tudor queen?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_162": {
+      "question_id": "strategyqa_162",
+      "question": "Did Neanderthals use arithmetic?",
+      "ground_truth": "no",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_417": {
+      "question_id": "strategyqa_417",
+      "question": "Does Abdulqawi Yusuf go to the Hague on a typical work day?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_280": {
+      "question_id": "strategyqa_280",
+      "question": "Can you buy a fair trade laptop?",
+      "ground_truth": "no",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_2": {
+      "question_id": "strategyqa_2",
+      "question": "Could the Powepuff Girls make the background to the Azerbaijani flag?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_518": {
+      "question_id": "strategyqa_518",
+      "question": "Could Palm Beach be held in the palm of your hand?",
+      "ground_truth": "no",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_265": {
+      "question_id": "strategyqa_265",
+      "question": "Was animal in You're a Good Sport, Charlie Brown, hypothetically a hound?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_629": {
+      "question_id": "strategyqa_629",
+      "question": "Did Al-Farabi ever meet Mohammed?",
+      "ground_truth": "no",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_251": {
+      "question_id": "strategyqa_251",
+      "question": "Can you chew argon?",
+      "ground_truth": "no",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_39": {
+      "question_id": "strategyqa_39",
+      "question": "Could Carl Friedrich Gauss speak to someone 100 miles away?",
+      "ground_truth": "no",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_256": {
+      "question_id": "strategyqa_256",
+      "question": "Can The Hobbit be read in its entirety in four minutes?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_237": {
+      "question_id": "strategyqa_237",
+      "question": "Is there a popular Disney character made from living ice?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "strategyqa:strategyqa_69": {
+      "question_id": "strategyqa_69",
+      "question": "Could you drive a Rowe 550 to the 2008 Summer Olympics?",
+      "ground_truth": "yes",
+      "benchmark": "strategyqa"
+    },
+    "bbh:bbh_hyperbaton_235": {
+      "question_id": "bbh_hyperbaton_235",
+      "question": "Which sentence has the correct adjective order:\nOptions:\n(A) awful Mexican rubber tan car\n(B) awful tan Mexican rubber car",
+      "ground_truth": "B",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_hyperbaton_200": {
+      "question_id": "bbh_hyperbaton_200",
+      "question": "Which sentence has the correct adjective order:\nOptions:\n(A) silly midsize rectangular Thai paper dog\n(B) midsize Thai silly paper rectangular dog",
+      "ground_truth": "A",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_reasoning_about_colored_objects_201": {
+      "question_id": "bbh_reasoning_about_colored_objects_201",
+      "question": "On the nightstand, I see a purple necklace, a black plate, and a blue puzzle. How many objects are neither black nor purple?\nOptions:\n(A) zero\n(B) one\n(C) two\n(D) three\n(E) four\n(F) five\n(G) six",
+      "ground_truth": "B",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_logical_deduction_five_objects_31": {
+      "question_id": "bbh_logical_deduction_five_objects_31",
+      "question": "The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a branch, there are five birds: a quail, an owl, a raven, a falcon, and a robin. The owl is the leftmost. The robin is to the left of the raven. The quail is the rightmost. The raven is the third from the left.\nOptions:\n(A) The quail is the third from the left\n(B) The owl is the third from the left\n(C) The raven is the third from the left\n(D) The falcon is the third from the left\n(E) The robin is the third from the left",
+      "ground_truth": "C",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_date_understanding_15": {
+      "question_id": "bbh_date_understanding_15",
+      "question": "Jane scheduled 3 apointments with 5 poeple for tomorrow (Tue, 7/9/1972). What is the date tomorrow in MM/DD/YYYY?\nOptions:\n(A) 07/09/1923\n(B) 08/05/1972\n(C) 09/01/1972\n(D) 07/09/1972\n(E) 07/09/2007\n(F) 09/04/1972",
+      "ground_truth": "D",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_date_understanding_228": {
+      "question_id": "bbh_date_understanding_228",
+      "question": "Today is Apr 10, 1985. Jane's appointment will be 3 days later. What is the date one week from today in MM/DD/YYYY?\nOptions:\n(A) 04/10/1985\n(B) 05/10/1975\n(C) 03/10/1986\n(D) 04/17/1985\n(E) 04/12/1986\n(F) 04/07/1985",
+      "ground_truth": "D",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_tracking_shuffled_objects_three_objects_218": {
+      "question_id": "bbh_tracking_shuffled_objects_three_objects_218",
+      "question": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Pearl, and Claire gets The Odyssey.\nAs the semester proceeds, they start trading around the new books. First, Bob and Alice swap books. Then, Bob and Claire swap books. Finally, Bob and Alice swap books. At the end of the semester, Bob has\nOptions:\n(A) Frankenstein\n(B) The Pearl\n(C) The Odyssey",
+      "ground_truth": "B",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_logical_deduction_five_objects_177": {
+      "question_id": "bbh_logical_deduction_five_objects_177",
+      "question": "The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a green book, a blue book, a white book, a purple book, and a yellow book. The blue book is to the right of the yellow book. The white book is to the left of the yellow book. The blue book is the second from the right. The purple book is the second from the left.\nOptions:\n(A) The green book is the rightmost\n(B) The blue book is the rightmost\n(C) The white book is the rightmost\n(D) The purple book is the rightmost\n(E) The yellow book is the rightmost",
+      "ground_truth": "A",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_tracking_shuffled_objects_seven_objects_197": {
+      "question_id": "bbh_tracking_shuffled_objects_seven_objects_197",
+      "question": "Alice, Bob, Claire, Dave, Eve, Fred, and Gertrude are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing right winger, Claire is playing center midfielder, Dave is playing cheerleader, Eve is playing right midfielder, Fred is playing left winger, and Gertrude is playing left midfielder.\nAs the game progresses, pairs of players occasionally swap positions. First, Fred and Eve trade positions. Then, Eve and Claire trade positions. Then, Gertrude and Alice trade positions. Then, Dave and Bob trade positions. Then, Claire and Alice trade positions. Then, Bob and Alice trade positions. Finally, Gertrude and Eve trade positions. At the end of the match, Bob is playing\nOptions:\n(A) striker\n(B) right winger\n(C) center midfielder\n(D) cheerleader\n(E) right midfielder\n(F) left winger\n(G) left midfielder",
+      "ground_truth": "F",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_salient_translation_error_detection_116": {
+      "question_id": "bbh_salient_translation_error_detection_116",
+      "question": "The following translations from German to English contain a particular error. That error will be one of the following types: Named Entities: An entity (names, places, locations, etc.) is changed to a different entity. Numerical Values: Numerical values (ordinals or cardinals), dates, and/or units are changed. Modifiers or Adjectives: The modifiers and adjectives pertaining to a noun are changed. Negation or Antonyms: Introduce or remove a negation or change comparatives to their antonyms. Facts: Trivial factual errors not pertaining to the above classes are introduced in the translations. Dropped Content: A significant clause in the translation is removed. Please identify that error.  Source: Christoph Nösig ist ein ehemaliger österreichischer Skirennläufer.\nTranslation: Christoph Nösig is a former Austrian alpine dancer.\nThe translation contains an error pertaining to\nOptions:\n(A) Modifiers or Adjectives\n(B) Numerical Values\n(C) Negation or Antonyms\n(D) Named Entities\n(E) Dropped Content\n(F) Facts",
+      "ground_truth": "F",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_temporal_sequences_216": {
+      "question_id": "bbh_temporal_sequences_216",
+      "question": "Today, William went to the coffee shop. Between what times could they have gone?\nWe know that:\nWilliam woke up at 7am.\nLisa saw William sitting on a rooftop from 9am to 11am.\nElizabeth saw William buying a bike at the bike shop from 11am to 1pm.\nRichard saw William working at the office from 1pm to 6pm.\nAndrew saw William waiting at the train station from 6pm to 10pm.\nThe coffee shop was closed after 10pm.\nBetween what times could William have gone to the coffee shop?\nOptions:\n(A) 11am to 1pm\n(B) 1pm to 6pm\n(C) 6pm to 10pm\n(D) 7am to 9am",
+      "ground_truth": "D",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_tracking_shuffled_objects_three_objects_83": {
+      "question_id": "bbh_tracking_shuffled_objects_three_objects_83",
+      "question": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing center midfielder, Bob is playing left midfielder, and Claire is playing left winger.\nAs the game progresses, pairs of players occasionally swap positions. First, Alice and Claire trade positions. Then, Claire and Bob trade positions. Finally, Bob and Alice trade positions. At the end of the match, Claire is playing\nOptions:\n(A) center midfielder\n(B) left midfielder\n(C) left winger",
+      "ground_truth": "B",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_reasoning_about_colored_objects_246": {
+      "question_id": "bbh_reasoning_about_colored_objects_246",
+      "question": "On the nightstand, you see a set of things arranged in a row: a pink pencil, a teal bracelet, a burgundy necklace, a fuchsia cup, a turquoise pair of sunglasses, and a gold keychain. How many non-black things do you see to the left of the turquoise thing?\nOptions:\n(A) zero\n(B) one\n(C) two\n(D) three\n(E) four\n(F) five\n(G) six",
+      "ground_truth": "E",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_penguins_in_a_table_129": {
+      "question_id": "bbh_penguins_in_a_table_129",
+      "question": "Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:\nJames, 12, 90, 12\nWhich is the tallest penguin?\nOptions:\n(A) Louis\n(B) Bernard\n(C) Vincent\n(D) Gwen\n(E) James",
+      "ground_truth": "E",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_date_understanding_49": {
+      "question_id": "bbh_date_understanding_49",
+      "question": "Jane and John married on Jan 2, 1958. Today is their golden wedding anniversary. What is the date yesterday in MM/DD/YYYY?\nOptions:\n(A) 12/31/2007\n(B) 01/01/2008\n(C) 02/03/2008\n(D) 01/02/2008\n(E) 12/27/2007",
+      "ground_truth": "B",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_geometric_shapes_224": {
+      "question_id": "bbh_geometric_shapes_224",
+      "question": "This SVG path element <path d=\"M 50.00,45.00 L 77.00,45.00 L 77.00,33.00 L 50.00,33.00 L 50.00,45.00\"/> draws a\nOptions:\n(A) circle\n(B) heptagon\n(C) hexagon\n(D) kite\n(E) line\n(F) octagon\n(G) pentagon\n(H) rectangle\n(I) sector\n(J) triangle\n(K) trapezoid",
+      "ground_truth": "K",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_ruin_names_184": {
+      "question_id": "bbh_ruin_names_184",
+      "question": "Which of the following is a humorous edit of this artist or movie name: 'state champs'?\nOptions:\n(A) state champ\n(B) statek champs\n(C) state cqhamps\n(D) state chumps",
+      "ground_truth": "D",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_logical_deduction_three_objects_153": {
+      "question_id": "bbh_logical_deduction_three_objects_153",
+      "question": "The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a branch, there are three birds: a robin, a blue jay, and a crow. The robin is to the right of the crow. The robin is to the left of the blue jay.\nOptions:\n(A) The robin is the leftmost\n(B) The blue jay is the leftmost\n(C) The crow is the leftmost",
+      "ground_truth": "C",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_logical_deduction_seven_objects_215": {
+      "question_id": "bbh_logical_deduction_seven_objects_215",
+      "question": "The following paragraphs each describe a set of seven objects arranged in a fixed order. The statements are logically consistent within each paragraph. In an antique car show, there are seven vehicles: a hatchback, a sedan, a station wagon, a convertible, a tractor, a bus, and a truck. The convertible is the second-newest. The station wagon is newer than the truck. The bus is newer than the hatchback. The truck is the fourth-newest. The station wagon is older than the tractor. The sedan is the oldest.\nOptions:\n(A) The hatchback is the second-newest\n(B) The sedan is the second-newest\n(C) The station wagon is the second-newest\n(D) The convertible is the second-newest\n(E) The tractor is the second-newest\n(F) The bus is the second-newest\n(G) The truck is the second-newest",
+      "ground_truth": "D",
+      "benchmark": "bbh"
+    },
+    "bbh:bbh_temporal_sequences_219": {
+      "question_id": "bbh_temporal_sequences_219",
+      "question": "Today, Sarah went to the soccer field. Between what times could they have gone?\nWe know that:\nSarah woke up at 5am.\nLinda saw Sarah taking photos near the Leaning Tower of Pisa from 5am to 6am.\nKimberly saw Sarah playing tennis at the tennis court from 8am to 10am.\nJennifer saw Sarah buying cookies at a bakery from 10am to 7pm.\nMichael saw Sarah working at the office from 7pm to 9pm.\nThe soccer field was closed after 9pm.\nBetween what times could Sarah have gone to the soccer field?\nOptions:\n(A) 5am to 6am\n(B) 6am to 8am\n(C) 8am to 10am\n(D) 7pm to 9pm",
+      "ground_truth": "B",
+      "benchmark": "bbh"
+    }
+  },
+  "trials": [
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "0b597384970db3b577ad",
+      "block": "9b9692221bddb2de",
+      "question": "strategyqa:strategyqa_518",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "09b7c2bd96bacc0f3a92",
+      "block": "9b9692221bddb2de",
+      "question": "strategyqa:strategyqa_518",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "76a4f864a3d36793cf9d",
+      "block": "9b9692221bddb2de",
+      "question": "strategyqa:strategyqa_518",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "3cbc5fdfb5b25931ffdd",
+      "block": "f1150238d865a09d",
+      "question": "bbh:bbh_date_understanding_228",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "2fe217e7214b40a9d57f",
+      "block": "f1150238d865a09d",
+      "question": "bbh:bbh_date_understanding_228",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "e6ab9ce7381b8ecee435",
+      "block": "f1150238d865a09d",
+      "question": "bbh:bbh_date_understanding_228",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "9b9ed56c91b6bcef451d",
+      "block": "b3fedc9f0d03e57d",
+      "question": "strategyqa:strategyqa_39",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "1ddd72440129162f2aa2",
+      "block": "b3fedc9f0d03e57d",
+      "question": "strategyqa:strategyqa_39",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "d895ab66064e834bb584",
+      "block": "b3fedc9f0d03e57d",
+      "question": "strategyqa:strategyqa_39",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "7c906e72cbc97e76deab",
+      "block": "c3be076206bfb35b",
+      "question": "bbh:bbh_penguins_in_a_table_129",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "4a95bfa0ebc25f5db70d",
+      "block": "c3be076206bfb35b",
+      "question": "bbh:bbh_penguins_in_a_table_129",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "25636268e33617c3deea",
+      "block": "c3be076206bfb35b",
+      "question": "bbh:bbh_penguins_in_a_table_129",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "9d2722bdab214c176aad",
+      "block": "3cc5d5131354d615",
+      "question": "bbh:bbh_logical_deduction_five_objects_31",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "d8e433267b8b352b1d7a",
+      "block": "3cc5d5131354d615",
+      "question": "bbh:bbh_logical_deduction_five_objects_31",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "d0b1802a840498e1023f",
+      "block": "3cc5d5131354d615",
+      "question": "bbh:bbh_logical_deduction_five_objects_31",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "34b5084694087e5a5ef3",
+      "block": "2f7e6c070ae161e2",
+      "question": "strategyqa:strategyqa_280",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "49026668833893b32074",
+      "block": "2f7e6c070ae161e2",
+      "question": "strategyqa:strategyqa_280",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "65dc4b3857c72c24f336",
+      "block": "2f7e6c070ae161e2",
+      "question": "strategyqa:strategyqa_280",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "179bfabc648c1c73de04",
+      "block": "ba20858217cb50a6",
+      "question": "bbh:bbh_reasoning_about_colored_objects_201",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "550589b32629345d8a7f",
+      "block": "ba20858217cb50a6",
+      "question": "bbh:bbh_reasoning_about_colored_objects_201",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "e6e3dd0e898dcdf7137f",
+      "block": "ba20858217cb50a6",
+      "question": "bbh:bbh_reasoning_about_colored_objects_201",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "bdd79dfc6347ceed2dff",
+      "block": "0642fb22b9fef78c",
+      "question": "bbh:bbh_logical_deduction_five_objects_177",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "3212da8f7136fe3e85d1",
+      "block": "0642fb22b9fef78c",
+      "question": "bbh:bbh_logical_deduction_five_objects_177",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "9a0e7a61338058430a6f",
+      "block": "0642fb22b9fef78c",
+      "question": "bbh:bbh_logical_deduction_five_objects_177",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "4311b953874d0b69fd44",
+      "block": "61d6ee97f5229b1a",
+      "question": "strategyqa:strategyqa_2",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "d9e51057685234df80be",
+      "block": "61d6ee97f5229b1a",
+      "question": "strategyqa:strategyqa_2",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "6ad13cfa374a3e9e9610",
+      "block": "61d6ee97f5229b1a",
+      "question": "strategyqa:strategyqa_2",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "d47d30dd6cc42fca1ec5",
+      "block": "50a326916e25760f",
+      "question": "bbh:bbh_geometric_shapes_224",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "e80c9edc4374b90d995b",
+      "block": "50a326916e25760f",
+      "question": "bbh:bbh_geometric_shapes_224",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "9de037e0863292c3ec13",
+      "block": "50a326916e25760f",
+      "question": "bbh:bbh_geometric_shapes_224",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "7357f86faee9d3e34327",
+      "block": "98dec2759915e2b9",
+      "question": "strategyqa:strategyqa_623",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "9ba6fee1bb25bc6b72b4",
+      "block": "98dec2759915e2b9",
+      "question": "strategyqa:strategyqa_623",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "74df8a60611b1feb452a",
+      "block": "98dec2759915e2b9",
+      "question": "strategyqa:strategyqa_623",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "be3512245d4aa080117d",
+      "block": "0c240448f1d449d1",
+      "question": "strategyqa:strategyqa_417",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "4be82702392d03ad8a06",
+      "block": "0c240448f1d449d1",
+      "question": "strategyqa:strategyqa_417",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "371462facfe2568147ea",
+      "block": "0c240448f1d449d1",
+      "question": "strategyqa:strategyqa_417",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "62bd299cae0cb9b38ff4",
+      "block": "8f0ec58eaf514e2f",
+      "question": "strategyqa:strategyqa_74",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "4288c09ac42f6c702fe4",
+      "block": "8f0ec58eaf514e2f",
+      "question": "strategyqa:strategyqa_74",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "1b510b94ef4fb9bc3933",
+      "block": "8f0ec58eaf514e2f",
+      "question": "strategyqa:strategyqa_74",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "85adcc6da1b562954f04",
+      "block": "7eda4236766cf8a5",
+      "question": "strategyqa:strategyqa_420",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "b5ee8a976d2e73447ec1",
+      "block": "7eda4236766cf8a5",
+      "question": "strategyqa:strategyqa_420",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "245f8346c131dc6b69e8",
+      "block": "7eda4236766cf8a5",
+      "question": "strategyqa:strategyqa_420",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "3ac516c28f88955ad3c9",
+      "block": "a4023764bf8623d2",
+      "question": "strategyqa:strategyqa_237",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "117f9e4d6bf575a3e5c7",
+      "block": "a4023764bf8623d2",
+      "question": "strategyqa:strategyqa_237",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "9519c7ac12b2da05e562",
+      "block": "a4023764bf8623d2",
+      "question": "strategyqa:strategyqa_237",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "b01999199f7665fd812e",
+      "block": "5f47affcb710c30c",
+      "question": "strategyqa:strategyqa_115",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "5fd1673e4390f70b1c38",
+      "block": "5f47affcb710c30c",
+      "question": "strategyqa:strategyqa_115",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "e12f7c13d0be93882434",
+      "block": "5f47affcb710c30c",
+      "question": "strategyqa:strategyqa_115",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "242822deb75dbb687807",
+      "block": "d330fd2fc63cd23a",
+      "question": "strategyqa:strategyqa_256",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "0e2b28d8fd27a3b1812f",
+      "block": "d330fd2fc63cd23a",
+      "question": "strategyqa:strategyqa_256",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "5e048bd845ba98bded4f",
+      "block": "d330fd2fc63cd23a",
+      "question": "strategyqa:strategyqa_256",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "b966ff104b4e341bded5",
+      "block": "3b0f30f3d5b7d0fc",
+      "question": "bbh:bbh_logical_deduction_three_objects_153",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "49e5506b12a3d52254a9",
+      "block": "3b0f30f3d5b7d0fc",
+      "question": "bbh:bbh_logical_deduction_three_objects_153",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "231a883c0c0d31857e3f",
+      "block": "3b0f30f3d5b7d0fc",
+      "question": "bbh:bbh_logical_deduction_three_objects_153",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "f6361f9506eff04c340d",
+      "block": "5b42a9e6e6491622",
+      "question": "bbh:bbh_tracking_shuffled_objects_three_objects_218",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "8cb875835a8a86f1a889",
+      "block": "5b42a9e6e6491622",
+      "question": "bbh:bbh_tracking_shuffled_objects_three_objects_218",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "17f25b70f92494c595e7",
+      "block": "5b42a9e6e6491622",
+      "question": "bbh:bbh_tracking_shuffled_objects_three_objects_218",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "8c91fbb611cb6216037d",
+      "block": "be6a92a1462cc682",
+      "question": "bbh:bbh_tracking_shuffled_objects_seven_objects_197",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "327eb55d355da0a4c48c",
+      "block": "be6a92a1462cc682",
+      "question": "bbh:bbh_tracking_shuffled_objects_seven_objects_197",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "e71cdbc422793eddbab4",
+      "block": "be6a92a1462cc682",
+      "question": "bbh:bbh_tracking_shuffled_objects_seven_objects_197",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "fda9fc35e2d1b46464fe",
+      "block": "143c2ad11784e697",
+      "question": "bbh:bbh_date_understanding_15",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "e1e42cdd4e109c5fe964",
+      "block": "143c2ad11784e697",
+      "question": "bbh:bbh_date_understanding_15",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "ff12f60f6d29035afe13",
+      "block": "143c2ad11784e697",
+      "question": "bbh:bbh_date_understanding_15",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "c3c43381ffd31b3c50a5",
+      "block": "198c4324e69a08bc",
+      "question": "bbh:bbh_tracking_shuffled_objects_three_objects_83",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "6e278d4db46e9d730fbe",
+      "block": "198c4324e69a08bc",
+      "question": "bbh:bbh_tracking_shuffled_objects_three_objects_83",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "47e7351954397962e5f3",
+      "block": "198c4324e69a08bc",
+      "question": "bbh:bbh_tracking_shuffled_objects_three_objects_83",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "c05cd8609b177218496c",
+      "block": "1afa3b0e8dfd18a6",
+      "question": "bbh:bbh_temporal_sequences_216",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "62994e0fd9458ac25172",
+      "block": "1afa3b0e8dfd18a6",
+      "question": "bbh:bbh_temporal_sequences_216",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "0894f1e98f5a91f3c59f",
+      "block": "1afa3b0e8dfd18a6",
+      "question": "bbh:bbh_temporal_sequences_216",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "5660789d1ab17d5f3c0f",
+      "block": "19cae32fe1e86ddd",
+      "question": "strategyqa:strategyqa_265",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "03e831b824c7640aa421",
+      "block": "19cae32fe1e86ddd",
+      "question": "strategyqa:strategyqa_265",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "c5f270cde8e50c03001d",
+      "block": "19cae32fe1e86ddd",
+      "question": "strategyqa:strategyqa_265",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "0efd11b1881b0ef149ee",
+      "block": "eb400686a3d8913f",
+      "question": "strategyqa:strategyqa_162",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "b1a72e2132d43e4d64c0",
+      "block": "eb400686a3d8913f",
+      "question": "strategyqa:strategyqa_162",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "6ddf44eb5a158f4755b9",
+      "block": "eb400686a3d8913f",
+      "question": "strategyqa:strategyqa_162",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "b070cd962a6ed3c2960d",
+      "block": "a8171ba67c5c4669",
+      "question": "strategyqa:strategyqa_427",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "9e5176b954d562f5da9b",
+      "block": "a8171ba67c5c4669",
+      "question": "strategyqa:strategyqa_427",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "61abb2c524e28fbda24e",
+      "block": "a8171ba67c5c4669",
+      "question": "strategyqa:strategyqa_427",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "1c8d609688128aceb3e9",
+      "block": "52a0cc5aaaec098a",
+      "question": "bbh:bbh_hyperbaton_235",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "a4f72de9bcf2ab800026",
+      "block": "52a0cc5aaaec098a",
+      "question": "bbh:bbh_hyperbaton_235",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "7ee417741bb5494a05dd",
+      "block": "52a0cc5aaaec098a",
+      "question": "bbh:bbh_hyperbaton_235",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "9db114c6570ed1f46a29",
+      "block": "301f936b460828b7",
+      "question": "bbh:bbh_temporal_sequences_219",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "1d46640528eb52327cbd",
+      "block": "301f936b460828b7",
+      "question": "bbh:bbh_temporal_sequences_219",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "d8b3f037a57091be0109",
+      "block": "301f936b460828b7",
+      "question": "bbh:bbh_temporal_sequences_219",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "2e00f9024bdfcbf1b773",
+      "block": "9b4dcbd20b558787",
+      "question": "strategyqa:strategyqa_629",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "547958f5ff46576ad63c",
+      "block": "9b4dcbd20b558787",
+      "question": "strategyqa:strategyqa_629",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "0a8436b1e257e1d0668e",
+      "block": "9b4dcbd20b558787",
+      "question": "strategyqa:strategyqa_629",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "3a6fffa2c8a20dd429bd",
+      "block": "6e75651ed940fb3f",
+      "question": "strategyqa:strategyqa_251",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "25f1e2822be66bde6353",
+      "block": "6e75651ed940fb3f",
+      "question": "strategyqa:strategyqa_251",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "f3832302f27216f392c4",
+      "block": "6e75651ed940fb3f",
+      "question": "strategyqa:strategyqa_251",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "a31d0b4192394f503408",
+      "block": "a7e14283cd1bd001",
+      "question": "strategyqa:strategyqa_495",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "1a65faad32b388a86ff1",
+      "block": "a7e14283cd1bd001",
+      "question": "strategyqa:strategyqa_495",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "1b506cdde951be6d37a3",
+      "block": "a7e14283cd1bd001",
+      "question": "strategyqa:strategyqa_495",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "a1d3a13d2d0186c9d176",
+      "block": "fc27c2397c187ef8",
+      "question": "strategyqa:strategyqa_69",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "0798e72d2ffd8502c912",
+      "block": "fc27c2397c187ef8",
+      "question": "strategyqa:strategyqa_69",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "b5cd85c27221817782e7",
+      "block": "fc27c2397c187ef8",
+      "question": "strategyqa:strategyqa_69",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "a1164f905250c7eab9f7",
+      "block": "d3064cc1ca9d8c58",
+      "question": "bbh:bbh_ruin_names_184",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "da712414dde795a4c908",
+      "block": "d3064cc1ca9d8c58",
+      "question": "bbh:bbh_ruin_names_184",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "1ac4731d4ab19fb68410",
+      "block": "d3064cc1ca9d8c58",
+      "question": "bbh:bbh_ruin_names_184",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "c7fc3bb541fb36feac5e",
+      "block": "42a004fce643dd9c",
+      "question": "strategyqa:strategyqa_8",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "7cd17a20096a2a57f2e9",
+      "block": "42a004fce643dd9c",
+      "question": "strategyqa:strategyqa_8",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "05b6ae666ed10cac8a49",
+      "block": "42a004fce643dd9c",
+      "question": "strategyqa:strategyqa_8",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "22841de21a6dc97e9d8f",
+      "block": "48d1884be78f414e",
+      "question": "bbh:bbh_salient_translation_error_detection_116",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "a089b6fc5377eb3eed5c",
+      "block": "48d1884be78f414e",
+      "question": "bbh:bbh_salient_translation_error_detection_116",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "3b929e8b32ca1b966746",
+      "block": "48d1884be78f414e",
+      "question": "bbh:bbh_salient_translation_error_detection_116",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "b43c872a60181e1818a0",
+      "block": "a554ea7653f834f7",
+      "question": "bbh:bbh_date_understanding_49",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "dd7efcd7a5f9b478f454",
+      "block": "a554ea7653f834f7",
+      "question": "bbh:bbh_date_understanding_49",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "cfcebdd2a49f68de77e6",
+      "block": "a554ea7653f834f7",
+      "question": "bbh:bbh_date_understanding_49",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "4837d8cbf187add7cae8",
+      "block": "3dd4a1de2035a5e3",
+      "question": "bbh:bbh_reasoning_about_colored_objects_246",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "c7564297cb2a548a4938",
+      "block": "3dd4a1de2035a5e3",
+      "question": "bbh:bbh_reasoning_about_colored_objects_246",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "1be4b9f741701bd6e9ae",
+      "block": "3dd4a1de2035a5e3",
+      "question": "bbh:bbh_reasoning_about_colored_objects_246",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "67d050930850d0fc4c5c",
+      "block": "a012e4206881e7bc",
+      "question": "bbh:bbh_hyperbaton_200",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "07a756916cbe7eb1a10b",
+      "block": "a012e4206881e7bc",
+      "question": "bbh:bbh_hyperbaton_200",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "0b4fa5397b9532b993bf",
+      "block": "a012e4206881e7bc",
+      "question": "bbh:bbh_hyperbaton_200",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "a2ca11c6159bfdf8e9f8",
+      "block": "9542c2556a36c268",
+      "question": "bbh:bbh_logical_deduction_seven_objects_215",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "6bf1e0b45d12eb1744ce",
+      "block": "9542c2556a36c268",
+      "question": "bbh:bbh_logical_deduction_seven_objects_215",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "70332aeb9f1f93498473",
+      "block": "9542c2556a36c268",
+      "question": "bbh:bbh_logical_deduction_seven_objects_215",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "target-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": true,
+      "id": "08e5a5782d3ffe133561",
+      "block": "c81933b83c1e87e8",
+      "question": "strategyqa:strategyqa_366",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "visible",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": true,
+      "mask_target": false,
+      "id": "60686cf4c15ad6c7a86c",
+      "block": "c81933b83c1e87e8",
+      "question": "strategyqa:strategyqa_366",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "all-masked",
+      "overlap": null,
+      "topology": "complete",
+      "sampling": false,
+      "peer_visible": false,
+      "mask_target": false,
+      "id": "a311526b1db6691d460b",
+      "block": "c81933b83c1e87e8",
+      "question": "strategyqa:strategyqa_366",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    }
+  ]
+}

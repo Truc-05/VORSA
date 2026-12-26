@@ -1,0 +1,2801 @@
+{
+  "split": "dev",
+  "shortlist_in_prompt": false,
+  "source_scoring_policy": "archive",
+  "shortlist_depth": 3,
+  "plan_sha256": "aff6b8850d44e395ad8219e0c1c43d4c6df8c75db93191f460f0cbe0cdeeacda",
+  "cases": 45,
+  "scenarios": 9,
+  "shortlist_correct_coverage": 44,
+  "oracle_additional_top1_from_observed_debate": 0,
+  "eligible_debate_candidate_counts": {
+    "1": 30,
+    "0": 5,
+    "2": 10
+  },
+  "metrics": {
+    "telemetry": {
+      "correct": 41,
+      "top1": {
+        "estimate": 0.9111111111111111,
+        "ci95": [
+          0.7777777777777778,
+          1.0
+        ]
+      },
+      "top2": {
+        "estimate": 0.9555555555555556,
+        "ci95": [
+          0.8666666666666667,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.9407407407407407,
+        "ci95": [
+          0.8444444444444444,
+          1.0
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rescued_top1": 0,
+      "harmed_top1": 0,
+      "changed_top1": 0
+    },
+    "history_vote_count": {
+      "correct": 39,
+      "top1": {
+        "estimate": 0.8666666666666667,
+        "ci95": [
+          0.7333333333333333,
+          0.9777777777777777
+        ]
+      },
+      "top2": {
+        "estimate": 0.9333333333333333,
+        "ci95": [
+          0.8222222222222222,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.914814814814815,
+        "ci95": [
+          0.8111111111111112,
+          0.9851851851851853
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": -0.044444444444444446,
+        "ci95": [
+          -0.1111111111111111,
+          0.0
+        ]
+      },
+      "rescued_top1": 0,
+      "harmed_top1": 2,
+      "changed_top1": 3
+    },
+    "independent_vote_count": {
+      "correct": 39,
+      "top1": {
+        "estimate": 0.8666666666666667,
+        "ci95": [
+          0.7777777777777778,
+          0.9555555555555556
+        ]
+      },
+      "top2": {
+        "estimate": 0.9555555555555556,
+        "ci95": [
+          0.8888888888888888,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.9185185185185186,
+        "ci95": [
+          0.8517592592592593,
+          0.9740740740740741
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": -0.044444444444444446,
+        "ci95": [
+          -0.13333333333333333,
+          0.044444444444444446
+        ]
+      },
+      "rescued_top1": 1,
+      "harmed_top1": 3,
+      "changed_top1": 5
+    },
+    "pier": {
+      "correct": 37,
+      "top1": {
+        "estimate": 0.8222222222222222,
+        "ci95": [
+          0.6666666666666666,
+          0.9333333333333333
+        ]
+      },
+      "top2": {
+        "estimate": 0.9333333333333333,
+        "ci95": [
+          0.8222222222222222,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.8925925925925927,
+        "ci95": [
+          0.7925925925925925,
+          0.9666666666666667
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": -0.08888888888888889,
+        "ci95": [
+          -0.17777777777777778,
+          0.0
+        ]
+      },
+      "rescued_top1": 0,
+      "harmed_top1": 4,
+      "changed_top1": 5
+    },
+    "pier_timing": {
+      "correct": 38,
+      "top1": {
+        "estimate": 0.8444444444444444,
+        "ci95": [
+          0.7111111111111111,
+          0.9555555555555556
+        ]
+      },
+      "top2": {
+        "estimate": 0.9333333333333333,
+        "ci95": [
+          0.8222222222222222,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.9037037037037038,
+        "ci95": [
+          0.8074074074074074,
+          0.9740740740740741
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": -0.06666666666666667,
+        "ci95": [
+          -0.13333333333333333,
+          0.0
+        ]
+      },
+      "rescued_top1": 0,
+      "harmed_top1": 3,
+      "changed_top1": 4
+    },
+    "support": {
+      "correct": 39,
+      "top1": {
+        "estimate": 0.8666666666666667,
+        "ci95": [
+          0.7333333333333333,
+          0.9777777777777777
+        ]
+      },
+      "top2": {
+        "estimate": 0.9333333333333333,
+        "ci95": [
+          0.8222222222222222,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.914814814814815,
+        "ci95": [
+          0.8111111111111112,
+          0.9851851851851853
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": -0.044444444444444446,
+        "ci95": [
+          -0.1111111111111111,
+          0.0
+        ]
+      },
+      "rescued_top1": 0,
+      "harmed_top1": 2,
+      "changed_top1": 3
+    },
+    "trajectory_logistic": {
+      "correct": 39,
+      "top1": {
+        "estimate": 0.8666666666666667,
+        "ci95": [
+          0.7111111111111111,
+          1.0
+        ]
+      },
+      "top2": {
+        "estimate": 0.9333333333333333,
+        "ci95": [
+          0.8222222222222222,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.914814814814815,
+        "ci95": [
+          0.8037037037037038,
+          1.0
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": -0.044444444444444446,
+        "ci95": [
+          -0.13333333333333333,
+          0.0
+        ]
+      },
+      "rescued_top1": 0,
+      "harmed_top1": 2,
+      "changed_top1": 2
+    },
+    "trajectory_boost": {
+      "correct": 39,
+      "top1": {
+        "estimate": 0.8666666666666667,
+        "ci95": [
+          0.7111111111111111,
+          1.0
+        ]
+      },
+      "top2": {
+        "estimate": 0.9333333333333333,
+        "ci95": [
+          0.8222222222222222,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.914814814814815,
+        "ci95": [
+          0.8037037037037038,
+          1.0
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": -0.044444444444444446,
+        "ci95": [
+          -0.13333333333333333,
+          0.0
+        ]
+      },
+      "rescued_top1": 0,
+      "harmed_top1": 2,
+      "changed_top1": 3
+    },
+    "competence_weighted_trajectory": {
+      "correct": 38,
+      "top1": {
+        "estimate": 0.8444444444444444,
+        "ci95": [
+          0.6888888888888889,
+          0.9555555555555556
+        ]
+      },
+      "top2": {
+        "estimate": 0.9333333333333333,
+        "ci95": [
+          0.8222222222222222,
+          1.0
+        ]
+      },
+      "mrr": {
+        "estimate": 0.9037037037037038,
+        "ci95": [
+          0.7962962962962964,
+          0.9777777777777777
+        ]
+      },
+      "vs_telemetry_top1": {
+        "estimate": -0.06666666666666667,
+        "ci95": [
+          -0.15555555555555556,
+          0.0
+        ]
+      },
+      "rescued_top1": 0,
+      "harmed_top1": 3,
+      "changed_top1": 4
+    }
+  },
+  "case_results": [
+    {
+      "case": "0706d2726b60f844cb01",
+      "group": "rca|7a3f065986bf583a7693",
+      "gold": "S23",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S23",
+          "S21",
+          "S34"
+        ],
+        "history_vote_count": [
+          "S23",
+          "S21",
+          "S34"
+        ],
+        "independent_vote_count": [
+          "S23",
+          "S21",
+          "S34"
+        ],
+        "pier": [
+          "S23",
+          "S21",
+          "S34"
+        ],
+        "pier_timing": [
+          "S23",
+          "S21",
+          "S34"
+        ],
+        "support": [
+          "S23",
+          "S21",
+          "S34"
+        ],
+        "trajectory_logistic": [
+          "S23",
+          "S21",
+          "S34"
+        ],
+        "trajectory_boost": [
+          "S23",
+          "S21",
+          "S34"
+        ],
+        "competence_weighted_trajectory": [
+          "S23",
+          "S21",
+          "S34"
+        ]
+      }
+    },
+    {
+      "case": "0991958230747facbc3f",
+      "group": "rca|7a3f065986bf583a7693",
+      "gold": "S29",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S29",
+          "S14",
+          "S54"
+        ],
+        "history_vote_count": [
+          "S29",
+          "S14",
+          "S54"
+        ],
+        "independent_vote_count": [
+          "S29",
+          "S14",
+          "S54"
+        ],
+        "pier": [
+          "S29",
+          "S14",
+          "S54"
+        ],
+        "pier_timing": [
+          "S29",
+          "S14",
+          "S54"
+        ],
+        "support": [
+          "S29",
+          "S14",
+          "S54"
+        ],
+        "trajectory_logistic": [
+          "S29",
+          "S14",
+          "S54"
+        ],
+        "trajectory_boost": [
+          "S29",
+          "S14",
+          "S54"
+        ],
+        "competence_weighted_trajectory": [
+          "S29",
+          "S14",
+          "S54"
+        ]
+      }
+    },
+    {
+      "case": "0fb72b445db298637ed5",
+      "group": "rca|0ea442d03afb7966dcfe",
+      "gold": "S05",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S05",
+          "S08",
+          "S10"
+        ],
+        "history_vote_count": [
+          "S05",
+          "S08",
+          "S10"
+        ],
+        "independent_vote_count": [
+          "S05",
+          "S08",
+          "S10"
+        ],
+        "pier": [
+          "S05",
+          "S08",
+          "S10"
+        ],
+        "pier_timing": [
+          "S05",
+          "S08",
+          "S10"
+        ],
+        "support": [
+          "S05",
+          "S08",
+          "S10"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S08",
+          "S10"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S08",
+          "S10"
+        ],
+        "competence_weighted_trajectory": [
+          "S05",
+          "S08",
+          "S10"
+        ]
+      }
+    },
+    {
+      "case": "136a8354e8dedd2311a9",
+      "group": "rca|4aecf79c402836da54a6",
+      "gold": "S09",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S08",
+          "S09",
+          "S06"
+        ],
+        "history_vote_count": [
+          "S08",
+          "S09",
+          "S06"
+        ],
+        "independent_vote_count": [
+          "S08",
+          "S09",
+          "S06"
+        ],
+        "pier": [
+          "S08",
+          "S09",
+          "S06"
+        ],
+        "pier_timing": [
+          "S08",
+          "S09",
+          "S06"
+        ],
+        "support": [
+          "S08",
+          "S09",
+          "S06"
+        ],
+        "trajectory_logistic": [
+          "S08",
+          "S09",
+          "S06"
+        ],
+        "trajectory_boost": [
+          "S08",
+          "S09",
+          "S06"
+        ],
+        "competence_weighted_trajectory": [
+          "S08",
+          "S09",
+          "S06"
+        ]
+      }
+    },
+    {
+      "case": "1b23fc21683a998e40b7",
+      "group": "rca|e0942dd09220e2c6fd80",
+      "gold": "S07",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S07",
+          "S01",
+          "S10"
+        ],
+        "history_vote_count": [
+          "S07",
+          "S01",
+          "S10"
+        ],
+        "independent_vote_count": [
+          "S07",
+          "S01",
+          "S10"
+        ],
+        "pier": [
+          "S07",
+          "S01",
+          "S10"
+        ],
+        "pier_timing": [
+          "S07",
+          "S01",
+          "S10"
+        ],
+        "support": [
+          "S07",
+          "S01",
+          "S10"
+        ],
+        "trajectory_logistic": [
+          "S07",
+          "S01",
+          "S10"
+        ],
+        "trajectory_boost": [
+          "S07",
+          "S01",
+          "S10"
+        ],
+        "competence_weighted_trajectory": [
+          "S07",
+          "S01",
+          "S10"
+        ]
+      }
+    },
+    {
+      "case": "1b630e38450b12937db1",
+      "group": "rca|e0942dd09220e2c6fd80",
+      "gold": "S11",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S11",
+          "S02",
+          "S05"
+        ],
+        "history_vote_count": [
+          "S11",
+          "S02",
+          "S05"
+        ],
+        "independent_vote_count": [
+          "S11",
+          "S02",
+          "S05"
+        ],
+        "pier": [
+          "S11",
+          "S02",
+          "S05"
+        ],
+        "pier_timing": [
+          "S11",
+          "S02",
+          "S05"
+        ],
+        "support": [
+          "S11",
+          "S02",
+          "S05"
+        ],
+        "trajectory_logistic": [
+          "S11",
+          "S02",
+          "S05"
+        ],
+        "trajectory_boost": [
+          "S11",
+          "S02",
+          "S05"
+        ],
+        "competence_weighted_trajectory": [
+          "S11",
+          "S02",
+          "S05"
+        ]
+      }
+    },
+    {
+      "case": "1f5ef814c6143fe59061",
+      "group": "rca|88495402f7421f8700cf",
+      "gold": "S17",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 0,
+      "rankings": {
+        "telemetry": [
+          "S17",
+          "S33",
+          "S27"
+        ],
+        "history_vote_count": [
+          "S17",
+          "S33",
+          "S27"
+        ],
+        "independent_vote_count": [
+          "S17",
+          "S33",
+          "S27"
+        ],
+        "pier": [
+          "S17",
+          "S33",
+          "S27"
+        ],
+        "pier_timing": [
+          "S17",
+          "S33",
+          "S27"
+        ],
+        "support": [
+          "S17",
+          "S33",
+          "S27"
+        ],
+        "trajectory_logistic": [
+          "S17",
+          "S33",
+          "S27"
+        ],
+        "trajectory_boost": [
+          "S17",
+          "S33",
+          "S27"
+        ],
+        "competence_weighted_trajectory": [
+          "S17",
+          "S33",
+          "S27"
+        ]
+      }
+    },
+    {
+      "case": "21116367de8ec95c349a",
+      "group": "rca|0e1fcbe722a901d4275e",
+      "gold": "S13",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 0,
+      "rankings": {
+        "telemetry": [
+          "S13",
+          "S58",
+          "S43"
+        ],
+        "history_vote_count": [
+          "S13",
+          "S58",
+          "S43"
+        ],
+        "independent_vote_count": [
+          "S13",
+          "S58",
+          "S43"
+        ],
+        "pier": [
+          "S13",
+          "S58",
+          "S43"
+        ],
+        "pier_timing": [
+          "S13",
+          "S58",
+          "S43"
+        ],
+        "support": [
+          "S13",
+          "S58",
+          "S43"
+        ],
+        "trajectory_logistic": [
+          "S13",
+          "S58",
+          "S43"
+        ],
+        "trajectory_boost": [
+          "S13",
+          "S58",
+          "S43"
+        ],
+        "competence_weighted_trajectory": [
+          "S13",
+          "S58",
+          "S43"
+        ]
+      }
+    },
+    {
+      "case": "242bb89c4e3b3320c811",
+      "group": "rca|0ea442d03afb7966dcfe",
+      "gold": "S01",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "history_vote_count": [
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "independent_vote_count": [
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "pier": [
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "pier_timing": [
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "support": [
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "trajectory_logistic": [
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "trajectory_boost": [
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "competence_weighted_trajectory": [
+          "S01",
+          "S05",
+          "S03"
+        ]
+      }
+    },
+    {
+      "case": "2a38eab21fad08c400f9",
+      "group": "rca|026ca83df9ad1e1bf7e5",
+      "gold": "S05",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S05",
+          "S07",
+          "S04"
+        ],
+        "history_vote_count": [
+          "S05",
+          "S07",
+          "S04"
+        ],
+        "independent_vote_count": [
+          "S05",
+          "S07",
+          "S04"
+        ],
+        "pier": [
+          "S05",
+          "S07",
+          "S04"
+        ],
+        "pier_timing": [
+          "S05",
+          "S07",
+          "S04"
+        ],
+        "support": [
+          "S05",
+          "S07",
+          "S04"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S07",
+          "S04"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S07",
+          "S04"
+        ],
+        "competence_weighted_trajectory": [
+          "S05",
+          "S07",
+          "S04"
+        ]
+      }
+    },
+    {
+      "case": "37a9f142bb034c64541f",
+      "group": "rca|ae261e229bf57379cd04",
+      "gold": "S03",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S03",
+          "S01",
+          "S09"
+        ],
+        "history_vote_count": [
+          "S03",
+          "S01",
+          "S09"
+        ],
+        "independent_vote_count": [
+          "S03",
+          "S01",
+          "S09"
+        ],
+        "pier": [
+          "S03",
+          "S01",
+          "S09"
+        ],
+        "pier_timing": [
+          "S03",
+          "S01",
+          "S09"
+        ],
+        "support": [
+          "S03",
+          "S01",
+          "S09"
+        ],
+        "trajectory_logistic": [
+          "S03",
+          "S01",
+          "S09"
+        ],
+        "trajectory_boost": [
+          "S03",
+          "S01",
+          "S09"
+        ],
+        "competence_weighted_trajectory": [
+          "S03",
+          "S01",
+          "S09"
+        ]
+      }
+    },
+    {
+      "case": "39c75174042f0967f623",
+      "group": "rca|026ca83df9ad1e1bf7e5",
+      "gold": "S03",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S03",
+          "S11",
+          "S01"
+        ],
+        "history_vote_count": [
+          "S03",
+          "S11",
+          "S01"
+        ],
+        "independent_vote_count": [
+          "S01",
+          "S03",
+          "S11"
+        ],
+        "pier": [
+          "S03",
+          "S11",
+          "S01"
+        ],
+        "pier_timing": [
+          "S03",
+          "S11",
+          "S01"
+        ],
+        "support": [
+          "S03",
+          "S11",
+          "S01"
+        ],
+        "trajectory_logistic": [
+          "S03",
+          "S11",
+          "S01"
+        ],
+        "trajectory_boost": [
+          "S03",
+          "S11",
+          "S01"
+        ],
+        "competence_weighted_trajectory": [
+          "S03",
+          "S11",
+          "S01"
+        ]
+      }
+    },
+    {
+      "case": "4087fef512a22eb91ee3",
+      "group": "rca|967db514fae80cb849f7",
+      "gold": "S05",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S05",
+          "S14",
+          "S13"
+        ],
+        "history_vote_count": [
+          "S05",
+          "S14",
+          "S13"
+        ],
+        "independent_vote_count": [
+          "S14",
+          "S05",
+          "S13"
+        ],
+        "pier": [
+          "S05",
+          "S14",
+          "S13"
+        ],
+        "pier_timing": [
+          "S05",
+          "S14",
+          "S13"
+        ],
+        "support": [
+          "S05",
+          "S14",
+          "S13"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S14",
+          "S13"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S14",
+          "S13"
+        ],
+        "competence_weighted_trajectory": [
+          "S05",
+          "S14",
+          "S13"
+        ]
+      }
+    },
+    {
+      "case": "438df428f0bd6b104bec",
+      "group": "rca|88495402f7421f8700cf",
+      "gold": "S41",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S41",
+          "S26",
+          "S59"
+        ],
+        "history_vote_count": [
+          "S41",
+          "S26",
+          "S59"
+        ],
+        "independent_vote_count": [
+          "S41",
+          "S26",
+          "S59"
+        ],
+        "pier": [
+          "S41",
+          "S26",
+          "S59"
+        ],
+        "pier_timing": [
+          "S41",
+          "S26",
+          "S59"
+        ],
+        "support": [
+          "S41",
+          "S26",
+          "S59"
+        ],
+        "trajectory_logistic": [
+          "S41",
+          "S26",
+          "S59"
+        ],
+        "trajectory_boost": [
+          "S41",
+          "S26",
+          "S59"
+        ],
+        "competence_weighted_trajectory": [
+          "S41",
+          "S26",
+          "S59"
+        ]
+      }
+    },
+    {
+      "case": "44fb543d2e68575b6833",
+      "group": "rca|967db514fae80cb849f7",
+      "gold": "S08",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S08",
+          "S11",
+          "S01"
+        ],
+        "history_vote_count": [
+          "S08",
+          "S11",
+          "S01"
+        ],
+        "independent_vote_count": [
+          "S08",
+          "S11",
+          "S01"
+        ],
+        "pier": [
+          "S08",
+          "S11",
+          "S01"
+        ],
+        "pier_timing": [
+          "S08",
+          "S11",
+          "S01"
+        ],
+        "support": [
+          "S08",
+          "S11",
+          "S01"
+        ],
+        "trajectory_logistic": [
+          "S08",
+          "S11",
+          "S01"
+        ],
+        "trajectory_boost": [
+          "S08",
+          "S11",
+          "S01"
+        ],
+        "competence_weighted_trajectory": [
+          "S08",
+          "S11",
+          "S01"
+        ]
+      }
+    },
+    {
+      "case": "452a94806925eaea6253",
+      "group": "rca|0ea442d03afb7966dcfe",
+      "gold": "S06",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S06",
+          "S07",
+          "S01"
+        ],
+        "history_vote_count": [
+          "S06",
+          "S07",
+          "S01"
+        ],
+        "independent_vote_count": [
+          "S06",
+          "S07",
+          "S01"
+        ],
+        "pier": [
+          "S06",
+          "S07",
+          "S01"
+        ],
+        "pier_timing": [
+          "S06",
+          "S07",
+          "S01"
+        ],
+        "support": [
+          "S06",
+          "S07",
+          "S01"
+        ],
+        "trajectory_logistic": [
+          "S06",
+          "S07",
+          "S01"
+        ],
+        "trajectory_boost": [
+          "S06",
+          "S07",
+          "S01"
+        ],
+        "competence_weighted_trajectory": [
+          "S06",
+          "S07",
+          "S01"
+        ]
+      }
+    },
+    {
+      "case": "47313708e04ccf89e723",
+      "group": "rca|e0942dd09220e2c6fd80",
+      "gold": "S01",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S01",
+          "S06",
+          "S12"
+        ],
+        "history_vote_count": [
+          "S01",
+          "S06",
+          "S12"
+        ],
+        "independent_vote_count": [
+          "S01",
+          "S06",
+          "S12"
+        ],
+        "pier": [
+          "S01",
+          "S06",
+          "S12"
+        ],
+        "pier_timing": [
+          "S01",
+          "S06",
+          "S12"
+        ],
+        "support": [
+          "S01",
+          "S06",
+          "S12"
+        ],
+        "trajectory_logistic": [
+          "S01",
+          "S06",
+          "S12"
+        ],
+        "trajectory_boost": [
+          "S01",
+          "S06",
+          "S12"
+        ],
+        "competence_weighted_trajectory": [
+          "S01",
+          "S06",
+          "S12"
+        ]
+      }
+    },
+    {
+      "case": "484a7a144c92ee7abf39",
+      "group": "rca|0ea442d03afb7966dcfe",
+      "gold": "S11",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S11",
+          "S13",
+          "S08"
+        ],
+        "history_vote_count": [
+          "S08",
+          "S13",
+          "S11"
+        ],
+        "independent_vote_count": [
+          "S08",
+          "S13",
+          "S11"
+        ],
+        "pier": [
+          "S08",
+          "S13",
+          "S11"
+        ],
+        "pier_timing": [
+          "S08",
+          "S13",
+          "S11"
+        ],
+        "support": [
+          "S08",
+          "S13",
+          "S11"
+        ],
+        "trajectory_logistic": [
+          "S08",
+          "S13",
+          "S11"
+        ],
+        "trajectory_boost": [
+          "S08",
+          "S13",
+          "S11"
+        ],
+        "competence_weighted_trajectory": [
+          "S08",
+          "S13",
+          "S11"
+        ]
+      }
+    },
+    {
+      "case": "4d5e9f299c2a96b64dbb",
+      "group": "rca|026ca83df9ad1e1bf7e5",
+      "gold": "S05",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S05",
+          "S02",
+          "S08"
+        ],
+        "history_vote_count": [
+          "S05",
+          "S02",
+          "S08"
+        ],
+        "independent_vote_count": [
+          "S05",
+          "S02",
+          "S08"
+        ],
+        "pier": [
+          "S05",
+          "S02",
+          "S08"
+        ],
+        "pier_timing": [
+          "S05",
+          "S02",
+          "S08"
+        ],
+        "support": [
+          "S05",
+          "S02",
+          "S08"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S02",
+          "S08"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S02",
+          "S08"
+        ],
+        "competence_weighted_trajectory": [
+          "S05",
+          "S02",
+          "S08"
+        ]
+      }
+    },
+    {
+      "case": "55133ae3abebdc5de4aa",
+      "group": "rca|e0942dd09220e2c6fd80",
+      "gold": "S07",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S07",
+          "S14",
+          "S08"
+        ],
+        "history_vote_count": [
+          "S07",
+          "S14",
+          "S08"
+        ],
+        "independent_vote_count": [
+          "S07",
+          "S14",
+          "S08"
+        ],
+        "pier": [
+          "S07",
+          "S14",
+          "S08"
+        ],
+        "pier_timing": [
+          "S07",
+          "S14",
+          "S08"
+        ],
+        "support": [
+          "S07",
+          "S14",
+          "S08"
+        ],
+        "trajectory_logistic": [
+          "S07",
+          "S14",
+          "S08"
+        ],
+        "trajectory_boost": [
+          "S07",
+          "S14",
+          "S08"
+        ],
+        "competence_weighted_trajectory": [
+          "S07",
+          "S14",
+          "S08"
+        ]
+      }
+    },
+    {
+      "case": "5b6e3f97991076a31b7e",
+      "group": "rca|4aecf79c402836da54a6",
+      "gold": "S08",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S12",
+          "S01",
+          "S08"
+        ],
+        "history_vote_count": [
+          "S12",
+          "S01",
+          "S08"
+        ],
+        "independent_vote_count": [
+          "S08",
+          "S01",
+          "S12"
+        ],
+        "pier": [
+          "S12",
+          "S01",
+          "S08"
+        ],
+        "pier_timing": [
+          "S12",
+          "S01",
+          "S08"
+        ],
+        "support": [
+          "S12",
+          "S01",
+          "S08"
+        ],
+        "trajectory_logistic": [
+          "S12",
+          "S01",
+          "S08"
+        ],
+        "trajectory_boost": [
+          "S12",
+          "S01",
+          "S08"
+        ],
+        "competence_weighted_trajectory": [
+          "S12",
+          "S01",
+          "S08"
+        ]
+      }
+    },
+    {
+      "case": "5cbbe63627246fb317a0",
+      "group": "rca|7a3f065986bf583a7693",
+      "gold": "S29",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 0,
+      "rankings": {
+        "telemetry": [
+          "S29",
+          "S33",
+          "S18"
+        ],
+        "history_vote_count": [
+          "S29",
+          "S33",
+          "S18"
+        ],
+        "independent_vote_count": [
+          "S29",
+          "S33",
+          "S18"
+        ],
+        "pier": [
+          "S29",
+          "S33",
+          "S18"
+        ],
+        "pier_timing": [
+          "S29",
+          "S33",
+          "S18"
+        ],
+        "support": [
+          "S29",
+          "S33",
+          "S18"
+        ],
+        "trajectory_logistic": [
+          "S29",
+          "S33",
+          "S18"
+        ],
+        "trajectory_boost": [
+          "S29",
+          "S33",
+          "S18"
+        ],
+        "competence_weighted_trajectory": [
+          "S29",
+          "S33",
+          "S18"
+        ]
+      }
+    },
+    {
+      "case": "6913ffe4b8e444d53206",
+      "group": "rca|4aecf79c402836da54a6",
+      "gold": "S05",
+      "gold_eligible": false,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S10",
+          "S03",
+          "S11"
+        ],
+        "history_vote_count": [
+          "S03",
+          "S10",
+          "S11"
+        ],
+        "independent_vote_count": [
+          "S03",
+          "S10",
+          "S11"
+        ],
+        "pier": [
+          "S03",
+          "S10",
+          "S11"
+        ],
+        "pier_timing": [
+          "S03",
+          "S10",
+          "S11"
+        ],
+        "support": [
+          "S03",
+          "S10",
+          "S11"
+        ],
+        "trajectory_logistic": [
+          "S10",
+          "S03",
+          "S11"
+        ],
+        "trajectory_boost": [
+          "S03",
+          "S10",
+          "S11"
+        ],
+        "competence_weighted_trajectory": [
+          "S03",
+          "S10",
+          "S11"
+        ]
+      }
+    },
+    {
+      "case": "6c47ce9a4b5aaadba926",
+      "group": "rca|4aecf79c402836da54a6",
+      "gold": "S03",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S03",
+          "S11",
+          "S05"
+        ],
+        "history_vote_count": [
+          "S03",
+          "S11",
+          "S05"
+        ],
+        "independent_vote_count": [
+          "S03",
+          "S11",
+          "S05"
+        ],
+        "pier": [
+          "S03",
+          "S11",
+          "S05"
+        ],
+        "pier_timing": [
+          "S03",
+          "S11",
+          "S05"
+        ],
+        "support": [
+          "S03",
+          "S11",
+          "S05"
+        ],
+        "trajectory_logistic": [
+          "S03",
+          "S11",
+          "S05"
+        ],
+        "trajectory_boost": [
+          "S03",
+          "S11",
+          "S05"
+        ],
+        "competence_weighted_trajectory": [
+          "S03",
+          "S11",
+          "S05"
+        ]
+      }
+    },
+    {
+      "case": "7cf2be059fe3503623b3",
+      "group": "rca|967db514fae80cb849f7",
+      "gold": "S05",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S05",
+          "S04",
+          "S12"
+        ],
+        "history_vote_count": [
+          "S05",
+          "S04",
+          "S12"
+        ],
+        "independent_vote_count": [
+          "S05",
+          "S04",
+          "S12"
+        ],
+        "pier": [
+          "S05",
+          "S04",
+          "S12"
+        ],
+        "pier_timing": [
+          "S05",
+          "S04",
+          "S12"
+        ],
+        "support": [
+          "S05",
+          "S04",
+          "S12"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S04",
+          "S12"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S04",
+          "S12"
+        ],
+        "competence_weighted_trajectory": [
+          "S05",
+          "S04",
+          "S12"
+        ]
+      }
+    },
+    {
+      "case": "842db4207753f72f3edc",
+      "group": "rca|88495402f7421f8700cf",
+      "gold": "S41",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S41",
+          "S56",
+          "S44"
+        ],
+        "history_vote_count": [
+          "S41",
+          "S56",
+          "S44"
+        ],
+        "independent_vote_count": [
+          "S41",
+          "S56",
+          "S44"
+        ],
+        "pier": [
+          "S41",
+          "S56",
+          "S44"
+        ],
+        "pier_timing": [
+          "S41",
+          "S56",
+          "S44"
+        ],
+        "support": [
+          "S41",
+          "S56",
+          "S44"
+        ],
+        "trajectory_logistic": [
+          "S41",
+          "S56",
+          "S44"
+        ],
+        "trajectory_boost": [
+          "S41",
+          "S56",
+          "S44"
+        ],
+        "competence_weighted_trajectory": [
+          "S41",
+          "S56",
+          "S44"
+        ]
+      }
+    },
+    {
+      "case": "85ad62633a05a2951e93",
+      "group": "rca|0ea442d03afb7966dcfe",
+      "gold": "S01",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S01",
+          "S13",
+          "S05"
+        ],
+        "history_vote_count": [
+          "S01",
+          "S13",
+          "S05"
+        ],
+        "independent_vote_count": [
+          "S01",
+          "S13",
+          "S05"
+        ],
+        "pier": [
+          "S13",
+          "S01",
+          "S05"
+        ],
+        "pier_timing": [
+          "S01",
+          "S13",
+          "S05"
+        ],
+        "support": [
+          "S01",
+          "S13",
+          "S05"
+        ],
+        "trajectory_logistic": [
+          "S13",
+          "S01",
+          "S05"
+        ],
+        "trajectory_boost": [
+          "S13",
+          "S01",
+          "S05"
+        ],
+        "competence_weighted_trajectory": [
+          "S13",
+          "S01",
+          "S05"
+        ]
+      }
+    },
+    {
+      "case": "8ad979e0214057f7a908",
+      "group": "rca|0e1fcbe722a901d4275e",
+      "gold": "S44",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S44",
+          "S36",
+          "S45"
+        ],
+        "history_vote_count": [
+          "S44",
+          "S36",
+          "S45"
+        ],
+        "independent_vote_count": [
+          "S44",
+          "S36",
+          "S45"
+        ],
+        "pier": [
+          "S44",
+          "S36",
+          "S45"
+        ],
+        "pier_timing": [
+          "S44",
+          "S36",
+          "S45"
+        ],
+        "support": [
+          "S44",
+          "S36",
+          "S45"
+        ],
+        "trajectory_logistic": [
+          "S44",
+          "S36",
+          "S45"
+        ],
+        "trajectory_boost": [
+          "S44",
+          "S36",
+          "S45"
+        ],
+        "competence_weighted_trajectory": [
+          "S44",
+          "S36",
+          "S45"
+        ]
+      }
+    },
+    {
+      "case": "8ae89e64af990b911613",
+      "group": "rca|0e1fcbe722a901d4275e",
+      "gold": "S52",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S52",
+          "S13",
+          "S53"
+        ],
+        "history_vote_count": [
+          "S52",
+          "S13",
+          "S53"
+        ],
+        "independent_vote_count": [
+          "S52",
+          "S13",
+          "S53"
+        ],
+        "pier": [
+          "S52",
+          "S13",
+          "S53"
+        ],
+        "pier_timing": [
+          "S52",
+          "S13",
+          "S53"
+        ],
+        "support": [
+          "S52",
+          "S13",
+          "S53"
+        ],
+        "trajectory_logistic": [
+          "S52",
+          "S13",
+          "S53"
+        ],
+        "trajectory_boost": [
+          "S52",
+          "S13",
+          "S53"
+        ],
+        "competence_weighted_trajectory": [
+          "S52",
+          "S13",
+          "S53"
+        ]
+      }
+    },
+    {
+      "case": "8b28c077ffac4ac7d653",
+      "group": "rca|ae261e229bf57379cd04",
+      "gold": "S13",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S13",
+          "S02",
+          "S06"
+        ],
+        "history_vote_count": [
+          "S13",
+          "S02",
+          "S06"
+        ],
+        "independent_vote_count": [
+          "S13",
+          "S02",
+          "S06"
+        ],
+        "pier": [
+          "S13",
+          "S02",
+          "S06"
+        ],
+        "pier_timing": [
+          "S13",
+          "S02",
+          "S06"
+        ],
+        "support": [
+          "S13",
+          "S02",
+          "S06"
+        ],
+        "trajectory_logistic": [
+          "S13",
+          "S02",
+          "S06"
+        ],
+        "trajectory_boost": [
+          "S13",
+          "S02",
+          "S06"
+        ],
+        "competence_weighted_trajectory": [
+          "S13",
+          "S02",
+          "S06"
+        ]
+      }
+    },
+    {
+      "case": "94bef1819e806c8d1091",
+      "group": "rca|026ca83df9ad1e1bf7e5",
+      "gold": "S05",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S05",
+          "S07",
+          "S06"
+        ],
+        "history_vote_count": [
+          "S05",
+          "S07",
+          "S06"
+        ],
+        "independent_vote_count": [
+          "S05",
+          "S07",
+          "S06"
+        ],
+        "pier": [
+          "S07",
+          "S05",
+          "S06"
+        ],
+        "pier_timing": [
+          "S07",
+          "S05",
+          "S06"
+        ],
+        "support": [
+          "S05",
+          "S07",
+          "S06"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S07",
+          "S06"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S07",
+          "S06"
+        ],
+        "competence_weighted_trajectory": [
+          "S05",
+          "S07",
+          "S06"
+        ]
+      }
+    },
+    {
+      "case": "97431bacca1cf03f7df6",
+      "group": "rca|e0942dd09220e2c6fd80",
+      "gold": "S04",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S04",
+          "S09",
+          "S12"
+        ],
+        "history_vote_count": [
+          "S09",
+          "S04",
+          "S12"
+        ],
+        "independent_vote_count": [
+          "S04",
+          "S09",
+          "S12"
+        ],
+        "pier": [
+          "S09",
+          "S04",
+          "S12"
+        ],
+        "pier_timing": [
+          "S09",
+          "S04",
+          "S12"
+        ],
+        "support": [
+          "S09",
+          "S04",
+          "S12"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S09",
+          "S12"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S09",
+          "S12"
+        ],
+        "competence_weighted_trajectory": [
+          "S09",
+          "S04",
+          "S12"
+        ]
+      }
+    },
+    {
+      "case": "9f5d91d7df65f73d47c4",
+      "group": "rca|88495402f7421f8700cf",
+      "gold": "S26",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S26",
+          "S37",
+          "S18"
+        ],
+        "history_vote_count": [
+          "S26",
+          "S37",
+          "S18"
+        ],
+        "independent_vote_count": [
+          "S26",
+          "S37",
+          "S18"
+        ],
+        "pier": [
+          "S26",
+          "S37",
+          "S18"
+        ],
+        "pier_timing": [
+          "S26",
+          "S37",
+          "S18"
+        ],
+        "support": [
+          "S26",
+          "S37",
+          "S18"
+        ],
+        "trajectory_logistic": [
+          "S26",
+          "S37",
+          "S18"
+        ],
+        "trajectory_boost": [
+          "S26",
+          "S37",
+          "S18"
+        ],
+        "competence_weighted_trajectory": [
+          "S26",
+          "S37",
+          "S18"
+        ]
+      }
+    },
+    {
+      "case": "a5546e8d7ae992197ad7",
+      "group": "rca|026ca83df9ad1e1bf7e5",
+      "gold": "S11",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S11",
+          "S13",
+          "S07"
+        ],
+        "history_vote_count": [
+          "S11",
+          "S07",
+          "S13"
+        ],
+        "independent_vote_count": [
+          "S11",
+          "S07",
+          "S13"
+        ],
+        "pier": [
+          "S11",
+          "S07",
+          "S13"
+        ],
+        "pier_timing": [
+          "S11",
+          "S07",
+          "S13"
+        ],
+        "support": [
+          "S11",
+          "S07",
+          "S13"
+        ],
+        "trajectory_logistic": [
+          "S11",
+          "S07",
+          "S13"
+        ],
+        "trajectory_boost": [
+          "S11",
+          "S07",
+          "S13"
+        ],
+        "competence_weighted_trajectory": [
+          "S11",
+          "S07",
+          "S13"
+        ]
+      }
+    },
+    {
+      "case": "a9ed37893160ccdf3b6c",
+      "group": "rca|ae261e229bf57379cd04",
+      "gold": "S11",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S11",
+          "S12",
+          "S05"
+        ],
+        "history_vote_count": [
+          "S11",
+          "S12",
+          "S05"
+        ],
+        "independent_vote_count": [
+          "S11",
+          "S12",
+          "S05"
+        ],
+        "pier": [
+          "S11",
+          "S12",
+          "S05"
+        ],
+        "pier_timing": [
+          "S11",
+          "S12",
+          "S05"
+        ],
+        "support": [
+          "S11",
+          "S12",
+          "S05"
+        ],
+        "trajectory_logistic": [
+          "S11",
+          "S12",
+          "S05"
+        ],
+        "trajectory_boost": [
+          "S11",
+          "S12",
+          "S05"
+        ],
+        "competence_weighted_trajectory": [
+          "S11",
+          "S12",
+          "S05"
+        ]
+      }
+    },
+    {
+      "case": "acb231e7569971167aa6",
+      "group": "rca|7a3f065986bf583a7693",
+      "gold": "S44",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 0,
+      "rankings": {
+        "telemetry": [
+          "S44",
+          "S63",
+          "S21"
+        ],
+        "history_vote_count": [
+          "S44",
+          "S63",
+          "S21"
+        ],
+        "independent_vote_count": [
+          "S44",
+          "S63",
+          "S21"
+        ],
+        "pier": [
+          "S44",
+          "S63",
+          "S21"
+        ],
+        "pier_timing": [
+          "S44",
+          "S63",
+          "S21"
+        ],
+        "support": [
+          "S44",
+          "S63",
+          "S21"
+        ],
+        "trajectory_logistic": [
+          "S44",
+          "S63",
+          "S21"
+        ],
+        "trajectory_boost": [
+          "S44",
+          "S63",
+          "S21"
+        ],
+        "competence_weighted_trajectory": [
+          "S44",
+          "S63",
+          "S21"
+        ]
+      }
+    },
+    {
+      "case": "c57eea8547921e8114ae",
+      "group": "rca|88495402f7421f8700cf",
+      "gold": "S27",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S27",
+          "S49",
+          "S12"
+        ],
+        "history_vote_count": [
+          "S27",
+          "S49",
+          "S12"
+        ],
+        "independent_vote_count": [
+          "S27",
+          "S49",
+          "S12"
+        ],
+        "pier": [
+          "S27",
+          "S49",
+          "S12"
+        ],
+        "pier_timing": [
+          "S27",
+          "S49",
+          "S12"
+        ],
+        "support": [
+          "S27",
+          "S49",
+          "S12"
+        ],
+        "trajectory_logistic": [
+          "S27",
+          "S49",
+          "S12"
+        ],
+        "trajectory_boost": [
+          "S27",
+          "S49",
+          "S12"
+        ],
+        "competence_weighted_trajectory": [
+          "S27",
+          "S49",
+          "S12"
+        ]
+      }
+    },
+    {
+      "case": "d788a664edc691175b85",
+      "group": "rca|0e1fcbe722a901d4275e",
+      "gold": "S50",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S41",
+          "S50",
+          "S58"
+        ],
+        "history_vote_count": [
+          "S41",
+          "S50",
+          "S58"
+        ],
+        "independent_vote_count": [
+          "S41",
+          "S50",
+          "S58"
+        ],
+        "pier": [
+          "S41",
+          "S50",
+          "S58"
+        ],
+        "pier_timing": [
+          "S41",
+          "S50",
+          "S58"
+        ],
+        "support": [
+          "S41",
+          "S50",
+          "S58"
+        ],
+        "trajectory_logistic": [
+          "S41",
+          "S50",
+          "S58"
+        ],
+        "trajectory_boost": [
+          "S41",
+          "S50",
+          "S58"
+        ],
+        "competence_weighted_trajectory": [
+          "S41",
+          "S50",
+          "S58"
+        ]
+      }
+    },
+    {
+      "case": "da194de035b645126aa0",
+      "group": "rca|4aecf79c402836da54a6",
+      "gold": "S05",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S05",
+          "S01",
+          "S07"
+        ],
+        "history_vote_count": [
+          "S05",
+          "S01",
+          "S07"
+        ],
+        "independent_vote_count": [
+          "S05",
+          "S01",
+          "S07"
+        ],
+        "pier": [
+          "S05",
+          "S01",
+          "S07"
+        ],
+        "pier_timing": [
+          "S05",
+          "S01",
+          "S07"
+        ],
+        "support": [
+          "S05",
+          "S01",
+          "S07"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S01",
+          "S07"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S01",
+          "S07"
+        ],
+        "competence_weighted_trajectory": [
+          "S05",
+          "S01",
+          "S07"
+        ]
+      }
+    },
+    {
+      "case": "de39ebacff3b26bc210f",
+      "group": "rca|967db514fae80cb849f7",
+      "gold": "S14",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S14",
+          "S13",
+          "S06"
+        ],
+        "history_vote_count": [
+          "S14",
+          "S13",
+          "S06"
+        ],
+        "independent_vote_count": [
+          "S14",
+          "S13",
+          "S06"
+        ],
+        "pier": [
+          "S14",
+          "S13",
+          "S06"
+        ],
+        "pier_timing": [
+          "S14",
+          "S13",
+          "S06"
+        ],
+        "support": [
+          "S14",
+          "S13",
+          "S06"
+        ],
+        "trajectory_logistic": [
+          "S14",
+          "S13",
+          "S06"
+        ],
+        "trajectory_boost": [
+          "S14",
+          "S13",
+          "S06"
+        ],
+        "competence_weighted_trajectory": [
+          "S14",
+          "S13",
+          "S06"
+        ]
+      }
+    },
+    {
+      "case": "e7e5defb0126ac8d2c29",
+      "group": "rca|967db514fae80cb849f7",
+      "gold": "S07",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S07",
+          "S09",
+          "S10"
+        ],
+        "history_vote_count": [
+          "S07",
+          "S09",
+          "S10"
+        ],
+        "independent_vote_count": [
+          "S07",
+          "S09",
+          "S10"
+        ],
+        "pier": [
+          "S07",
+          "S09",
+          "S10"
+        ],
+        "pier_timing": [
+          "S07",
+          "S09",
+          "S10"
+        ],
+        "support": [
+          "S07",
+          "S09",
+          "S10"
+        ],
+        "trajectory_logistic": [
+          "S07",
+          "S09",
+          "S10"
+        ],
+        "trajectory_boost": [
+          "S07",
+          "S09",
+          "S10"
+        ],
+        "competence_weighted_trajectory": [
+          "S07",
+          "S09",
+          "S10"
+        ]
+      }
+    },
+    {
+      "case": "efc9797d86e9b5b78d60",
+      "group": "rca|7a3f065986bf583a7693",
+      "gold": "S45",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": false,
+      "eligible_debate_candidates": 0,
+      "rankings": {
+        "telemetry": [
+          "S45",
+          "S21",
+          "S17"
+        ],
+        "history_vote_count": [
+          "S45",
+          "S21",
+          "S17"
+        ],
+        "independent_vote_count": [
+          "S45",
+          "S21",
+          "S17"
+        ],
+        "pier": [
+          "S45",
+          "S21",
+          "S17"
+        ],
+        "pier_timing": [
+          "S45",
+          "S21",
+          "S17"
+        ],
+        "support": [
+          "S45",
+          "S21",
+          "S17"
+        ],
+        "trajectory_logistic": [
+          "S45",
+          "S21",
+          "S17"
+        ],
+        "trajectory_boost": [
+          "S45",
+          "S21",
+          "S17"
+        ],
+        "competence_weighted_trajectory": [
+          "S45",
+          "S21",
+          "S17"
+        ]
+      }
+    },
+    {
+      "case": "f29bfb9082c416b191d8",
+      "group": "rca|0e1fcbe722a901d4275e",
+      "gold": "S28",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 2,
+      "rankings": {
+        "telemetry": [
+          "S28",
+          "S16",
+          "S04"
+        ],
+        "history_vote_count": [
+          "S28",
+          "S16",
+          "S04"
+        ],
+        "independent_vote_count": [
+          "S28",
+          "S16",
+          "S04"
+        ],
+        "pier": [
+          "S28",
+          "S16",
+          "S04"
+        ],
+        "pier_timing": [
+          "S28",
+          "S16",
+          "S04"
+        ],
+        "support": [
+          "S28",
+          "S16",
+          "S04"
+        ],
+        "trajectory_logistic": [
+          "S28",
+          "S16",
+          "S04"
+        ],
+        "trajectory_boost": [
+          "S28",
+          "S16",
+          "S04"
+        ],
+        "competence_weighted_trajectory": [
+          "S28",
+          "S16",
+          "S04"
+        ]
+      }
+    },
+    {
+      "case": "fccc4057ec8025f6d868",
+      "group": "rca|ae261e229bf57379cd04",
+      "gold": "S08",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S08",
+          "S10",
+          "S11"
+        ],
+        "history_vote_count": [
+          "S08",
+          "S10",
+          "S11"
+        ],
+        "independent_vote_count": [
+          "S08",
+          "S10",
+          "S11"
+        ],
+        "pier": [
+          "S08",
+          "S10",
+          "S11"
+        ],
+        "pier_timing": [
+          "S08",
+          "S10",
+          "S11"
+        ],
+        "support": [
+          "S08",
+          "S10",
+          "S11"
+        ],
+        "trajectory_logistic": [
+          "S08",
+          "S10",
+          "S11"
+        ],
+        "trajectory_boost": [
+          "S08",
+          "S10",
+          "S11"
+        ],
+        "competence_weighted_trajectory": [
+          "S08",
+          "S10",
+          "S11"
+        ]
+      }
+    },
+    {
+      "case": "fe1eadabf2493561e8a8",
+      "group": "rca|ae261e229bf57379cd04",
+      "gold": "S11",
+      "gold_eligible": true,
+      "gold_and_anchor_seen": true,
+      "eligible_debate_candidates": 1,
+      "rankings": {
+        "telemetry": [
+          "S11",
+          "S03",
+          "S04"
+        ],
+        "history_vote_count": [
+          "S11",
+          "S03",
+          "S04"
+        ],
+        "independent_vote_count": [
+          "S11",
+          "S03",
+          "S04"
+        ],
+        "pier": [
+          "S11",
+          "S03",
+          "S04"
+        ],
+        "pier_timing": [
+          "S11",
+          "S03",
+          "S04"
+        ],
+        "support": [
+          "S11",
+          "S03",
+          "S04"
+        ],
+        "trajectory_logistic": [
+          "S11",
+          "S03",
+          "S04"
+        ],
+        "trajectory_boost": [
+          "S11",
+          "S03",
+          "S04"
+        ],
+        "competence_weighted_trajectory": [
+          "S11",
+          "S03",
+          "S04"
+        ]
+      }
+    }
+  ]
+}

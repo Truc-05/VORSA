@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "B",
+    "id": "8e2ef14543959a4e5388",
+    "block": "8aa60b848a0281d3",
+    "question": "synthetic:reports-00029",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "29:5",
+      "29:2"
+    ],
+    [
+      "29:1",
+      "29:6"
+    ],
+    [
+      "29:4",
+      "29:3"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Both reports indicate outcome A, which is more than any other single report, and they are from the same source, suggesting a stronger likelihood of outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1322319166,
+        "prompt_tokens": 189,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: Since Report 01 is tied with Report 06, and each report is equally likely to be correct, and Report 01 is correct, we can make an educated guess that outcome B is more likely than outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1695082167,
+        "prompt_tokens": 178,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and given the high probability (0.75) that a report is correct, it is reasonable to conclude B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2109547959,
+        "prompt_tokens": 155,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 05 and Report 02 both independently estimate outcome A, and each report is correct with a probability of 0.75. Given that both reports are for outcome A, it is more consistent with the data to assume that outcome A is correct, as it is more likely that both reports would be correct if A were the true outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 1858851691,
+        "prompt_tokens": 230,
+        "completion_tokens": 82,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: Since Report 01 is tied with Report 06, which is equally likely to be correct, and Report 01 is more recent, it is more likely that the outcome is B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 972247432,
+        "prompt_tokens": 219,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) that a report is correct, it is more plausible that both reports are incorrect if there is a tie.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 196737288,
+        "prompt_tokens": 196,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

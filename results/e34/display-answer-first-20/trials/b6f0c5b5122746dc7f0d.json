@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "B",
+    "id": "b6f0c5b5122746dc7f0d",
+    "block": "fb67d419ad541380",
+    "question": "synthetic:reports-00028",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "28:2",
+      "28:4"
+    ],
+    [
+      "28:6",
+      "28:3"
+    ],
+    [
+      "28:5",
+      "28:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Both reports estimate outcome A, and each report is correct with high probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 115682797,
+        "prompt_tokens": 158,
+        "completion_tokens": 24,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 06 is more specific (estimating outcome A) than Report 03 (estimating outcome B), suggesting that outcome A is more likely given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 663693255,
+        "prompt_tokens": 185,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: The reports are independent and equally likely, and since both reports estimate outcome A, it's more plausible that the evidence is in favor of outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1775397001,
+        "prompt_tokens": 179,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The evidence is tied, and given the high probability of correct reports, it is more reasonable to choose B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 2130194442,
+        "prompt_tokens": 199,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 06 is more recent and directly supports outcome A, while Report 03, which supports outcome B, is less recent. Given the higher reliability of the most recent report (0.75 probability of correctness), the evidence leans more towards outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 1632012048,
+        "prompt_tokens": 226,
+        "completion_tokens": 64,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: The reports are independent and equally likely to be correct, but since both reports estimate outcome A, it's more plausible that the outcome is indeed A, especially given the high probability of correctness (0.75) for each report.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 932218963,
+        "prompt_tokens": 220,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

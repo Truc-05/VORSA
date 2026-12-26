@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "5660789d1ab17d5f3c0f",
+    "block": "19cae32fe1e86ddd",
+    "question": "strategyqa:strategyqa_265",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "Yes.\nThe character in the Peanuts comic strip and TV specials \"You're a Good Sport, Charlie Brown\" is indeed a beagle, not a hound in general, but a specific type of hound dog.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 649785089,
+        "prompt_tokens": 112,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "No, animal in \"You're a Good Sport, Charlie Brown\" was not a hound; it was a character named \"Animal\" who was a dog-like creature, but not specifically a hound breed.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 716472142,
+        "prompt_tokens": 89,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "No\nREASONING: The character in You're a Good Sport, Charlie Brown is a dog, but not specifically a hound.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 308229850,
+        "prompt_tokens": 120,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "Yes.\nREASONING: The information provided does not explicitly state the animal's breed or type, but the title \"You're a Good Sport, Charlie Brown\" and the context of the Peanuts series, which features a character named Snoopy who is a beagle and often dresses up as a World War I flying ace, suggests that the animal in question is likely a hound.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1807147810,
+        "prompt_tokens": 145,
+        "completion_tokens": 79,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: The character's name and context suggest it's a person, not a hound.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1732118853,
+        "prompt_tokens": 123,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: The character in \"You're a Good Sport, Charlie Brown\" is clearly a dog, not a hound. Hounds are a specific type of dog, typically used for hunting, whereas the character in this story is a generic dog character from the Peanuts comic strip.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 2071863305,
+        "prompt_tokens": 153,
+        "completion_tokens": 65,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "No.\n\nREASONING: Since I previously stated the animal was a hound and there is no contradictory information, I must rely on my initial answer.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1858787000,
+        "prompt_tokens": 144,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: The animal in the scene is clearly identified as a squirrel, not a hound.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 508104181,
+        "prompt_tokens": 121,
+        "completion_tokens": 26,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: The character in \"You're a Good Sport, Charlie Brown\" is a dog, but not specifically a hound. Hounds are a subcategory of dogs, and while the character is a dog, the term \"hound\" is not used in the description or context of the character.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1177335901,
+        "prompt_tokens": 152,
+        "completion_tokens": 68,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

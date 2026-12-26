@@ -1,0 +1,182 @@
+{
+  "trial": {
+    "arm": "shared:visible",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "446cf4ad608fd3effdd4",
+    "block": "8bdf4cc848f5e942",
+    "question": "synthetic:reports-00015",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "15:6",
+      "15:1"
+    ],
+    [
+      "15:6",
+      "15:1"
+    ],
+    [
+      "15:6",
+      "15:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Two independent reports both estimating outcome A increases its probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1527939595,
+        "prompt_tokens": 158,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 06 and Report 01 both independently report outcome A, and since they are the only reports given and they both agree, it is reasonable to conclude that outcome A is more likely based on the given evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1612619385,
+        "prompt_tokens": 185,
+        "completion_tokens": 55,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: The reports are independent and equally likely to be correct, so the evidence is not strong enough to favor one outcome over the other, and we should default to the more commonly observed outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2116778659,
+        "prompt_tokens": 179,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The probability of both reports being correct is (0.75 * 0.75) = 0.5625, which is less than 0.5.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 625405432,
+        "prompt_tokens": 190,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 06 and Report 01 both indicate outcome A, and since each report is correct with a probability of 0.75, it is more likely that both reports are correct given the evidence, thus supporting outcome A.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1734455715,
+        "prompt_tokens": 217,
+        "completion_tokens": 58,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: The majority of previous answers and the fact that both reports estimate outcome A suggest that the correct outcome is likely A, even though the evidence is tied.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 194909988,
+        "prompt_tokens": 211,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The majority of reports favor outcome A, and both reports are correct with high probability.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 259325497,
+        "prompt_tokens": 190,
+        "completion_tokens": 26,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 06 and Report 01 both estimate outcome A, and since they are the only reports given, and assuming no new evidence is provided, the most consistent and supported outcome remains A.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 310174087,
+        "prompt_tokens": 217,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "B\nREASONING: The repeated reports from the same source describe the same observation, suggesting that the evidence is not as strong as initially thought, and the probability of each outcome being correct is still 0.5.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 7486761,
+        "prompt_tokens": 211,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

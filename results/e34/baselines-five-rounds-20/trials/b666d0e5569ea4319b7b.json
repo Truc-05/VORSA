@@ -1,0 +1,261 @@
+{
+  "trial": {
+    "arm": "debate",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "b666d0e5569ea4319b7b",
+    "block": "bab66489958313f0",
+    "question": "bbh:bbh_hyperbaton_235",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: In English, adjectives typically modify nouns in a specific order, with the most specific or descriptive adjective coming first, followed by more general adjectives.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1304394775,
+        "prompt_tokens": 120,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: In English, adjectives are typically ordered by size: Opinion, Size, Age, Color, Shape, Material, Purpose. \"Awful\" is an opinion, \"tan\" is color, and \"Mexican\" and \"rubber\" are descriptors of the car's material and origin, respectively. \"Mexican\" should come before \"rubber\" as it describes the origin, not the material. Therefore, option B follows the correct order: awful tan Mexican rubber car.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1590514065,
+        "prompt_tokens": 128,
+        "completion_tokens": 107,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The correct adjective order in English typically follows the sequence of opinion, size, age, shape, color, origin, material, purpose, and then noun. \"Aunt\" comes before \"Mexican\" as it indicates origin.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2075126907,
+        "prompt_tokens": 98,
+        "completion_tokens": 55,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: In option A, the adjective \"awful\" modifies the noun \"car\", while in option B, it modifies the noun \"tan\".",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1908189240,
+        "prompt_tokens": 152,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: In English, adjectives are typically ordered by size: Opinion, Size, Age, Shape, Color, Composition, Purpose, Category. \"Awful\" is an opinion, and \"Mexican\" is a category, followed by \"tan\" (color) and \"car\" (category). The correct order is \"awful Mexican tan car.\"",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1491420907,
+        "prompt_tokens": 160,
+        "completion_tokens": 80,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Adjectives typically follow the order of opinion, size, age, shape, color, origin, material, purpose. \"Aunt\" comes before \"Mexican\" indicating origin.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 15657517,
+        "prompt_tokens": 130,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: In the correct order, the adjectives \"awful\" and \"Mexican\" should modify the noun \"tan\", and then \"rubber\" should modify the noun \"car\".",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1226971362,
+        "prompt_tokens": 152,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: In English, adjectives are typically ordered by size, importance, and specificity, often following the pattern of opinion, size, age, shape, color, origin, and material (OSA-COM). \"Awful\" is an opinion, \"tan\" is color, and \"Mexican\" and \"rubber\" are material, with \"car\" being the final specific noun. Therefore, \"awful tan Mexican rubber car\" follows this order more naturally.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 67572932,
+        "prompt_tokens": 160,
+        "completion_tokens": 104,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Adjective order typically follows opinion, size, age, shape, color, origin, material, purpose. \"Aunt\" is an opinion, \"tan\" is a color, \"Mexican\" is an origin, and \"rubber\" is a material, making option B the correct sequence.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 816399745,
+        "prompt_tokens": 130,
+        "completion_tokens": 69,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: In option B, the adjective \"awful\" modifies the noun \"tan\", indicating that the tan is of poor quality, which is a more logical and coherent meaning than in option A.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 943101169,
+        "prompt_tokens": 152,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: In English, adjectives are typically ordered by size, importance, and specificity: Opinion, Size, Age, Shape, Color, Material, Purpose, Origin, Condition. The correct order for the given adjectives would be Opinion (awful) - Size (Mexican) - Age (rubber) - Material (car). Option A follows this order: awful Mexican rubber car.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 296206470,
+        "prompt_tokens": 160,
+        "completion_tokens": 87,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The adjective order in English typically follows opinion, size, age, shape, color, origin, material, purpose, and then noun. \"Aunt\" comes before \"Mexican\" as a descriptor of origin.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 841253138,
+        "prompt_tokens": 130,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: In English, adjectives typically modify nouns in a specific order, with the most specific or restrictive adjective coming first, followed by the general or less specific adjective.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1628299438,
+        "prompt_tokens": 152,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: In English, adjectives are typically ordered by size: Opinion, Size, Age, Color, Shape, Material, Purpose. The correct order for \"awful Mexican rubber tan car\" would be \"awful Mexican tan rubber car\" as \"tan\" should come before \"Mexican\" which is a color.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1908457860,
+        "prompt_tokens": 160,
+        "completion_tokens": 73,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The adjective order in English typically follows opinion, size, age, shape, color, origin, material, purpose, and then noun. \"Alo\" (opinion) comes before \"tan\" (color), \"Mexican\" (origin), and \"rubber\" (material).",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1565055161,
+        "prompt_tokens": 130,
+        "completion_tokens": 67,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

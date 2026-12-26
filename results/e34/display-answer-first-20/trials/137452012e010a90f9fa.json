@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "B",
+    "id": "137452012e010a90f9fa",
+    "block": "647a5b9575367255",
+    "question": "synthetic:reports-00031",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "31:4",
+      "31:2"
+    ],
+    [
+      "31:3",
+      "31:1"
+    ],
+    [
+      "31:5",
+      "31:6"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the higher probability of a report being correct (0.75), the conflicting reports suggest that the true outcome is more likely to be the one with less evidence, which is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 988770671,
+        "prompt_tokens": 155,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 03 and Report 01 both estimate outcome B, but since each distinct report is correct with probability 0.75, and they both point to B, it suggests a higher likelihood of B being the correct outcome. However, due to the inherent uncertainty and the fact that the outcomes are initially equally likely, the best course of action is to choose the option that is not definitively ruled out by the reports, which is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 544413813,
+        "prompt_tokens": 189,
+        "completion_tokens": 101,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Since the reports are independent and both estimate outcome B, and given that each report is correct with probability 0.75, the probability of both reports being correct is 0.75 * 0.75 = 0.5625, which is greater than the probability of outcome A (0.25) or outcome B (0.25).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1498423340,
+        "prompt_tokens": 178,
+        "completion_tokens": 77,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given the higher probability of 0.75 for a report being correct, the second report (Report 02) estimating outcome A is more reliable.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 234569907,
+        "prompt_tokens": 196,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 03 and Report 01 both estimate outcome B, but since the distinct reports are equally likely to be correct, and we have no additional information to favor one outcome over the other, we should consider the initial symmetry. Given the symmetry and the lack of additional evidence to favor B, the most prudent choice remains A.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 522572740,
+        "prompt_tokens": 230,
+        "completion_tokens": 77,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The reports are independent and equally likely, and both report outcome B, which is more likely than outcome A given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 2039859061,
+        "prompt_tokens": 219,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

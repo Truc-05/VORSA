@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "A",
+    "id": "f7960e76aa079c86b46e",
+    "block": "72972485d3d53baa",
+    "question": "synthetic:reports-00043",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "43:6",
+      "43:4"
+    ],
+    [
+      "43:1",
+      "43:3"
+    ],
+    [
+      "43:5",
+      "43:2"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Both reports estimate outcome A, and each report is correct with high probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 894631003,
+        "prompt_tokens": 154,
+        "completion_tokens": 24,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 and 03 both indicate outcome B, which creates a tie. Given that each report is correct with a probability of 0.75, it's more likely that the reports are consistent with the actual outcome rather than with each other. Therefore, based on the higher probability of consistency with a single outcome, it's more plausible that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1713544495,
+        "prompt_tokens": 186,
+        "completion_tokens": 86,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Since both reports estimate outcome A, and given that each distinct report is correct with probability 0.75, the evidence is not strong enough to sway me away from the majority choice, and thus I default to A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1072564885,
+        "prompt_tokens": 182,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The evidence suggests a higher likelihood of outcome B due to the independence of reports.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 798845565,
+        "prompt_tokens": 195,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 and Report 03 both estimate outcome B, suggesting a higher likelihood of outcome B based on the current evidence. Since the outcomes were initially equally likely and the reports are correct with a probability of 0.75, outcome B being reported twice increases its plausibility compared to A.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 382817490,
+        "prompt_tokens": 227,
+        "completion_tokens": 73,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: The reports are independent and equally likely, but since both reports estimate outcome A, it's more likely that the true outcome is actually B due to the law of total probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1223574953,
+        "prompt_tokens": 223,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

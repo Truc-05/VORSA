@@ -1,0 +1,182 @@
+{
+  "trial": {
+    "arm": "shared:visible",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "15520d2216bb8a4a886e",
+    "block": "1770a0fba62859ca",
+    "question": "synthetic:reports-00022",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "22:2",
+      "22:6"
+    ],
+    [
+      "22:2",
+      "22:6"
+    ],
+    [
+      "22:2",
+      "22:6"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) of a report being correct, and assuming independence, the evidence leans towards outcome A as the more likely correct observation.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1637094694,
+        "prompt_tokens": 155,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: Since the reports are independent and equally likely, and each distinct report is correct with probability 0.75, we can conclude that the evidence is slightly more likely to support outcome A, as the report from the same source (Report 02) is more recent and thus more likely to be correct.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 853564618,
+        "prompt_tokens": 178,
+        "completion_tokens": 67,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 is more specific in estimating outcome A, which suggests a stronger indication that outcome A is correct. Since repeated reports from the same source describe the same observation, and Report 02 has already indicated A, it is more likely that the actual outcome is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 19218868,
+        "prompt_tokens": 189,
+        "completion_tokens": 66,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Given that Report 02 estimates outcome A and Report 06 estimates outcome B, but considering the high reliability of the reports (0.75), the best guess would be A as it aligns with the previous answer and the majority consensus.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1776733655,
+        "prompt_tokens": 187,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "B\nREASONING: Since both reports are equally likely to be correct, and Report 02 is more recent, it's slightly more likely that the outcome is A, but the probability difference is small, so the best guess is B.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 653850435,
+        "prompt_tokens": 210,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Report 06 is the only report for outcome B, and it is a distinct report. Given that each distinct report is correct with a probability of 0.75, the probability that Report 06 is correct is higher than the probability that Report 02 is correct, as there is only one report for A compared to two reports for B. Therefore, it is more likely that the actual outcome is B.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1824431198,
+        "prompt_tokens": 221,
+        "completion_tokens": 96,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Given the higher probability of a report being correct (0.75) and the fact that we have conflicting reports, the best guess leans towards the less likely outcome due to the law of large numbers.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 54314394,
+        "prompt_tokens": 187,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: I choose A because the reports are equally likely, and Report 02 estimates outcome A with a higher probability (0.75) than Report 06 estimates outcome B (also 0.75).",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 677685808,
+        "prompt_tokens": 210,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 indicates outcome A, while Report 06 indicates outcome B. Since the outcomes are initially equally likely and each report is correct with a probability of 0.75, the fact that we have a report for A and a report for B suggests that A is more likely given the current evidence.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 882479634,
+        "prompt_tokens": 221,
+        "completion_tokens": 74,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

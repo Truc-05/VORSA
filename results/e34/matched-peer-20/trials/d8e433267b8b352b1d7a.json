@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "d8e433267b8b352b1d7a",
+    "block": "3cc5d5131354d615",
+    "question": "bbh:bbh_logical_deduction_five_objects_31",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The raven is the third from the left according to the given arrangement.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 136687319,
+        "prompt_tokens": 220,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe only statement that is not explicitly stated but can be inferred is that the robin is to the left of the raven, which is the third from the left, making the robin the third from the left.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1911188784,
+        "prompt_tokens": 244,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The raven is explicitly stated to be the third from the left in the description.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 669546489,
+        "prompt_tokens": 247,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The raven is explicitly stated to be the third from the left.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 536330804,
+        "prompt_tokens": 252,
+        "completion_tokens": 22,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nREASONING: The previous answers that chose C are incorrect because if the raven is the third from the left, the robin would be to its right, not to its left, as stated in the problem.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 566228389,
+        "prompt_tokens": 276,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The raven is explicitly stated to be the third from the left in the description.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1757488381,
+        "prompt_tokens": 279,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The raven is explicitly stated to be the third from the left.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1697443595,
+        "prompt_tokens": 252,
+        "completion_tokens": 22,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nREASONING: The robin is the third from the left because it is to the left of the raven, and the raven is the third from the left, so the robin must be the second from the left.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1712826754,
+        "prompt_tokens": 276,
+        "completion_tokens": 48,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The raven is explicitly stated to be the third from the left in the given information.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 932202947,
+        "prompt_tokens": 279,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

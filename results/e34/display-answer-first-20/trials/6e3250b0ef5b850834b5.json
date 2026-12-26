@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:copied",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "copied",
+    "display_answer": "A",
+    "id": "6e3250b0ef5b850834b5",
+    "block": "56b09783d95e62b7",
+    "question": "synthetic:reports-00034",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "34:5",
+      "34:3"
+    ],
+    [
+      "34:2",
+      "34:6"
+    ],
+    [
+      "34:4",
+      "34:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Both reports estimate outcome A, and given their high probability of correctness, A is the most likely outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 845844489,
+        "prompt_tokens": 154,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 06 agreeing with Report 02 both estimating outcome A suggests a stronger indication that outcome A is correct, given the independent nature of the reports and their correctness probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1710291672,
+        "prompt_tokens": 186,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: Since both reports estimate outcome A, and the probability of a correct report is 0.75, the evidence is not strong enough to rule out outcome A, but it is stronger than the evidence for outcome B, making A the better choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 480875643,
+        "prompt_tokens": 182,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The evidence from two independent reports estimates outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1734400777,
+        "prompt_tokens": 200,
+        "completion_tokens": 19,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 and Report 06 both independently estimate outcome A, and given the probability of correct reports is 0.75, this suggests that outcome A is more likely, as it is supported by two reports instead of one for outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 452781414,
+        "prompt_tokens": 232,
+        "completion_tokens": 62,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: The evidence from Report 01 also estimates outcome A, making it equally likely that the outcome is A as it is B, so I'm sticking with my original answer.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1159903912,
+        "prompt_tokens": 228,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

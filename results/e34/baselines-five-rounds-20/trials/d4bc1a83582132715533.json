@@ -1,0 +1,225 @@
+{
+  "trial": {
+    "arm": "independent",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": true,
+    "id": "d4bc1a83582132715533",
+    "block": "0a3d61637f52b484",
+    "question": "bbh:bbh_temporal_sequences_216",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: (C)\nREASONING: William was seen at the train station from 6pm to 10pm, which is the latest time mentioned in the sequence of sightings. Since the coffee shop was closed after 10pm, the times between 6pm and 10pm are the only ones that fit all the given conditions.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 496403737,
+        "prompt_tokens": 265,
+        "completion_tokens": 74,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: William woke up at 7am and was seen on a rooftop from 9am to 11am, so he could have gone to the coffee shop between 7am and 9am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1736874268,
+        "prompt_tokens": 236,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: The coffee shop was closed after 10pm, so William couldn't have gone there between 6pm and 10pm, and the other options are not supported by the given information.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 449348118,
+        "prompt_tokens": 256,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: (C)\nREASONING: William was seen at the train station from 6pm to 10pm, which is the latest sighting. Since the coffee shop was closed after 10pm, William could have only been at the coffee shop between 6pm and 10pm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1088364244,
+        "prompt_tokens": 265,
+        "completion_tokens": 65,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: William woke up at 7am and was seen on the rooftop until 9am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1348330212,
+        "prompt_tokens": 236,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: The coffee shop was closed after 10pm, so William must have visited between 11am and 1pm, as that's the only time slot that doesn't conflict with the shop's closing time.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1460583876,
+        "prompt_tokens": 256,
+        "completion_tokens": 48,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: (B)\nREASONING: William was seen buying a bike at 11am and working at the office from 1pm to 6pm, which covers the entire period from 11am to 6pm. Since the coffee shop was closed after 10pm, the only option that fits within the observed times is 1pm to 6pm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 83216301,
+        "prompt_tokens": 265,
+        "completion_tokens": 81,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: William woke up at 7am and had to wait for the coffee shop to open after 10pm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 239474216,
+        "prompt_tokens": 236,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: William could have gone to the coffee shop between 9am and 11am, before Elizabeth saw him buying a bike, and after Lisa saw him on the rooftop.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 860309450,
+        "prompt_tokens": 256,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: (B)\nREASONING: William was seen by Richard at the office from 1pm to 6pm, and no other sightings were in this time frame. Since the coffee shop was closed after 10pm, the times of 11am to 1pm, 6pm to 10pm, and 7am to 9am do not overlap with the office sighting from 1pm to 6pm. Therefore, the only possible time William could have gone to the coffee shop is between 1pm to 6pm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 430019111,
+        "prompt_tokens": 265,
+        "completion_tokens": 119,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: William woke up at 7am and was seen on a rooftop from 9am to 11am, so he could have gone to the coffee shop from 7am to 9am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1661334858,
+        "prompt_tokens": 236,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: The coffee shop was closed after 10pm, so William couldn't have gone there after 10pm, which eliminates options (C) and (B).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 966349568,
+        "prompt_tokens": 256,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: (C)\nREASONING: William was seen by Andrew waiting at the train station from 6pm to 10pm, which is the latest sighting and the only time range that does not overlap with any other sightings or the closing time of the coffee shop. Therefore, William could have gone to the coffee shop between 6pm to 10pm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2029523650,
+        "prompt_tokens": 265,
+        "completion_tokens": 78,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: William woke up at 7am and there is no information about him going to the coffee shop before 9am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1199094643,
+        "prompt_tokens": 236,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: The coffee shop was closed after 10pm, so any time after 10pm cannot be a valid time for William to have gone to the coffee shop, eliminating options C and D.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 129912065,
+        "prompt_tokens": 256,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

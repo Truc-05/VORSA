@@ -1,0 +1,52 @@
+{
+  "status": "Exploratory replay, specified after observing the cohort results.",
+  "development_incidents": 45,
+  "development_observations_sha256": "867b7191d49527b73474b8bd90b4f97dc3d38c202aba1e2f855ee3295d5f9bdc",
+  "features": [
+    "metrics_strength",
+    "metrics_relative_gap",
+    "logs_anchor_rank",
+    "traces_anchor_rank",
+    "round0_anchor_votes",
+    "round0_largest_rival_votes",
+    "round0_valid_votes",
+    "round0_disagreeing_pairs"
+  ],
+  "bootstrap": {
+    "draws": 4000,
+    "seed": 2026,
+    "unit": "fault-service group within system"
+  },
+  "cohorts": {
+    "RE2": {
+      "source_report_sha256": "c108fa428efc244dbc7a0f06a1d2be8a262a0d9ddd7f751dc8559ee5a49d5dbb",
+      "incidents": 132,
+      "errors": 61,
+      "review_slots": 26,
+      "scheduled_model_calls_each": 396,
+      "round0_errors_captured": 19,
+      "selective_vorsa_errors_captured": 20,
+      "selective_vorsa_minus_round0_errors_captured": 1,
+      "selective_vorsa_minus_round0_per_100_incidents": 0.7575757575757576,
+      "paired_ci95_per_100_incidents": [
+        -1.5151515151515151,
+        2.272727272727273
+      ]
+    },
+    "RE3": {
+      "source_report_sha256": "fa43e6f46902bf377e12ca85349bd73363a4554b5a9c41d6187c1d6579d56b10",
+      "incidents": 60,
+      "errors": 50,
+      "review_slots": 12,
+      "scheduled_model_calls_each": 180,
+      "round0_errors_captured": 10,
+      "selective_vorsa_errors_captured": 10,
+      "selective_vorsa_minus_round0_errors_captured": 0,
+      "selective_vorsa_minus_round0_per_100_incidents": 0.0,
+      "paired_ci95_per_100_incidents": [
+        -3.389830508474576,
+        1.7857142857142858
+      ]
+    }
+  }
+}

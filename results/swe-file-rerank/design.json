@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "dataset_sha256": "7a21f37b8bc179c7db5beeb14e88ac538ba283455c776e6b2535bbfb6e3551b4",
+  "model": "qwen2.5:3b-instruct",
+  "settings": {
+    "temperature": 0.3,
+    "max_tokens": 72,
+    "num_ctx": 4096
+  },
+  "shortlist": "symbols_top5",
+  "issue_character_cap": 3200,
+  "source_context": "pre-fix_static",
+  "ranking": "observed_first_then_retrieval",
+  "pier_training": "reasoning_archive",
+  "retrieval_protocol": {
+    "seed": 2026,
+    "sample_per_repository": 12,
+    "depth": 5,
+    "import_bm25_seeds": 5,
+    "rrf_depth": 20,
+    "rrf_offset": 20
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "shared:masked",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "431908e69b23e4266ae5",
+    "block": "3037729f262dc12d",
+    "question": "synthetic:reports-00006",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "6:2",
+      "6:1"
+    ],
+    [
+      "6:2",
+      "6:1"
+    ],
+    [
+      "6:2",
+      "6:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since the reports are independent and equally likely to be correct, and report 02 is more recent, it is more likely to be correct, making outcome A more plausible.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 504290146,
+        "prompt_tokens": 179,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The evidence is tied, but since Report 02 estimates outcome A, we choose A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2095500793,
+        "prompt_tokens": 158,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 correctly identified outcome A with a probability of 0.75, while Report 01 incorrectly identified outcome B as A with a probability of 0.25. Therefore, outcome A is more likely given the reports.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 374632731,
+        "prompt_tokens": 185,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nThe reports are equally likely to be correct, and since Report 02 estimates outcome A and Report 01 estimates outcome B, we should default to the other option due to the lack of evidence for A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 872215971,
+        "prompt_tokens": 213,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given the higher probability of a report being correct (0.75), the conflicting reports suggest that Report 01 is likely more accurate.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2000244624,
+        "prompt_tokens": 192,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 correctly identifies outcome A with a probability of 0.75, while Report 01 incorrectly identifies outcome A with a probability of 0.25 (since it identifies outcome B). Given that both reports are independent and the probability of A being reported is higher, A is the more likely outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1092835237,
+        "prompt_tokens": 219,
+        "completion_tokens": 76,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nThe reports from the same source are independent and equally likely, but since one reports outcome A and the other reports outcome B, the evidence is not tied, and the best guess is to choose outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 751448459,
+        "prompt_tokens": 213,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the higher probability of a report being correct (0.75), Report 02's estimation of outcome A is more reliable.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1556481661,
+        "prompt_tokens": 192,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 correctly identified outcome A with a probability of 0.75, while Report 01 incorrectly identified outcome B as A with a probability of 0.25. Since Report 02's report is more likely to be correct, outcome A is more probable.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 150246047,
+        "prompt_tokens": 219,
+        "completion_tokens": 69,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

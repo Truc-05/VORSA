@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "suite": "RE3",
+  "systems": [
+    "ob",
+    "tt"
+  ],
+  "observations_per_system": 30,
+  "eligibility": "all cases with metrics, logs and traces in both systems",
+  "primary_comparator": "telemetry",
+  "source": {
+    "dataset": "phamquiluan/RCAEval",
+    "revision": "8b6c06a7a15bcecdbf70b611a13b789c5925dc17"
+  },
+  "telemetry": {
+    "version": 1,
+    "seed": 2026,
+    "window_seconds": 120,
+    "model": "qwen2.5:3b-instruct",
+    "settings": {
+      "temperature": 0.3,
+      "max_tokens": 256,
+      "num_ctx": 8192
+    },
+    "candidate_depth": 3,
+    "minimum_metric_samples_per_window": 5,
+    "minimum_empirical_metric_scale": 1e-09,
+    "missing_metrics_category": "cpu",
+    "delayed_metrics_post_seconds": 30,
+    "missing_logs_fraction_of_services": [
+      1,
+      3
+    ],
+    "partial_trace_fraction": [
+      1,
+      2
+    ],
+    "source_policy": "archive"
+  },
+  "selective_policy": {
+    "version": 1,
+    "review_budget": [
+      1,
+      5
+    ],
+    "debate_budget": [
+      1,
+      3
+    ],
+    "gate": "closest telemetry ranks to the review cutoff",
+    "score": "use the frozen E51 debate score inside the gate and E51 telemetry score elsewhere",
+    "tie_break": "ascending opaque incident ID",
+    "matched_budget_control": "one fixed pseudorandom gate",
+    "random_gate_seed": 52,
+    "bootstrap": {
+      "draws": 4000,
+      "seed": 2026,
+      "unit": "fault-service group within system"
+    },
+    "status": "exploratory replay of already observed E51 outcomes"
+  },
+  "e51_checkpoint_sha256": "112a868706240e4015d78a97cb526c278dd049bd1ab03dde446f830563c2a992",
+  "re2_report_sha256": "c108fa428efc244dbc7a0f06a1d2be8a262a0d9ddd7f751dc8559ee5a49d5dbb"
+}

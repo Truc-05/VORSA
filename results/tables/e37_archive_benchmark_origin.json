@@ -1,0 +1,180 @@
+{
+  "policy": "archive",
+  "debates": 8420,
+  "candidates": 21047,
+  "cell_sizes": {
+    "E_orig|gsm8k": 500,
+    "E_orig|aqua": 20,
+    "E_orig|strategyqa": 500,
+    "E_orig|commonsenseqa": 500,
+    "E_orig|bbh": 500,
+    "E_orig|mmlu": 100,
+    "E_orig|arc": 100,
+    "E_7b|gsm8k": 400,
+    "E_7b|aqua": 100,
+    "E_7b|strategyqa": 100,
+    "E_7b|commonsenseqa": 400,
+    "E_7b|bbh": 400,
+    "E_7b|mmlu": 100,
+    "E_7b|arc": 100,
+    "E_mixed|gsm8k": 400,
+    "E_mixed|aqua": 100,
+    "E_mixed|strategyqa": 100,
+    "E_mixed|commonsenseqa": 400,
+    "E_mixed|bbh": 400,
+    "E_mixed|mmlu": 100,
+    "E_mixed|arc": 100,
+    "E_strong|gsm8k": 300,
+    "E_strong|aqua": 100,
+    "E_strong|strategyqa": 300,
+    "E_strong|commonsenseqa": 300,
+    "E_strong|bbh": 300,
+    "E_strong|mmlu": 100,
+    "E_strong|arc": 100,
+    "E_n5|gsm8k": 300,
+    "E_n5|aqua": 100,
+    "E_n5|strategyqa": 300,
+    "E_n5|commonsenseqa": 300,
+    "E_n5|bbh": 300,
+    "E_n5|mmlu": 100,
+    "E_n5|arc": 100
+  },
+  "coefficient_draws": 1000,
+  "paired_draws": 4000,
+  "resampling_unit": "benchmark-question across ensembles and seeds",
+  "origin_by_benchmark": {
+    "gsm8k": {
+      "questions": 100,
+      "candidates": 4641,
+      "origin_coefficient": {
+        "estimate": 1.017027327654192,
+        "ci95": [
+          0.7321452984568205,
+          1.3660750838757663
+        ]
+      },
+      "origin_auc": {
+        "estimate": 0.9042167286155156,
+        "ci95": [
+          0.8793209102425297,
+          0.9274498720619443
+        ],
+        "valid_draws": 1000
+      }
+    },
+    "aqua": {
+      "questions": 100,
+      "candidates": 1302,
+      "origin_coefficient": {
+        "estimate": 0.748055106929882,
+        "ci95": [
+          0.32258265519723694,
+          1.2292058258794405
+        ]
+      },
+      "origin_auc": {
+        "estimate": 0.851913776834159,
+        "ci95": [
+          0.8184377505111085,
+          0.8833491234115193
+        ],
+        "valid_draws": 1000
+      }
+    },
+    "strategyqa": {
+      "questions": 100,
+      "candidates": 2091,
+      "origin_coefficient": {
+        "estimate": 0.2028994428762565,
+        "ci95": [
+          -0.15509919970185548,
+          0.5725346754856511
+        ]
+      },
+      "origin_auc": {
+        "estimate": 0.5976799651066752,
+        "ci95": [
+          0.5075920337263519,
+          0.6872278945068435
+        ],
+        "valid_draws": 1000
+      }
+    },
+    "commonsenseqa": {
+      "questions": 100,
+      "candidates": 4320,
+      "origin_coefficient": {
+        "estimate": 1.066684962863126,
+        "ci95": [
+          0.7291976682679864,
+          1.5627552913651117
+        ]
+      },
+      "origin_auc": {
+        "estimate": 0.8689523275128693,
+        "ci95": [
+          0.8242792964095943,
+          0.9113228644297307
+        ],
+        "valid_draws": 1000
+      }
+    },
+    "bbh": {
+      "questions": 100,
+      "candidates": 5580,
+      "origin_coefficient": {
+        "estimate": 0.5188082790556829,
+        "ci95": [
+          0.3265660704750977,
+          0.7331672569709307
+        ]
+      },
+      "origin_auc": {
+        "estimate": 0.750781967365289,
+        "ci95": [
+          0.7207781576818906,
+          0.7815334370275722
+        ],
+        "valid_draws": 1000
+      }
+    },
+    "mmlu": {
+      "questions": 100,
+      "candidates": 1240,
+      "origin_coefficient": {
+        "estimate": 0.9524149008525151,
+        "ci95": [
+          0.6440565325967895,
+          1.3032056552606592
+        ]
+      },
+      "origin_auc": {
+        "estimate": 0.8346104725415071,
+        "ci95": [
+          0.7905487714630555,
+          0.8743424006978427
+        ],
+        "valid_draws": 1000
+      }
+    },
+    "arc": {
+      "questions": 100,
+      "candidates": 1873,
+      "origin_coefficient": {
+        "estimate": 0.5703137331856168,
+        "ci95": [
+          0.30304877061347674,
+          0.8261456614975311
+        ]
+      },
+      "origin_auc": {
+        "estimate": 0.7357691182312766,
+        "ci95": [
+          0.7075292412116225,
+          0.7618630733223354
+        ],
+        "valid_draws": 1000
+      }
+    }
+  }
+}

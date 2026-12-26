@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "mixed:masked",
+    "overlap": "mixed",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "712b3986c7f28da07fbf",
+    "block": "ed8ed8c447d9168f",
+    "question": "synthetic:reports-00003",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "3:6",
+      "3:2"
+    ],
+    [
+      "3:4",
+      "3:6"
+    ],
+    [
+      "3:6",
+      "3:5"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and they are correct with high probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1444555533,
+        "prompt_tokens": 158,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Despite both reports estimating outcome B, the fact that the evidence is tied and we must choose between A and B suggests a slight preference for A due to the initial equal likelihood and the need to make a decision.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 482455559,
+        "prompt_tokens": 186,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Since the reports are independent and equally likely, and Report 06 is more specific about outcome B, the best guess is to favor outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1050840349,
+        "prompt_tokens": 178,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) that each report is correct, two reports estimating outcome B suggests a stronger likelihood of B being the correct outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 358191656,
+        "prompt_tokens": 192,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Although both reports suggest outcome B, the fact that only one report (Report 04) is explicitly positive about B while Report 06 is neutral or could be about either outcome, leans towards the plausibility of outcome A. Given the initial equal likelihood and the independent nature of the reports, outcome A seems more plausible.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 850745232,
+        "prompt_tokens": 220,
+        "completion_tokens": 77,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nThe evidence from Report 06 is more recent and comes from the same source as Report 05, so it carries more weight and tips the balance in favor of outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1042863134,
+        "prompt_tokens": 212,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The majority of the reports estimate outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 421273263,
+        "prompt_tokens": 192,
+        "completion_tokens": 18,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given that both reports (Report 04 and Report 06) estimate outcome B, and assuming the outcomes are initially equally likely, the fact that both reports are consistent in estimating B slightly favors outcome B. However, since the reports are independent and each is correct with a probability of 0.75, the initial equal likelihood of A and B remains a strong consideration. Given the lack of additional evidence favoring B over A, a best guess would lean towards A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2029551735,
+        "prompt_tokens": 220,
+        "completion_tokens": 107,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The report from Report 06 is more recent than Report 05, so it is more likely to be accurate, making outcome B more likely.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1311911768,
+        "prompt_tokens": 212,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

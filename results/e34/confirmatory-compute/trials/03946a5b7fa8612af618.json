@@ -1,0 +1,173 @@
+{
+  "trial": {
+    "arm": "debate",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "03946a5b7fa8612af618",
+    "block": "f64ec062779a6333",
+    "question": "strategyqa:strategyqa_353",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "No.\n\nREASONING: The number of US Presidents in the 1800s (19) is not a lucky number in Hong Kong.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 148964318,
+        "prompt_tokens": 94,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nThe number of US Presidents in the 1800s is 8, which is considered a lucky number in Hong Kong as it is believed to bring good fortune and prosperity.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 371431488,
+        "prompt_tokens": 113,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "No\nREASONING: The number of different US Presidents in the 1800s is not relevant to determining if a number is lucky in Hong Kong, as luck is culturally and contextually specific to certain belief systems and does not have a universally applicable definition or significance.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1781557517,
+        "prompt_tokens": 120,
+        "completion_tokens": 58,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: The number of US Presidents in the 1800s is 16, which is not considered a lucky number in Hong Kong.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1820314180,
+        "prompt_tokens": 126,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES.\nReasoning: The number of US Presidents in the 1800s is 8, which is not considered a lucky number in Hong Kong, but the available information does not provide enough context to definitively conclude that it is not lucky, so I'm sticking with the original answer.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 66558982,
+        "prompt_tokens": 145,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: The number of different US Presidents in the 1800s is not a concept relevant to determining if a number is lucky in Hong Kong, as luck is culturally and contextually specific and not universally applicable.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1086293512,
+        "prompt_tokens": 152,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: The concept of a \"lucky number\" is subjective and culturally specific; it is not defined in the context of US Presidents or historical periods.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1921997930,
+        "prompt_tokens": 126,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "Yes.\nReasoning: The number of US Presidents in the 1800s is 8, which is an even number, often considered a lucky number in many Eastern cultures, including Hong Kong.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1923014899,
+        "prompt_tokens": 145,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: The number of different US Presidents in the 1800s is not a concept that can be considered a \"lucky number\" in Hong Kong, as \"lucky number\" is a cultural or personal belief that doesn't have a direct relation to historical facts.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1611821603,
+        "prompt_tokens": 152,
+        "completion_tokens": 62,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "trial": {
+    "arm": "debate",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "5953d7774750c830cff8",
+    "block": "d1ddff90be06a304",
+    "question": "bbh:bbh_salient_translation_error_detection_116",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: (D)\nREASONING: The named entity \"österreichischer\" (Austrian) is incorrectly translated as \"alpine,\" which is a modifier or adjective error. The correct term should be \"Austrian\" instead of \"alpine.\"",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1793200090,
+        "prompt_tokens": 323,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: (A) Modifiers or Adjectives\nREASONING: The occupation \"alpine dancer\" is incorrect; the correct term should be \"skirennläufer\" (ski racer).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 619724387,
+        "prompt_tokens": 294,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nThe error is in the modifier \"Skirennläufer\", which should be \"Alpine Skier\" instead of \"Alpine dancer\".",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2090411534,
+        "prompt_tokens": 320,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: (D)\nREASONING: The source mentions Christoph Nösig as an \"österreichischer Skirennläufer\" (Austrian alpine skier), but the translation refers to him as an \"Austrian alpine dancer.\" This change in the nationality (from \"österreichischer\" to \"Austrian\") is a Named Entity error.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2112222814,
+        "prompt_tokens": 356,
+        "completion_tokens": 80,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The profession of Christoph Nösig is changed from a skirennläufer (skier) to an alpine dancer.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1729907662,
+        "prompt_tokens": 328,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nReasoning: The error is in the modifier \"einemaliger\" which should be \"ehemaliger\", indicating that the translation incorrectly changed the adjective \"former\" to the incorrect word \"alpine\".",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 581349828,
+        "prompt_tokens": 353,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: (D)\nREASONING: The source mentions Christoph Nösig as an \"österreichischer Skirennläufer,\" which translates to \"Austrian alpine racer\" in German. The translation incorrectly changes \"Skirennläufer\" to \"alpine dancer,\" which is not accurate. This error pertains to a change in a named entity (the sport discipline).",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 172104446,
+        "prompt_tokens": 355,
+        "completion_tokens": 84,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The translation incorrectly changes \"Skirennläufer\" (ski racer) to \"alpine dancer.\"",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1318328014,
+        "prompt_tokens": 326,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The error is in the modifier \"eine\" (meaning \"a\" or \"an\") being changed to \"former\", which is a negation, not a modifier.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 68979849,
+        "prompt_tokens": 352,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: (D)\nREASONING: The name \"Christoph Nösig\" is correctly translated to \"Christoph Nösig,\" but \"österreichischer Skirennläufer\" (former Austrian alpine skier) is incorrectly translated as \"former Austrian alpine dancer.\" The term \"alpine skier\" does not match the original term \"alpine dancer,\" which is a named entity error.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1027713310,
+        "prompt_tokens": 355,
+        "completion_tokens": 88,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The profession of Christoph Nösig has been changed from \"Skirennläufer\" (ski racer) to \"alpine dancer\".",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 317611988,
+        "prompt_tokens": 326,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nReasoning: The original text contains the modifier \"österreichischer\", which is changed to \"Austrian\" in the translation, indicating a change in modifiers or adjectives.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1167103289,
+        "prompt_tokens": 352,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: D\nREASONING: The source mentions Christoph Nösig as an \"österreichischer Skirennläufer\" (former Austrian slalom skier), but the translation incorrectly refers to him as an \"Austrian alpine dancer.\" This change pertains to a named entity error, specifically the incorrect use of the term \"alpine dancer\" which is not accurate for a former slalom skier.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1716744521,
+        "prompt_tokens": 355,
+        "completion_tokens": 89,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The profession of Christoph Nösig is changed from a skirunner to an alpine dancer.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 262439901,
+        "prompt_tokens": 326,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The error is in the modifier \"alpine\", which should be \"alpine skier\" to accurately describe Christoph Nösig's profession as a former Austrian skier.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 2113336782,
+        "prompt_tokens": 352,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

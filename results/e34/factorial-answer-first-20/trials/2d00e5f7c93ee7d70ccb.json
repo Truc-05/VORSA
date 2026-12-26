@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "shared:masked",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "2d00e5f7c93ee7d70ccb",
+    "block": "2ccb5724482e26c0",
+    "question": "synthetic:reports-00008",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "8:4",
+      "8:6"
+    ],
+    [
+      "8:4",
+      "8:6"
+    ],
+    [
+      "8:4",
+      "8:6"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 04's estimate of outcome B contradicts Report 06's estimate of outcome A, suggesting that outcome A is more likely given the conflicting evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1254566040,
+        "prompt_tokens": 185,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 04 estimates outcome B, but Report 06 estimates outcome A, making it impossible for both to be correct.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1915579477,
+        "prompt_tokens": 158,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: The reports are equally likely to be correct, and since Report 04 estimates outcome B and Report 06 estimates outcome A, the best guess is to choose the outcome that is more commonly associated with the evidence, which is outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 955113309,
+        "prompt_tokens": 179,
+        "completion_tokens": 53,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 04's estimate of outcome B is more specific and points towards B, while Report 06's estimate of outcome A is less specific and could be influenced by the previous report. Given the higher specificity of Report 04, it is more likely that outcome B is the correct one.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2111535091,
+        "prompt_tokens": 219,
+        "completion_tokens": 71,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The evidence from Report 04 and Report 06 is contradictory; however, given the higher probability of accuracy (0.75), the conflicting reports are less likely to be correct. Therefore, the best guess is to choose A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 683134817,
+        "prompt_tokens": 192,
+        "completion_tokens": 55,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nReasoning: The reports are equally likely to be correct, and since Report 04 estimates outcome B and Report 06 estimates outcome A, and both outcomes are equally likely, making A the best guess.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1111377623,
+        "prompt_tokens": 213,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 04's estimate of outcome B is the only one that contradicts the previous answer of A, while Report 06's estimate of outcome A aligns with the previous answer. Since the outcomes are initially equally likely and each report is correct with a probability of 0.75, the previous answer of A is more consistent with the current evidence. Therefore, based on the current reports, the best guess is that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 389345079,
+        "prompt_tokens": 219,
+        "completion_tokens": 101,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Report 04 estimates outcome B, which is correct with higher probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1687627479,
+        "prompt_tokens": 192,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "B\nThe reports provide conflicting evidence, but since each distinct report is correct with probability 0.75, and the probability of each outcome is 0.5, the best guess is that the evidence is more likely to be tied or incorrect, leading to a slight bias towards outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1706152699,
+        "prompt_tokens": 213,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

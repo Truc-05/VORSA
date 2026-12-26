@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "shared:masked",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "f1cf15f9214376a83114",
+    "block": "cfce84b70012b958",
+    "question": "synthetic:reports-00024",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "24:4",
+      "24:2"
+    ],
+    [
+      "24:4",
+      "24:2"
+    ],
+    [
+      "24:4",
+      "24:2"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 04 is more specific and directly supports outcome A, while Report 02 is less specific and could support either outcome. Given the higher probability of correct reports (0.75), the more specific report from Report 04 is more likely to be correct, thus supporting outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 419762454,
+        "prompt_tokens": 185,
+        "completion_tokens": 71,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 04 is correct with higher probability (0.75) compared to Report 02 (0.75).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1881949664,
+        "prompt_tokens": 158,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: Since the reports are independent and equally likely, and given that Report 04 is more specific and direct, it's more reasonable to trust its outcome over Report 02.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1429019298,
+        "prompt_tokens": 179,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 04 is more specific and directly estimates outcome A, while Report 02 estimates outcome B. Given that the outcomes are initially equally likely and each report is correct with a probability of 0.75, the fact that Report 04 supports A over B provides stronger evidence for A. Therefore, based on the current information, the best guess is that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1205554345,
+        "prompt_tokens": 219,
+        "completion_tokens": 89,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The probability of an incorrect report is 0.25, and with two reports, the probability of both being incorrect is 0.25 * 0.25 = 0.0625, which is still less likely than one correct report.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 339001973,
+        "prompt_tokens": 192,
+        "completion_tokens": 59,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "B\nReasoning: The reports are equally likely to be correct, and Report 02 estimates outcome B, making B the more likely outcome given the available evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2063128544,
+        "prompt_tokens": 213,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Report 04 indicates outcome A, while Report 02 indicates outcome B. Since each report is correct with a probability of 0.75, it's more likely that the reports are consistent with one another rather than conflicting. Given that Report 04 is the most recent and thus more likely to be correct, we should consider the possibility that Report 02 might be incorrect. Therefore, based on the evidence, the most probable outcome is B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 391252809,
+        "prompt_tokens": 219,
+        "completion_tokens": 104,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The probability of a correct report is higher (0.75) for outcome A, given that Report 04 estimates outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2000784412,
+        "prompt_tokens": 192,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: The initial probabilities are equal, and since the reports are independent, the probability of A given the reports is still higher than B, despite the tie.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1936644579,
+        "prompt_tokens": 213,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

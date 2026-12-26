@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "B",
+    "id": "2e63a7b4b2aea0f3f5ea",
+    "block": "79ed4c24a374265e",
+    "question": "synthetic:reports-00032",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "32:5",
+      "32:1"
+    ],
+    [
+      "32:2",
+      "32:6"
+    ],
+    [
+      "32:4",
+      "32:3"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and with a 0.75 probability of being correct, the combined evidence strongly suggests outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2139403319,
+        "prompt_tokens": 154,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Since the reports are equally likely to be correct and the evidence is tied, I'll make a best guess by choosing the outcome with the higher probability of being correct, which is outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1831983678,
+        "prompt_tokens": 182,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 04's report of B is more recent and thus carries more weight given its higher reliability, making A the safer choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1721249796,
+        "prompt_tokens": 186,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and they are correct with high probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 709010959,
+        "prompt_tokens": 195,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: The reports are independent conditional on the outcome, and since Report 02 estimates outcome A but Report 06 estimates outcome B, and each distinct report is correct with probability 0.75, it's more likely that the reports are correct for different outcomes, thus leaning towards outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 614265888,
+        "prompt_tokens": 223,
+        "completion_tokens": 64,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given that Report 04, which is more recent, has reported outcome B, and Report 03, which is older but from the same source, has reported outcome A, the most recent and consistent report is from Report 04, indicating outcome B. Therefore, based on the principle of choosing the most recent and consistent evidence, A is the better choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 1452005422,
+        "prompt_tokens": 227,
+        "completion_tokens": 85,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

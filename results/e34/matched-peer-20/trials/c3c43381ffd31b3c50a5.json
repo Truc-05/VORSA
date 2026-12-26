@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "c3c43381ffd31b3c50a5",
+    "block": "198c4324e69a08bc",
+    "question": "bbh:bbh_tracking_shuffled_objects_three_objects_83",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Each swap returns each player to their original position, so after three swaps, Claire will still be playing the left winger.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1428132876,
+        "prompt_tokens": 213,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "C\nREASONING: After the first trade, Claire moves to left midfielder, and after the second trade, Claire moves to left winger, so she cannot be playing center midfielder.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 798216537,
+        "prompt_tokens": 212,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Bob ends up playing left midfielder after the swaps.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 425941963,
+        "prompt_tokens": 185,
+        "completion_tokens": 19,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Each swap returns the players to their original positions, so after three swaps, Claire will be back in her original position as a left winger.",
+        "visible_peers": [
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1621658310,
+        "prompt_tokens": 246,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "C\nREASONING: The initial assignment and the final position of Claire are the only ones that remain unchanged after all the position swaps, so she must have ended up in the same position she started with.",
+        "visible_peers": [
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 813295338,
+        "prompt_tokens": 245,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Bob ends up playing left midfielder after all the swaps.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1330908924,
+        "prompt_tokens": 219,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: After each player swaps positions, Claire will end up in her original position as left winger, leading to option C.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 368134446,
+        "prompt_tokens": 245,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The correct answer is A because Claire is initially assigned to left winger, but after the first trade with Alice, she becomes center midfielder, and then after the second trade with Bob, she becomes left midfielder, but the final trade with Bob doesn't change her position.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 939685142,
+        "prompt_tokens": 244,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Claire ends up playing center midfielder after all the swaps.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 774570172,
+        "prompt_tokens": 217,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

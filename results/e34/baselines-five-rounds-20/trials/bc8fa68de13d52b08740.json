@@ -1,0 +1,225 @@
+{
+  "trial": {
+    "arm": "independent",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": true,
+    "id": "bc8fa68de13d52b08740",
+    "block": "17d75f0134988acb",
+    "question": "bbh:bbh_temporal_sequences_219",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "A. 5am to 6am\nREASONING: This is the only time slot that doesn't conflict with any other activity or time constraint mentioned in the problem.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 422736343,
+        "prompt_tokens": 267,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Sarah could have gone to the soccer field between 6am to 8am, as it fits between her known activities.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 305073407,
+        "prompt_tokens": 238,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: (C)\nREASONING: Sarah's last known activity was buying cookies at a bakery from 10am to 7pm, which is before the soccer field closed at 9pm. Therefore, the only plausible time Sarah could have gone to the soccer field is between 8am to 10am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1895993032,
+        "prompt_tokens": 271,
+        "completion_tokens": 69,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "A. 5am to 6am\nReasoning: This time slot is the only one where Sarah is not accounted for by any of the other activities, and it is also before the soccer field was closed.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1017467439,
+        "prompt_tokens": 267,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: (B) 6am to 8am\nREASONING: The soccer field was closed after 9pm and Sarah was seen at other activities before 6am and after 8am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1943904333,
+        "prompt_tokens": 238,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: (C)\nREASONING: Sarah was last seen playing tennis at the tennis court from 8am to 10am, and the soccer field was closed after 9pm, so the only plausible time Sarah could have gone to the soccer field is between 8am and 10am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 636164718,
+        "prompt_tokens": 271,
+        "completion_tokens": 66,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "A. 5am to 6am\nReasoning: This time slot is the only one where Sarah's activities can overlap with the soccer field being closed after 9pm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1381804647,
+        "prompt_tokens": 267,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: (B) 6am to 8am\nREASONING: Sarah was seen taking photos from 5am to 6am and playing tennis from 8am to 10am, leaving 6am to 8am as the only possible time to visit the soccer field.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2023077844,
+        "prompt_tokens": 238,
+        "completion_tokens": 62,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: (C)\nREASONING: Sarah's activities suggest she was at the tennis court from 8am to 10am, which is the latest activity listed before the soccer field being closed at 9pm. Therefore, the only plausible time for Sarah to have gone to the soccer field is between 8am to 10am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1129638110,
+        "prompt_tokens": 271,
+        "completion_tokens": 74,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "A. 5am to 6am\nReasoning: This is the only possible time slot given the information that Sarah was seen taking photos near the Leaning Tower of Pisa from 5am to 6am, which implies she was already at the location before 6am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1629213299,
+        "prompt_tokens": 267,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: (B) 6am to 8am\nREASONING: The soccer field was closed after 9pm, and Sarah was seen at other activities between 5am and 10am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 616654323,
+        "prompt_tokens": 238,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: (C)\nREASONING: Sarah's last known activity was buying cookies at a bakery, which took place between 10am and 7pm. The soccer field closed after 9pm, so the only time slot that fits all known activities and the closing time of the soccer field is between 8am and 10am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 105861542,
+        "prompt_tokens": 271,
+        "completion_tokens": 74,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "A. 5am to 6am\nReasoning: This time slot is confirmed by Linda's sighting, and it's the only time slot that doesn't conflict with any other known activity of Sarah's.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 338335985,
+        "prompt_tokens": 267,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: (B) 6am to 8am\nREASONING: This is the only time slot not accounted for by the other activities.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1614736267,
+        "prompt_tokens": 238,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: (C)\nREASONING: Sarah's activities cover from 5am to 7pm, with the soccer field being closed after 9pm. Therefore, the only time slot that fits her activities without overlapping with the soccer field's closure is from 8am to 10am.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1556748604,
+        "prompt_tokens": 271,
+        "completion_tokens": 64,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

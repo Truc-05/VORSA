@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "be3512245d4aa080117d",
+    "block": "0c240448f1d449d1",
+    "question": "strategyqa:strategyqa_417",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: No\nREASONING: Abdulqawi Yusuf, as a high-ranking official, would not typically travel to the Hague for a routine workday.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 646682662,
+        "prompt_tokens": 87,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "No\nREASONING: Abdulqawi Yusuf is the current President of the International Court of Justice, but his daily schedule does not include personally going to the Hague.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1422719807,
+        "prompt_tokens": 118,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES.\nAbdulqawi Yusuf is a judge at the Permanent Court of Arbitration (PCA) in The Hague, Netherlands, and it is a typical workday for him to attend to his judicial duties.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 348060210,
+        "prompt_tokens": 110,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: Abdulqawi Yusuf, as a high-ranking official, would likely not attend the Hague on a typical work day due to security protocols and the importance of his duties.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2112145441,
+        "prompt_tokens": 119,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: There is no public information available about Abdulqawi Yusuf attending the Hague on a typical work day.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1086523456,
+        "prompt_tokens": 150,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: The previous answer \"yes\" was based on incomplete information, and without further context or details, it is not possible to confirm Abdulqawi Yusuf's work schedule or travel habits.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1932198859,
+        "prompt_tokens": 142,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: Abdulqawi Yusuf, as a high-ranking official, would likely not go to the Hague on a typical work day due to the significance of his role and the importance of maintaining a stable work environment.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 898343789,
+        "prompt_tokens": 119,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: There is no public information suggesting that Abdulqawi Yusuf, who served as the UN Secretary-General from 2006 to 2012, frequently traveled to the Hague on typical work days. His official duties were primarily conducted from New York, the headquarters of the United Nations.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 46840439,
+        "prompt_tokens": 150,
+        "completion_tokens": 70,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES.\nReasoning: There is no information to contradict the assumption that Abdulqawi Yusuf goes to the Hague on a typical work day, given that the previous answers were all \"no\".",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 55234148,
+        "prompt_tokens": 142,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

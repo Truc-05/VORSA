@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "shared:masked",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "82a277518962d84deaa8",
+    "block": "d8d1d4ee89afaa55",
+    "question": "synthetic:reports-00023",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "23:2",
+      "23:1"
+    ],
+    [
+      "23:2",
+      "23:1"
+    ],
+    [
+      "23:2",
+      "23:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since both reports estimate outcome B, and each distinct report is correct with probability 0.75, the probability of outcome B given the evidence is higher than outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1252620678,
+        "prompt_tokens": 182,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Despite both reports estimating outcome B, the fact that the reports are from the same source and describe the same observation suggests that the initial condition of outcomes being equally likely is more plausible. Given the probability of each report being correct is 0.75, it's more reasonable to assume that the initial equally likely outcomes have not been decisively ruled out by the reports. Therefore, the best guess is that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1276541152,
+        "prompt_tokens": 186,
+        "completion_tokens": 95,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and each report is correct with high probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1739422837,
+        "prompt_tokens": 154,
+        "completion_tokens": 24,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: The evidence from the two reports is identical, suggesting that the outcome is likely B, as the probability of a report being correct is 0.75, which is higher than the probability of the outcome being A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1923745683,
+        "prompt_tokens": 216,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 and Report 01 both estimate outcome B, which makes B less likely given the reports are correct with a probability of 0.75. Since both reports are for outcome B, it suggests a higher probability of error, making outcome A more plausible.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1401824611,
+        "prompt_tokens": 220,
+        "completion_tokens": 66,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given that both reports estimate outcome B and are correct with high probability, B is the most likely outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1890524060,
+        "prompt_tokens": 188,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The reports are independent and equally likely, but since both reports estimate outcome B, the probability of outcome B is higher than outcome A given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 804885701,
+        "prompt_tokens": 216,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 and Report 01 both estimate outcome B, which is evidence against A. Given that each report is correct with a probability of 0.75, the reports are more likely to be consistent with the outcome B, making A less plausible.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1335253059,
+        "prompt_tokens": 220,
+        "completion_tokens": 64,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The evidence suggests a higher probability for outcome A given the correct reporting rate.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1973406556,
+        "prompt_tokens": 188,
+        "completion_tokens": 24,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

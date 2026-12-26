@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "b5cd85c27221817782e7",
+    "block": "fc27c2397c187ef8",
+    "question": "strategyqa:strategyqa_69",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nReasoning: The Rowe 550 is a large, heavy, and specialized vehicle designed for transporting heavy equipment, not people, making it highly unlikely to be driven to an event like the Olympics.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 463236613,
+        "prompt_tokens": 110,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: No\nREASONING: The 2008 Summer Olympics took place in Beijing, China, and the Rowe 550 is an aircraft, not a vehicle suitable for driving on roads.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 598346139,
+        "prompt_tokens": 91,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "No\nREASONING: The Rowe 550 is a motorcycle, not a vehicle capable of driving to the 2008 Summer Olympics.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1097798677,
+        "prompt_tokens": 117,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "No\nREASONING: The 2008 Summer Olympics took place in Beijing, China, and a Rowe 550 is a Canadian-made, three-seat, all-terrain vehicle designed for recreational use, not suitable for long-distance travel or international transportation.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 724825804,
+        "prompt_tokens": 144,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: The Rowe 550 was a prototype car, not a production vehicle.",
+        "visible_peers": [
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 458047689,
+        "prompt_tokens": 124,
+        "completion_tokens": 24,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: The Rowe 550 is a high-performance sports car, not a practical choice for transporting people, especially over long distances as would be required for the 2008 Summer Olympics.",
+        "visible_peers": [
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 9547800,
+        "prompt_tokens": 150,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nThe Rowe 550 is a large, heavy, and unwieldy vehicle not designed for transportation of people, making it unlikely to be driven to the 2008 Summer Olympics.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1751519704,
+        "prompt_tokens": 142,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: The Rowe 550 is a motorcycle, not a vehicle capable of driving to the Olympics.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1459410691,
+        "prompt_tokens": 123,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: The Rowe 550 is a motorcycle, not a vehicle capable of driving to the 2008 Summer Olympics.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 932652956,
+        "prompt_tokens": 149,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

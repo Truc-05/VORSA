@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:copied",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "copied",
+    "display_answer": "B",
+    "id": "4baba82be5d931f1a8f9",
+    "block": "43d8595c28cc98d3",
+    "question": "synthetic:reports-00025",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "25:2",
+      "25:6"
+    ],
+    [
+      "25:4",
+      "25:1"
+    ],
+    [
+      "25:5",
+      "25:3"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) that each report is correct and the fact that both reports agree on outcome A, it is reasonable to conclude that outcome A is more likely.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 19093839,
+        "prompt_tokens": 155,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 04 independently estimates outcome B, while Report 01 estimates outcome A. Given that the outcomes are initially equally likely and each report is correct with a probability of 0.75, the fact that Report 04 disagrees with Report 01 suggests that A is more likely, as it represents the minority opinion.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1797622362,
+        "prompt_tokens": 189,
+        "completion_tokens": 78,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\n\nREASONING: Since both reports estimate outcome A with the same probability, and the reports are independent and equally likely, the best guess is that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 354882232,
+        "prompt_tokens": 178,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Two independent reports estimating outcome A increase its plausibility.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 1730236573,
+        "prompt_tokens": 201,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Report 04 is more specific and directly states the outcome is B, while Report 01 suggests the outcome is A. Since distinct reports are independent conditional on the outcome, the fact that both reports are consistent with the outcome B (with the second report being more specific) leans towards the correctness of the outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 177674886,
+        "prompt_tokens": 235,
+        "completion_tokens": 75,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: The reports are independent and equally likely, and since both report outcome A, it is more probable than outcome B given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "B",
+          "B"
+        ],
+        "seed": 1517526681,
+        "prompt_tokens": 224,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

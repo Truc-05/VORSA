@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "A",
+    "id": "42b7587f66ff142a0418",
+    "block": "d7eeab59b4e2e1a3",
+    "question": "synthetic:reports-00042",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "42:3",
+      "42:4"
+    ],
+    [
+      "42:6",
+      "42:2"
+    ],
+    [
+      "42:5",
+      "42:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 03's estimate of outcome B is less likely given that report 04's estimate of outcome A is independent and correct with probability 0.75. It is more probable that the actual outcome is A, as it aligns with the majority of the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 558487595,
+        "prompt_tokens": 189,
+        "completion_tokens": 67,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The first report is more reliable, given its higher probability of correctness.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 26858613,
+        "prompt_tokens": 155,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since the reports are independent and equally likely, and both report outcome A, we can conclude that outcome A is the most likely outcome given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 592631069,
+        "prompt_tokens": 178,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 03's estimate of outcome B contradicts Report 04's estimate of outcome A, suggesting that outcome A is more supported by the current evidence. Given that each report is correct with a probability of 0.75, the majority or most recent report (Report 04) should be considered more reliable, leading to a preference for outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 967183494,
+        "prompt_tokens": 230,
+        "completion_tokens": 85,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given the higher probability of a report being correct (0.75), only one report can be correct; thus, the second report must be correct.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1928872331,
+        "prompt_tokens": 196,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since both reports estimate outcome A and the reports are independent conditional on the outcome, the probability of outcome A is still 0.75, which is higher than the probability of outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 466678363,
+        "prompt_tokens": 219,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

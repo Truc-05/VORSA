@@ -1,0 +1,1065 @@
+{
+  "split": "dev",
+  "index_sha256": "7a21f37b8bc179c7db5beeb14e88ac538ba283455c776e6b2535bbfb6e3551b4",
+  "protocol": {
+    "seed": 2026,
+    "sample_per_repository": 12,
+    "depth": 5,
+    "import_bm25_seeds": 5,
+    "rrf_depth": 20,
+    "rrf_offset": 20
+  },
+  "overall": {
+    "sampled_issues": 24,
+    "eligible_issues": 21,
+    "metrics": {
+      "bm25": {
+        "hit_at_5": 11,
+        "hit_at_1": 6,
+        "macro_recall_at_5": 0.5238095238095238
+      },
+      "symbols": {
+        "hit_at_5": 12,
+        "hit_at_1": 7,
+        "macro_recall_at_5": 0.5714285714285714
+      },
+      "imports": {
+        "hit_at_5": 1,
+        "hit_at_1": 0,
+        "macro_recall_at_5": 0.047619047619047616
+      },
+      "rrf": {
+        "hit_at_5": 10,
+        "hit_at_1": 2,
+        "macro_recall_at_5": 0.47619047619047616
+      }
+    },
+    "rrf_rescued_vs_bm25": [
+      "sympy__sympy-24213"
+    ],
+    "rrf_harmed_vs_bm25": [
+      "matplotlib__matplotlib-23964",
+      "matplotlib__matplotlib-26011"
+    ],
+    "symbol_or_import_rescue_in_union": [
+      "matplotlib__matplotlib-25332",
+      "matplotlib__matplotlib-24265",
+      "sympy__sympy-15345",
+      "sympy__sympy-24213"
+    ],
+    "excluded_issues": [
+      "matplotlib__matplotlib-26020",
+      "matplotlib__matplotlib-23314",
+      "matplotlib__matplotlib-23563"
+    ]
+  },
+  "by_repository": {
+    "matplotlib/matplotlib": {
+      "sampled_issues": 12,
+      "eligible_issues": 9,
+      "metrics": {
+        "bm25": {
+          "hit_at_5": 6,
+          "hit_at_1": 3,
+          "macro_recall_at_5": 0.6666666666666666
+        },
+        "symbols": {
+          "hit_at_5": 5,
+          "hit_at_1": 2,
+          "macro_recall_at_5": 0.5555555555555556
+        },
+        "imports": {
+          "hit_at_5": 1,
+          "hit_at_1": 0,
+          "macro_recall_at_5": 0.1111111111111111
+        },
+        "rrf": {
+          "hit_at_5": 4,
+          "hit_at_1": 1,
+          "macro_recall_at_5": 0.4444444444444444
+        }
+      },
+      "rrf_rescued_vs_bm25": [],
+      "rrf_harmed_vs_bm25": [
+        "matplotlib__matplotlib-23964",
+        "matplotlib__matplotlib-26011"
+      ],
+      "symbol_or_import_rescue_in_union": [
+        "matplotlib__matplotlib-25332",
+        "matplotlib__matplotlib-24265"
+      ],
+      "excluded_issues": [
+        "matplotlib__matplotlib-26020",
+        "matplotlib__matplotlib-23314",
+        "matplotlib__matplotlib-23563"
+      ]
+    },
+    "sympy/sympy": {
+      "sampled_issues": 12,
+      "eligible_issues": 12,
+      "metrics": {
+        "bm25": {
+          "hit_at_5": 5,
+          "hit_at_1": 3,
+          "macro_recall_at_5": 0.4166666666666667
+        },
+        "symbols": {
+          "hit_at_5": 7,
+          "hit_at_1": 5,
+          "macro_recall_at_5": 0.5833333333333334
+        },
+        "imports": {
+          "hit_at_5": 0,
+          "hit_at_1": 0,
+          "macro_recall_at_5": 0.0
+        },
+        "rrf": {
+          "hit_at_5": 6,
+          "hit_at_1": 1,
+          "macro_recall_at_5": 0.5
+        }
+      },
+      "rrf_rescued_vs_bm25": [
+        "sympy__sympy-24213"
+      ],
+      "rrf_harmed_vs_bm25": [],
+      "symbol_or_import_rescue_in_union": [
+        "sympy__sympy-15345",
+        "sympy__sympy-24213"
+      ],
+      "excluded_issues": []
+    }
+  },
+  "cases": [
+    {
+      "issue": "matplotlib__matplotlib-23964",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "269c0b94b4fcf8b1135011c1556eac29dc09de15",
+      "inventory_size": 138,
+      "gold": [
+        "lib/matplotlib/backends/backend_ps.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/backends/backend_ps.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/animation.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/figure.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/backends/backend_pdf.py",
+          "lib/matplotlib/animation.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/axes/_base.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/transforms.py",
+          "lib/matplotlib/backends/_backend_pdf_ps.py",
+          "lib/matplotlib/path.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/backends/backend_pdf.py",
+          "lib/matplotlib/animation.py",
+          "lib/matplotlib/artist.py",
+          "lib/matplotlib/backends/backend_pgf.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-25332",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "66ba515e671638971bd11a34cff12c107a437e0b",
+      "inventory_size": 138,
+      "gold": [
+        "lib/matplotlib/cbook.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/axes/_base.py",
+          "lib/matplotlib/axes/_axes.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/sphinxext/plot_directive.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/_docstring.py",
+          "lib/matplotlib/cbook.py",
+          "lib/matplotlib/image.py",
+          "lib/matplotlib/patches.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/axes/_base.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-26011",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "00afcc0c6d4d2e4390338127f05b8f4fdb4e7087",
+      "inventory_size": 140,
+      "gold": [
+        "lib/matplotlib/axis.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/axes/_base.py",
+          "lib/matplotlib/axis.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/backend_bases.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/axes/_base.py",
+          "lib/matplotlib/backend_tools.py",
+          "lib/matplotlib/ticker.py",
+          "lib/matplotlib/projections/polar.py",
+          "lib/matplotlib/axis.py"
+        ],
+        "imports": [
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/artist.py",
+          "lib/matplotlib/cbook.py",
+          "lib/matplotlib/text.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/cbook.py",
+          "lib/matplotlib/ticker.py",
+          "lib/matplotlib/axes/_base.py",
+          "lib/matplotlib/axes/_axes.py",
+          "lib/matplotlib/colors.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-23299",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "3eadeacc06c9f2ddcdac6ae39819faa9fbee9e39",
+      "inventory_size": 138,
+      "gold": [
+        "lib/matplotlib/__init__.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/sphinxext/plot_directive.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/_pylab_helpers.py",
+          "lib/matplotlib/backends/backend_webagg.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/backends/backend_nbagg.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/_pylab_helpers.py",
+          "lib/matplotlib/_docstring.py",
+          "lib/matplotlib/image.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/_pylab_helpers.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/backends/backend_webagg.py",
+          "lib/matplotlib/cbook/__init__.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-24970",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a3011dfd1aaa2487cce8aa7369475533133ef777",
+      "inventory_size": 138,
+      "gold": [
+        "lib/matplotlib/colors.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/colors.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/image.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/cbook.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/colors.py",
+          "lib/matplotlib/_api/deprecation.py",
+          "lib/matplotlib/backends/backend_webagg.py",
+          "lib/matplotlib/backends/backend_qt.py",
+          "lib/matplotlib/cbook.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/artist.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/cm.py",
+          "lib/matplotlib/axes/_axes.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/cm.py",
+          "lib/matplotlib/colors.py",
+          "lib/matplotlib/_api/deprecation.py",
+          "lib/matplotlib/cbook.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-18869",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "b7d05919865fc0c37a0164cf467d5d5513bd0ede",
+      "inventory_size": 125,
+      "gold": [
+        "lib/matplotlib/__init__.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/artist.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/axes/_axes.py",
+          "lib/matplotlib/backend_bases.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/backends/backend_pdf.py",
+          "lib/matplotlib/backends/backend_pgf.py",
+          "lib/matplotlib/sphinxext/plot_directive.py",
+          "lib/matplotlib/rcsetup.py",
+          "lib/matplotlib/backends/qt_editor/_formlayout.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/collections.py",
+          "lib/matplotlib/image.py",
+          "lib/matplotlib/path.py",
+          "lib/matplotlib/axes/_base.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/axes/_base.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/collections.py",
+          "lib/matplotlib/__init__.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-26020",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "f6a781f77f5ddf1204c60ca7c544809407d4a807",
+      "inventory_size": 139,
+      "gold": [],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/axes/_axes.py",
+          "lib/matplotlib/cbook.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/axis.py",
+          "lib/matplotlib/axes/_base.py",
+          "lib/matplotlib/cbook.py",
+          "lib/matplotlib/projections/geo.py",
+          "lib/matplotlib/backend_tools.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/collections.py",
+          "lib/matplotlib/colors.py",
+          "lib/matplotlib/contour.py",
+          "lib/matplotlib/image.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/axes/_base.py",
+          "lib/matplotlib/artist.py",
+          "lib/matplotlib/cbook.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/backend_bases.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-23314",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "97fc1154992f64cfb2f86321155a7404efeb2d8a",
+      "inventory_size": 138,
+      "gold": [],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/gridspec.py",
+          "lib/matplotlib/backend_bases.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/gridspec.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/axes/_subplots.py",
+          "lib/matplotlib/backends/backend_qt.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/_pylab_helpers.py",
+          "lib/matplotlib/_docstring.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/image.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/gridspec.py",
+          "lib/matplotlib/axes/_axes.py",
+          "lib/matplotlib/backends/backend_qt.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-23476",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "33a0599711d26dc2b79f851c6daed4947df7c167",
+      "inventory_size": 138,
+      "gold": [
+        "lib/matplotlib/figure.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/backends/_backend_tk.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/backends/backend_macosx.py",
+          "lib/matplotlib/backends/backend_template.py",
+          "lib/matplotlib/backends/backend_pgf.py",
+          "lib/matplotlib/cbook/__init__.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/backend_tools.py",
+          "lib/matplotlib/_pylab_helpers.py",
+          "lib/matplotlib/artist.py",
+          "lib/matplotlib/colors.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/_pylab_helpers.py",
+          "lib/matplotlib/backends/backend_wx.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-23563",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "149a0398b391cfc4eddb5e659f50b3c66f32ea65",
+      "inventory_size": 138,
+      "gold": [],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/axes/_axes.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/axes/_base.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/figure.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/_docstring.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/image.py",
+          "lib/matplotlib/patches.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/image.py",
+          "lib/matplotlib/artist.py",
+          "lib/matplotlib/backends/backend_webagg_core.py",
+          "lib/matplotlib/pyplot.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-23987",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "e98d8d085e8f53ec0467422b326f7738a2dd695e",
+      "inventory_size": 138,
+      "gold": [
+        "lib/matplotlib/figure.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/backend_bases.py",
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/quiver.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/layout_engine.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/_tight_layout.py",
+          "lib/matplotlib/_tight_bbox.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/_docstring.py",
+          "lib/matplotlib/artist.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/patches.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/gridspec.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/layout_engine.py",
+          "lib/matplotlib/artist.py"
+        ]
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-24265",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "e148998d9bed9d1b53a91587ad48f9bb43c7737f",
+      "inventory_size": 137,
+      "gold": [
+        "lib/matplotlib/style/core.py"
+      ],
+      "top5": {
+        "bm25": [
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/font_manager.py",
+          "lib/matplotlib/sphinxext/plot_directive.py",
+          "lib/matplotlib/pyplot.py",
+          "lib/matplotlib/backend_bases.py"
+        ],
+        "symbols": [
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/font_manager.py",
+          "lib/matplotlib/style/core.py",
+          "lib/matplotlib/backends/backend_gtk4.py",
+          "lib/matplotlib/colors.py"
+        ],
+        "imports": [
+          "lib/matplotlib/_api/__init__.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/_pylab_helpers.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/rcsetup.py"
+        ],
+        "rrf": [
+          "lib/matplotlib/__init__.py",
+          "lib/matplotlib/font_manager.py",
+          "lib/matplotlib/cbook/__init__.py",
+          "lib/matplotlib/figure.py",
+          "lib/matplotlib/pyplot.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-23117",
+      "repo": "sympy/sympy",
+      "base_commit": "c5cef2499d6eed024b0db5c792d6ec7c53baa470",
+      "inventory_size": 816,
+      "gold": [
+        "sympy/tensor/array/ndim_array.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/tensor/array/ndim_array.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/utilities/autowrap.py",
+          "sympy/core/sympify.py",
+          "sympy/matrices/common.py"
+        ],
+        "symbols": [
+          "sympy/tensor/array/ndim_array.py",
+          "sympy/tensor/array/dense_ndim_array.py",
+          "sympy/tensor/array/array_derivatives.py",
+          "sympy/matrices/sparse.py",
+          "sympy/codegen/ast.py"
+        ],
+        "imports": [
+          "sympy/tensor/indexed.py",
+          "sympy/core/basic.py",
+          "sympy/core/expr.py",
+          "sympy/core/function.py",
+          "sympy/core/symbol.py"
+        ],
+        "rrf": [
+          "sympy/tensor/array/dense_ndim_array.py",
+          "sympy/matrices/matrices.py",
+          "sympy/tensor/array/ndim_array.py",
+          "sympy/tensor/array/sparse_ndim_array.py",
+          "sympy/tensor/array/expressions/array_expressions.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-22714",
+      "repo": "sympy/sympy",
+      "base_commit": "3ff4717b6aef6086e78f01cdfa06f64ae23aed7e",
+      "inventory_size": 820,
+      "gold": [
+        "sympy/geometry/point.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/core/sympify.py",
+          "sympy/parsing/sympy_parser.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/geometry/point.py",
+          "sympy/integrals/rubi/parsetools/parse.py"
+        ],
+        "symbols": [
+          "sympy/parsing/sympy_parser.py",
+          "sympy/parsing/c/c_parser.py",
+          "sympy/geometry/plane.py",
+          "sympy/geometry/point.py",
+          "sympy/utilities/_compilation/util.py"
+        ],
+        "imports": [
+          "sympy/utilities/misc.py",
+          "sympy/core/function.py",
+          "sympy/utilities/iterables.py",
+          "sympy/core/basic.py",
+          "sympy/core/__init__.py"
+        ],
+        "rrf": [
+          "sympy/parsing/sympy_parser.py",
+          "sympy/geometry/point.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/utilities/misc.py",
+          "sympy/core/function.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-16106",
+      "repo": "sympy/sympy",
+      "base_commit": "0e987498b00167fdd4a08a41c852a97cb70ce8f2",
+      "inventory_size": 696,
+      "gold": [
+        "sympy/printing/mathml.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/printing/mathml.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/printing/printer.py",
+          "sympy/codegen/ast.py",
+          "sympy/utilities/codegen.py"
+        ],
+        "symbols": [
+          "sympy/printing/mathml.py",
+          "sympy/printing/llvmjitcode.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/printing/theanocode.py",
+          "sympy/codegen/ast.py"
+        ],
+        "imports": [
+          "sympy/__init__.py",
+          "sympy/core/function.py",
+          "sympy/core/compatibility.py",
+          "sympy/printing/__init__.py",
+          "sympy/printing/conventions.py"
+        ],
+        "rrf": [
+          "sympy/printing/mathml.py",
+          "sympy/printing/fcode.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/utilities/autowrap.py",
+          "sympy/printing/printer.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-21847",
+      "repo": "sympy/sympy",
+      "base_commit": "d9b18c518d64d0ebe8e35a98c2fb519938b9b151",
+      "inventory_size": 805,
+      "gold": [
+        "sympy/polys/monomials.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/polys/monomials.py",
+          "sympy/polys/distributedmodules.py",
+          "sympy/polys/rings.py",
+          "sympy/integrals/intpoly.py",
+          "sympy/simplify/trigsimp.py"
+        ],
+        "symbols": [
+          "sympy/polys/monomials.py",
+          "sympy/polys/multivariate_resultants.py",
+          "sympy/polys/rings.py",
+          "sympy/polys/polytools.py",
+          "sympy/printing/cxx.py"
+        ],
+        "imports": [
+          "sympy/polys/polytools.py",
+          "sympy/polys/polyutils.py",
+          "sympy/__init__.py",
+          "sympy/core/sympify.py",
+          "sympy/core/__init__.py"
+        ],
+        "rrf": [
+          "sympy/polys/polytools.py",
+          "sympy/polys/multivariate_resultants.py",
+          "sympy/polys/monomials.py",
+          "sympy/polys/rings.py",
+          "sympy/polys/orderings.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-13773",
+      "repo": "sympy/sympy",
+      "base_commit": "7121bdf1facdd90d05b6994b4c2e5b2865a4638a",
+      "inventory_size": 621,
+      "gold": [
+        "sympy/matrices/common.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/core/sympify.py",
+          "sympy/integrals/integrals.py",
+          "sympy/utilities/autowrap.py",
+          "sympy/codegen/ast.py",
+          "sympy/core/function.py"
+        ],
+        "symbols": [
+          "sympy/polys/agca/homomorphisms.py",
+          "sympy/physics/quantum/matrixutils.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/external/importtools.py",
+          "sympy/matrices/expressions/matmul.py"
+        ],
+        "imports": [
+          "sympy/core/relational.py",
+          "sympy/core/compatibility.py",
+          "sympy/core/symbol.py",
+          "sympy/tensor/indexed.py",
+          "sympy/utilities/decorator.py"
+        ],
+        "rrf": [
+          "sympy/utilities/codegen.py",
+          "sympy/utilities/lambdify.py",
+          "sympy/utilities/runtests.py",
+          "sympy/core/containers.py",
+          "sympy/plotting/plot.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-15345",
+      "repo": "sympy/sympy",
+      "base_commit": "9ef28fba5b4d6d0168237c9c005a550e6dc27d81",
+      "inventory_size": 692,
+      "gold": [
+        "sympy/printing/mathematica.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/functions/special/delta_functions.py",
+          "sympy/utilities/iterables.py",
+          "sympy/solvers/recurr.py",
+          "sympy/integrals/rubi/__init__.py",
+          "sympy/logic/boolalg.py"
+        ],
+        "symbols": [
+          "sympy/utilities/runtests.py",
+          "sympy/parsing/mathematica.py",
+          "sympy/interactive/session.py",
+          "sympy/printing/mathematica.py",
+          "sympy/matrices/expressions/matexpr.py"
+        ],
+        "imports": [
+          "sympy/core/__init__.py",
+          "sympy/core/relational.py",
+          "sympy/core/sympify.py",
+          "sympy/functions/__init__.py",
+          "sympy/solvers/__init__.py"
+        ],
+        "rrf": [
+          "sympy/core/relational.py",
+          "sympy/utilities/runtests.py",
+          "sympy/interactive/session.py",
+          "sympy/parsing/mathematica.py",
+          "sympy/core/__init__.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-21055",
+      "repo": "sympy/sympy",
+      "base_commit": "748ce73479ee2cd5c861431091001cc18943c735",
+      "inventory_size": 790,
+      "gold": [
+        "sympy/assumptions/refine.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/core/basic.py",
+          "sympy/integrals/integrals.py",
+          "sympy/core/expr.py",
+          "sympy/simplify/simplify.py",
+          "sympy/calculus/util.py"
+        ],
+        "symbols": [
+          "sympy/functions/elementary/miscellaneous.py",
+          "sympy/functions/elementary/exponential.py",
+          "sympy/functions/elementary/complexes.py",
+          "sympy/functions/elementary/piecewise.py",
+          "sympy/integrals/rubi/utility_function.py"
+        ],
+        "imports": [
+          "sympy/core/add.py",
+          "sympy/core/compatibility.py",
+          "sympy/core/function.py",
+          "sympy/core/mul.py",
+          "sympy/core/numbers.py"
+        ],
+        "rrf": [
+          "sympy/functions/elementary/complexes.py",
+          "sympy/functions/elementary/miscellaneous.py",
+          "sympy/integrals/transforms.py",
+          "sympy/core/mul.py",
+          "sympy/core/function.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-12236",
+      "repo": "sympy/sympy",
+      "base_commit": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+      "inventory_size": 574,
+      "gold": [
+        "sympy/polys/domains/polynomialring.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/physics/mechanics/lagrange.py",
+          "sympy/core/function.py",
+          "sympy/integrals/integrals.py",
+          "sympy/interactive/ipythonprinting.py",
+          "sympy/utilities/codegen.py"
+        ],
+        "symbols": [
+          "sympy/interactive/printing.py",
+          "sympy/solvers/solvers.py",
+          "sympy/interactive/session.py",
+          "sympy/polys/domains/domain.py",
+          "sympy/polys/domains/realfield.py"
+        ],
+        "imports": [
+          "sympy/utilities/exceptions.py",
+          "sympy/core/backend.py",
+          "sympy/utilities/__init__.py",
+          "sympy/utilities/iterables.py",
+          "sympy/interactive/printing.py"
+        ],
+        "rrf": [
+          "sympy/interactive/printing.py",
+          "sympy/solvers/solvers.py",
+          "sympy/interactive/session.py",
+          "sympy/utilities/iterables.py",
+          "sympy/utilities/codegen.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-14024",
+      "repo": "sympy/sympy",
+      "base_commit": "b17abcb09cbcee80a90f6750e0f9b53f0247656c",
+      "inventory_size": 630,
+      "gold": [
+        "sympy/core/numbers.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/core/expr.py",
+          "sympy/core/basic.py",
+          "sympy/geometry/util.py",
+          "sympy/simplify/fu.py",
+          "sympy/integrals/rubi/rules/logarithms.py"
+        ],
+        "symbols": [
+          "sympy/printing/repr.py",
+          "sympy/printing/rust.py",
+          "sympy/logic/boolalg.py",
+          "sympy/printing/lambdarepr.py",
+          "sympy/printing/theanocode.py"
+        ],
+        "imports": [
+          "sympy/__init__.py",
+          "sympy/core/compatibility.py",
+          "sympy/core/symbol.py",
+          "sympy/functions/elementary/trigonometric.py",
+          "sympy/functions/elementary/miscellaneous.py"
+        ],
+        "rrf": [
+          "sympy/core/basic.py",
+          "sympy/stats/rv.py",
+          "sympy/series/gruntz.py",
+          "sympy/__init__.py",
+          "sympy/core/expr.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-17139",
+      "repo": "sympy/sympy",
+      "base_commit": "1d3327b8e90a186df6972991963a5ae87053259d",
+      "inventory_size": 701,
+      "gold": [
+        "sympy/simplify/fu.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/simplify/trigsimp.py",
+          "sympy/simplify/fu.py",
+          "sympy/strategies/core.py",
+          "sympy/core/expr.py",
+          "sympy/core/basic.py"
+        ],
+        "symbols": [
+          "sympy/simplify/fu.py",
+          "sympy/strategies/core.py",
+          "sympy/simplify/trigsimp.py",
+          "sympy/codegen/ast.py",
+          "sympy/printing/lambdarepr.py"
+        ],
+        "imports": [
+          "sympy/core/compatibility.py",
+          "sympy/__init__.py",
+          "sympy/core/function.py",
+          "sympy/core/numbers.py",
+          "sympy/core/sympify.py"
+        ],
+        "rrf": [
+          "sympy/core/function.py",
+          "sympy/strategies/tree.py",
+          "sympy/simplify/fu.py",
+          "sympy/simplify/trigsimp.py",
+          "sympy/strategies/core.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-24213",
+      "repo": "sympy/sympy",
+      "base_commit": "e8c22f6eac7314be8d92590bfff92ced79ee03e2",
+      "inventory_size": 823,
+      "gold": [
+        "sympy/physics/units/unitsystem.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/physics/units/systems/si.py",
+          "sympy/physics/units/__init__.py",
+          "sympy/physics/units/dimensions.py",
+          "sympy/physics/units/systems/length_weight_time.py",
+          "sympy/physics/units/definitions/unit_definitions.py"
+        ],
+        "symbols": [
+          "sympy/physics/units/unitsystem.py",
+          "sympy/physics/units/quantities.py",
+          "sympy/physics/units/dimensions.py",
+          "sympy/physics/units/util.py",
+          "sympy/physics/units/systems/si.py"
+        ],
+        "imports": [
+          "sympy/physics/units/prefixes.py",
+          "sympy/physics/units/definitions/__init__.py",
+          "sympy/physics/units/definitions/dimension_definitions.py",
+          "sympy/core/singleton.py",
+          "sympy/physics/units/quantities.py"
+        ],
+        "rrf": [
+          "sympy/physics/units/quantities.py",
+          "sympy/physics/units/unitsystem.py",
+          "sympy/physics/units/util.py",
+          "sympy/physics/units/prefixes.py",
+          "sympy/physics/units/systems/cgs.py"
+        ]
+      }
+    },
+    {
+      "issue": "sympy__sympy-15346",
+      "repo": "sympy/sympy",
+      "base_commit": "9ef28fba5b4d6d0168237c9c005a550e6dc27d81",
+      "inventory_size": 692,
+      "gold": [
+        "sympy/simplify/trigsimp.py"
+      ],
+      "top5": {
+        "bm25": [
+          "sympy/geometry/polygon.py",
+          "sympy/functions/elementary/trigonometric.py",
+          "sympy/solvers/solvers.py",
+          "sympy/simplify/fu.py",
+          "sympy/solvers/diophantine.py"
+        ],
+        "symbols": [
+          "sympy/printing/repr.py",
+          "sympy/assumptions/handlers/sets.py",
+          "sympy/functions/elementary/trigonometric.py",
+          "sympy/printing/rust.py",
+          "sympy/printing/pycode.py"
+        ],
+        "imports": [
+          "sympy/core/compatibility.py",
+          "sympy/simplify/simplify.py",
+          "sympy/core/symbol.py",
+          "sympy/utilities/iterables.py",
+          "sympy/core/sympify.py"
+        ],
+        "rrf": [
+          "sympy/functions/elementary/trigonometric.py",
+          "sympy/simplify/simplify.py",
+          "sympy/printing/pycode.py",
+          "sympy/geometry/ellipse.py",
+          "sympy/algebras/quaternion.py"
+        ]
+      }
+    }
+  ]
+}

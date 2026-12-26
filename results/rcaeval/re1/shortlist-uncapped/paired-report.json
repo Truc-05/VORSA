@@ -1,0 +1,126 @@
+{
+  "cases": 45,
+  "scenarios": 9,
+  "clipped_plan_sha256": "d078374b422bf7aa1468ce1daf2eaa8a8ce291c4e6cf186ac42a7183fd4e8dda",
+  "uncapped_plan_sha256": "e8295e1bde7be905c8efd02156221282a4dfd749b7e3570958fb497f5938738e",
+  "telemetry": {
+    "accuracy": {
+      "full": {
+        "correct": 41,
+        "top1": {
+          "estimate": 0.9111111111111111,
+          "ci95": [
+            0.7777777777777778,
+            1.0
+          ]
+        }
+      },
+      "clipped_prompt": {
+        "correct": 26,
+        "top1": {
+          "estimate": 0.5777777777777777,
+          "ci95": [
+            0.35555555555555557,
+            0.7777777777777778
+          ]
+        },
+        "tied_top1_cases": 30,
+        "uniform_tie_top1": {
+          "estimate": 0.537037037037037,
+          "ci95": [
+            0.39629629629629626,
+            0.7
+          ]
+        }
+      },
+      "uncapped_prompt": {
+        "correct": 41,
+        "top1": {
+          "estimate": 0.9111111111111111,
+          "ci95": [
+            0.7777777777777778,
+            1.0
+          ]
+        },
+        "tied_top1_cases": 0,
+        "uniform_tie_top1": {
+          "estimate": 0.9111111111111111,
+          "ci95": [
+            0.7777777777777778,
+            1.0
+          ]
+        }
+      }
+    },
+    "uncapping_prompt_values_top1": {
+      "estimate": 0.3333333333333333,
+      "ci95": [
+        0.13333333333333333,
+        0.5777777777777777
+      ]
+    },
+    "uncapping_prompt_values_uniform_ties": {
+      "estimate": 0.3740740740740741,
+      "ci95": [
+        0.2,
+        0.5409259259259266
+      ]
+    },
+    "clipped_vs_full_top1": {
+      "estimate": -0.3333333333333333,
+      "ci95": [
+        -0.5777777777777777,
+        -0.13333333333333333
+      ]
+    }
+  },
+  "paired_methods": {
+    "history_vote_count": {
+      "clipped_correct": 36,
+      "uncapped_correct": 32,
+      "uncapped_vs_clipped": {
+        "estimate": -0.08888888888888889,
+        "ci95": [
+          -0.17777777777777778,
+          0.0
+        ]
+      },
+      "uncapped_vs_full_telemetry": {
+        "estimate": -0.2,
+        "ci95": [
+          -0.28888888888888886,
+          -0.1111111111111111
+        ]
+      },
+      "uncapped_rescues_vs_telemetry": 1,
+      "uncapped_harms_vs_telemetry": 10
+    },
+    "pier": {
+      "clipped_correct": 34,
+      "uncapped_correct": 33,
+      "uncapped_vs_clipped": {
+        "estimate": -0.022222222222222223,
+        "ci95": [
+          -0.15555555555555556,
+          0.13333333333333333
+        ]
+      },
+      "uncapped_vs_full_telemetry": {
+        "estimate": -0.17777777777777778,
+        "ci95": [
+          -0.26666666666666666,
+          -0.08888888888888889
+        ]
+      },
+      "uncapped_rescues_vs_telemetry": 1,
+      "uncapped_harms_vs_telemetry": 9
+    }
+  },
+  "uncapped_pier_vs_history": {
+    "estimate": 0.022222222222222223,
+    "ci95": [
+      0.0,
+      0.06666666666666667
+    ]
+  }
+}

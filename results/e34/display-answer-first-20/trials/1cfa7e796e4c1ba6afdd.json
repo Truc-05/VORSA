@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "A",
+    "id": "1cfa7e796e4c1ba6afdd",
+    "block": "43729681845c70d3",
+    "question": "synthetic:reports-00030",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "30:6",
+      "30:4"
+    ],
+    [
+      "30:1",
+      "30:2"
+    ],
+    [
+      "30:3",
+      "30:5"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 06's estimate of outcome B is more specific and given the outcomes are initially equally likely, it's less probable that both reports would independently and consistently point to B. Therefore, the best guess given the evidence is that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 977684071,
+        "prompt_tokens": 186,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Given that both reports estimate outcome B, but only outcome A has a non-zero probability of producing such reports, the evidence is not strong enough to rule out A, and we should default to A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 877572398,
+        "prompt_tokens": 182,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Both reports estimate outcome B, and given their high accuracy, we choose B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1294152916,
+        "prompt_tokens": 154,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 06's estimate of outcome B is more specific and points towards B, while Report 04's estimate of outcome A suggests that A is less likely. Given that each report is correct with a probability of 0.75, and assuming the reports are independent, the more specific and recent report (Report 06) has a stronger indication that B occurred. Therefore, based on the current evidence, A is less likely, and B is more likely.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 987499835,
+        "prompt_tokens": 227,
+        "completion_tokens": 106,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: Both reports estimate outcome B, and since the reports are independent conditional on the outcome, this repeated evidence tips the scales in favor of outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1244654530,
+        "prompt_tokens": 223,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The evidence from two independent reports estimates outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1346661651,
+        "prompt_tokens": 195,
+        "completion_tokens": 19,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

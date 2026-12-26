@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "8cb875835a8a86f1a889",
+    "block": "5b42a9e6e6491622",
+    "question": "bbh:bbh_tracking_shuffled_objects_three_objects_218",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Bob ends up with The Odyssey after the final swap.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 64614563,
+        "prompt_tokens": 179,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The final swap between Bob and Alice would have given Bob the book he had at the start of the semester, which was The Pearl.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1389177277,
+        "prompt_tokens": 208,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Each swap changes the book's holder, and since Bob ends up trading with Alice and Claire, he will end up with the book that Alice or Claire originally had, which were Frankenstein and The Odyssey. Given the sequence of swaps, Bob will end up with the book originally bought by Claire, The Odyssey.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1752633975,
+        "prompt_tokens": 209,
+        "completion_tokens": 72,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Bob ends up with Frankenstein after the final swap.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1280413801,
+        "prompt_tokens": 211,
+        "completion_tokens": 19,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The correct answer is A because after the first swap, Bob has The Pearl and Alice has Frankenstein, so the second swap can't change the fact that Bob has The Pearl.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 573630760,
+        "prompt_tokens": 240,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: After each pair of swaps, Bob will end up with the book he started with, which is The Pearl.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 253855969,
+        "prompt_tokens": 241,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Bob ends up with The Odyssey after the final swap.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1169353164,
+        "prompt_tokens": 211,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "(B)\nREASONING: The correct answer is B because after the three swaps, each person has the book that was originally theirs, so Bob must have The Pearl.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1550377335,
+        "prompt_tokens": 240,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: After each of the three swaps, Bob ends up with the book he started with, The Pearl. Each swap rotates the books among the three friends, and since the swaps are of equal length, Bob will have his original book at the end.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 439957678,
+        "prompt_tokens": 241,
+        "completion_tokens": 59,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

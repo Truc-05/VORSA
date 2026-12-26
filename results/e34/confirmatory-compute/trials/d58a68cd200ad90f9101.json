@@ -1,0 +1,155 @@
+{
+  "trial": {
+    "arm": "independent",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": true,
+    "id": "d58a68cd200ad90f9101",
+    "block": "997323ff51d39a3b",
+    "question": "bbh:bbh_logical_deduction_three_objects_71",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "C\nREASONING: This conclusion is supported by the fact that Amy finished above Eve, which means Eve cannot have finished last.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 602563499,
+        "prompt_tokens": 170,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Since Amy finished above Eve and Joe finished first, Eve must have finished last.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1928489735,
+        "prompt_tokens": 142,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: If Joe finished first and Amy finished above Eve, then Amy must have finished second and Eve must have finished third. Therefore, Amy finished last.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2071231118,
+        "prompt_tokens": 171,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "C\nREASONING: This conclusion is not logically derived from the given statements, as the order of the golfers is not specified beyond Amy finishing above Eve and Joe finishing first.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 514862444,
+        "prompt_tokens": 170,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given that Joe finished first and Amy finished above Eve, Eve must have finished last.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1357516369,
+        "prompt_tokens": 142,
+        "completion_tokens": 26,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: If Joe finished first and Amy finished above Eve, then Amy must have finished second and Eve third, making Amy the last to finish.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 144783521,
+        "prompt_tokens": 171,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "C\nThe statement that Amy finished above Eve is inconsistent with the statement that Joe finished first, as it is not possible for Amy to finish above Eve and Joe to finish first at the same time.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1393714481,
+        "prompt_tokens": 170,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Joe finished first, Amy finished above Eve, so Eve finished last.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1116429655,
+        "prompt_tokens": 142,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Since Joe finished first and Amy finished above Eve, Amy and Eve must have finished in a sequence where Amy is first and Eve is second or third. Therefore, Amy finishing last (option C) is the only consistent option.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1348442903,
+        "prompt_tokens": 171,
+        "completion_tokens": 55,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

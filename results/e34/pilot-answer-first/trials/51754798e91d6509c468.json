@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "shared:masked",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "51754798e91d6509c468",
+    "block": "11b37d9460161055",
+    "question": "synthetic:reports-00000",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "0:5",
+      "0:1"
+    ],
+    [
+      "0:5",
+      "0:1"
+    ],
+    [
+      "0:5",
+      "0:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the higher probability of a report being correct (0.75), the evidence leans towards outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 174832752,
+        "prompt_tokens": 155,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 05's estimation of outcome B is more specific and likely influenced by a more recent or authoritative source, making it more probable to be correct. Report 01's estimation of outcome A is less specific and could be from a less reliable source, making it less likely to be correct. Given the probabilities, A is the more likely outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 978113101,
+        "prompt_tokens": 185,
+        "completion_tokens": 81,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since Report 05 estimates outcome B with a higher probability than Report 01 estimates outcome A, and the reports are independent, it's more likely that the evidence is actually supporting outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1066607432,
+        "prompt_tokens": 182,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given the higher probability of a report being correct (0.75), the evidence leans towards outcome B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1268029022,
+        "prompt_tokens": 189,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 05 is the most recent report and it estimates outcome B. Given that the probability of a report being correct is 0.75, the probability that Report 05 is incorrect (and therefore the actual outcome is A) is 1 - 0.75 = 0.25. The probability that Report 01 is incorrect (and therefore the actual outcome is B) is also 0.25. However, since Report 05 is more recent and thus more likely to reflect the current state, we should lean towards the more recent report, making the best guess that the actual outcome is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1986865433,
+        "prompt_tokens": 219,
+        "completion_tokens": 141,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: The report from Report 05, which estimates outcome B, is more recent and comes from the same source as the reports from Reports 01 and 02, which estimate outcome A, making its claim more reliable.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 417754649,
+        "prompt_tokens": 216,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the higher probability of a report being correct (0.75), the conflicting reports suggest re-evaluating the initial choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1738005855,
+        "prompt_tokens": 189,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Report 05's estimate of outcome B is more specific and direct compared to Report 01's estimate of outcome A. Given that each report is correct with a probability of 0.75, and assuming independence, the higher specificity of Report 05 increases the likelihood that outcome B is correct.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1881112414,
+        "prompt_tokens": 219,
+        "completion_tokens": 73,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The report from Report 01 is more recent and comes from the same source as the initial question, making its estimate of outcome A more reliable than the report from Report 05, which is tied.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 491708012,
+        "prompt_tokens": 216,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

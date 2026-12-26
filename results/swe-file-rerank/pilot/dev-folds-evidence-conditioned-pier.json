@@ -1,0 +1,1646 @@
+{
+  "issues": 10,
+  "metrics": {
+    "retrieval": {
+      "hit_at_1": 4,
+      "hit_at_3": 4,
+      "hit_at_5": 7
+    },
+    "history_voting": {
+      "hit_at_1": 2,
+      "hit_at_3": 5,
+      "hit_at_5": 7
+    },
+    "pier": {
+      "hit_at_1": 2,
+      "hit_at_3": 5,
+      "hit_at_5": 7
+    },
+    "trajectory_logistic": {
+      "hit_at_1": 2,
+      "hit_at_3": 5,
+      "hit_at_5": 7
+    },
+    "trajectory_boost": {
+      "hit_at_1": 2,
+      "hit_at_3": 5,
+      "hit_at_5": 7
+    },
+    "centralized_once": {
+      "hit_at_1": 4,
+      "hit_at_3": 5,
+      "hit_at_5": 7
+    },
+    "evidence_logistic": {
+      "hit_at_1": 4,
+      "hit_at_3": 7,
+      "hit_at_5": 7,
+      "candidate_log_loss": 0.3268774571389328,
+      "candidate_brier": 0.11108384805836406
+    },
+    "evidence_support_logistic": {
+      "hit_at_1": 5,
+      "hit_at_3": 7,
+      "hit_at_5": 7,
+      "candidate_log_loss": 0.3136811015760287,
+      "candidate_brier": 0.10549132668053994
+    },
+    "evidence_trajectory_boost": {
+      "hit_at_1": 4,
+      "hit_at_3": 7,
+      "hit_at_5": 7,
+      "candidate_log_loss": 0.33213371882693393,
+      "candidate_brier": 0.10837353089148719
+    },
+    "evidence_support_plus_unconditioned_path": {
+      "hit_at_1": 4,
+      "hit_at_3": 7,
+      "hit_at_5": 7,
+      "candidate_log_loss": 0.31876694569630276,
+      "candidate_brier": 0.10692500903716677
+    },
+    "evidence_conditioned_pier": {
+      "hit_at_1": 4,
+      "hit_at_3": 7,
+      "hit_at_5": 7,
+      "candidate_log_loss": 0.33991159072840055,
+      "candidate_brier": 0.11304503563250347
+    }
+  },
+  "paired_top1_minus_control": {
+    "retrieval": {
+      "estimate": 0.0,
+      "ci95": [
+        -0.3,
+        0.3
+      ],
+      "rescued": 1,
+      "harmed": 1
+    },
+    "history_voting": {
+      "estimate": 0.2,
+      "ci95": [
+        0.0,
+        0.5
+      ],
+      "rescued": 2,
+      "harmed": 0
+    },
+    "pier": {
+      "estimate": 0.2,
+      "ci95": [
+        0.0,
+        0.5
+      ],
+      "rescued": 2,
+      "harmed": 0
+    },
+    "trajectory_logistic": {
+      "estimate": 0.2,
+      "ci95": [
+        0.0,
+        0.5
+      ],
+      "rescued": 2,
+      "harmed": 0
+    },
+    "trajectory_boost": {
+      "estimate": 0.2,
+      "ci95": [
+        0.0,
+        0.5
+      ],
+      "rescued": 2,
+      "harmed": 0
+    },
+    "centralized_once": {
+      "estimate": 0.0,
+      "ci95": [
+        -0.3,
+        0.3
+      ],
+      "rescued": 1,
+      "harmed": 1
+    },
+    "evidence_logistic": {
+      "estimate": 0.0,
+      "ci95": [
+        -0.3,
+        0.3
+      ],
+      "rescued": 1,
+      "harmed": 1
+    },
+    "evidence_support_logistic": {
+      "estimate": -0.1,
+      "ci95": [
+        -0.3,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 1
+    },
+    "evidence_trajectory_boost": {
+      "estimate": 0.0,
+      "ci95": [
+        -0.3,
+        0.3
+      ],
+      "rescued": 1,
+      "harmed": 1
+    },
+    "evidence_support_plus_unconditioned_path": {
+      "estimate": 0.0,
+      "ci95": [
+        -0.3,
+        0.3
+      ],
+      "rescued": 1,
+      "harmed": 1
+    }
+  },
+  "matched_support": {
+    "pairs": 10,
+    "issues": 4,
+    "concordance": {
+      "evidence_support_logistic": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "evidence_conditioned_pier": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "cases": [
+    {
+      "issue": "matplotlib__matplotlib-23964",
+      "repo": "matplotlib/matplotlib",
+      "case": "f91df33fce40db8aebe7",
+      "gold": [],
+      "rankings": {
+        "retrieval": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ],
+        "history_voting": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "pier": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "centralized_once": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "evidence_logistic": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "evidence_support_logistic": [
+          "S05",
+          "S01",
+          "S04",
+          "S02",
+          "S03"
+        ],
+        "evidence_trajectory_boost": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S05",
+          "S01",
+          "S04",
+          "S02",
+          "S03"
+        ],
+        "evidence_conditioned_pier": [
+          "S05",
+          "S01",
+          "S04",
+          "S02",
+          "S03"
+        ]
+      },
+      "candidates": {
+        "S01": {
+          "scores": {
+            "evidence_logistic": -2.7133733881537845,
+            "evidence_support_logistic": -2.5865715899973885,
+            "evidence_trajectory_boost": -2.3949105988331136,
+            "evidence_support_plus_unconditioned_path": -2.5865715899973885,
+            "evidence_conditioned_pier": -2.5865715899973885
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -1.7013316252597304,
+            "evidence_support_logistic": -1.635271123349491,
+            "evidence_trajectory_boost": -0.9104672826516428,
+            "evidence_support_plus_unconditioned_path": -1.635271123349491,
+            "evidence_conditioned_pier": -1.635271123349491
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -3.4705477796133493,
+            "evidence_support_logistic": -3.390270782175052,
+            "evidence_trajectory_boost": -3.550315625279075,
+            "evidence_support_plus_unconditioned_path": -3.390270782175052,
+            "evidence_conditioned_pier": -3.390270782175052
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S04": {
+          "scores": {
+            "evidence_logistic": -2.4273199086140465,
+            "evidence_support_logistic": -2.707438344674034,
+            "evidence_trajectory_boost": 0.27725484763921177,
+            "evidence_support_plus_unconditioned_path": -2.707438344674034,
+            "evidence_conditioned_pier": -2.707438344674034
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S02": {
+          "scores": {
+            "evidence_logistic": -3.2843450827256855,
+            "evidence_support_logistic": -3.2563796251144885,
+            "evidence_trajectory_boost": -3.550315625279075,
+            "evidence_support_plus_unconditioned_path": -3.2563796251144885,
+            "evidence_conditioned_pier": -3.2563796251144885
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-25332",
+      "repo": "matplotlib/matplotlib",
+      "case": "a914ee4d53dc77d7b8e5",
+      "gold": [],
+      "rankings": {
+        "retrieval": [
+          "S05",
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "history_voting": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "pier": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "centralized_once": [
+          "S05",
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "evidence_logistic": [
+          "S01",
+          "S05",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "evidence_support_logistic": [
+          "S01",
+          "S05",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "evidence_trajectory_boost": [
+          "S05",
+          "S01",
+          "S02",
+          "S04",
+          "S03"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S01",
+          "S02",
+          "S04",
+          "S05",
+          "S03"
+        ],
+        "evidence_conditioned_pier": [
+          "S01",
+          "S02",
+          "S04",
+          "S05",
+          "S03"
+        ]
+      },
+      "candidates": {
+        "S05": {
+          "scores": {
+            "evidence_logistic": -0.6600247801515455,
+            "evidence_support_logistic": -0.8115692036917188,
+            "evidence_trajectory_boost": -0.43014685681347836,
+            "evidence_support_plus_unconditioned_path": -2.7712801188779412,
+            "evidence_conditioned_pier": -2.8576418275152387
+          },
+          "unconditioned_path_llr": -1.9597109151862222,
+          "conditioned_path_llr": -2.04607262382352
+        },
+        "S01": {
+          "scores": {
+            "evidence_logistic": 1.036466518743255,
+            "evidence_support_logistic": 1.10458985384268,
+            "evidence_trajectory_boost": -0.9104672826516428,
+            "evidence_support_plus_unconditioned_path": 1.10458985384268,
+            "evidence_conditioned_pier": 1.10458985384268
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S02": {
+          "scores": {
+            "evidence_logistic": -1.8202840616288762,
+            "evidence_support_logistic": -1.7748144639988868,
+            "evidence_trajectory_boost": -1.5855518832594402,
+            "evidence_support_plus_unconditioned_path": -1.7748144639988868,
+            "evidence_conditioned_pier": -1.7748144639988868
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -3.2486593518149416,
+            "evidence_support_logistic": -3.2145166229196698,
+            "evidence_trajectory_boost": -3.550315625279075,
+            "evidence_support_plus_unconditioned_path": -3.2145166229196698,
+            "evidence_conditioned_pier": -3.2145166229196698
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S04": {
+          "scores": {
+            "evidence_logistic": -3.2843450827256855,
+            "evidence_support_logistic": -3.291366293438046,
+            "evidence_trajectory_boost": -1.6875088943804226,
+            "evidence_support_plus_unconditioned_path": -1.99813124944208,
+            "evidence_conditioned_pier": -2.0129945063174777
+          },
+          "unconditioned_path_llr": 1.293235043995966,
+          "conditioned_path_llr": 1.2783717871205684
+        }
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-26011",
+      "repo": "matplotlib/matplotlib",
+      "case": "1f9e8ba24d1130106a21",
+      "gold": [
+        "S05"
+      ],
+      "rankings": {
+        "retrieval": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "history_voting": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "pier": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "centralized_once": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "evidence_logistic": [
+          "S04",
+          "S05",
+          "S02",
+          "S01",
+          "S03"
+        ],
+        "evidence_support_logistic": [
+          "S04",
+          "S05",
+          "S02",
+          "S01",
+          "S03"
+        ],
+        "evidence_trajectory_boost": [
+          "S04",
+          "S05",
+          "S02",
+          "S01",
+          "S03"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S04",
+          "S05",
+          "S02",
+          "S01",
+          "S03"
+        ],
+        "evidence_conditioned_pier": [
+          "S04",
+          "S05",
+          "S02",
+          "S01",
+          "S03"
+        ]
+      },
+      "candidates": {
+        "S04": {
+          "scores": {
+            "evidence_logistic": 1.393323827850693,
+            "evidence_support_logistic": 1.2083398608788523,
+            "evidence_trajectory_boost": 0.5213224285658354,
+            "evidence_support_plus_unconditioned_path": 1.2083398608788523,
+            "evidence_conditioned_pier": 1.2083398608788523
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S02": {
+          "scores": {
+            "evidence_logistic": -3.0702306972612226,
+            "evidence_support_logistic": -3.005201611945576,
+            "evidence_trajectory_boost": -2.875231024671278,
+            "evidence_support_plus_unconditioned_path": -3.005201611945576,
+            "evidence_conditioned_pier": -3.005201611945576
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S01": {
+          "scores": {
+            "evidence_logistic": -3.189183133630369,
+            "evidence_support_logistic": -3.144744952594972,
+            "evidence_trajectory_boost": -3.550315625279075,
+            "evidence_support_plus_unconditioned_path": -3.144744952594972,
+            "evidence_conditioned_pier": -3.144744952594972
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -3.2486593518149416,
+            "evidence_support_logistic": -3.2145166229196698,
+            "evidence_trajectory_boost": -3.550315625279075,
+            "evidence_support_plus_unconditioned_path": -3.2145166229196698,
+            "evidence_conditioned_pier": -3.2145166229196698
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -1.2309964747234468,
+            "evidence_support_logistic": -1.2014838922203608,
+            "evidence_trajectory_boost": -1.5855518832594402,
+            "evidence_support_plus_unconditioned_path": -1.2014838922203608,
+            "evidence_conditioned_pier": -1.2014838922203608
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-23299",
+      "repo": "matplotlib/matplotlib",
+      "case": "6db16a692cbe76de7e88",
+      "gold": [
+        "S05"
+      ],
+      "rankings": {
+        "retrieval": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S02"
+        ],
+        "history_voting": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "pier": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "centralized_once": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "evidence_logistic": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "evidence_support_logistic": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "evidence_trajectory_boost": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "evidence_conditioned_pier": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ]
+      },
+      "candidates": {
+        "S01": {
+          "scores": {
+            "evidence_logistic": -2.9009498188091047,
+            "evidence_support_logistic": -2.7502554763841087,
+            "evidence_trajectory_boost": -2.3949105988331136,
+            "evidence_support_plus_unconditioned_path": -2.7502554763841087,
+            "evidence_conditioned_pier": -2.7502554763841087
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -3.0702306972612226,
+            "evidence_support_logistic": -3.005201611945576,
+            "evidence_trajectory_boost": -2.875231024671278,
+            "evidence_support_plus_unconditioned_path": -3.005201611945576,
+            "evidence_conditioned_pier": -3.005201611945576
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S04": {
+          "scores": {
+            "evidence_logistic": 0.9175140823741086,
+            "evidence_support_logistic": 0.6501664982812687,
+            "evidence_trajectory_boost": 0.27725484763921177,
+            "evidence_support_plus_unconditioned_path": 0.6501664982812687,
+            "evidence_conditioned_pier": 0.6501664982812687
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -1.195310743812703,
+            "evidence_support_logistic": -1.159620890025542,
+            "evidence_trajectory_boost": -1.5855518832594402,
+            "evidence_support_plus_unconditioned_path": -1.159620890025542,
+            "evidence_conditioned_pier": -1.159620890025542
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S02": {
+          "scores": {
+            "evidence_logistic": -3.2843450827256855,
+            "evidence_support_logistic": -3.2563796251144885,
+            "evidence_trajectory_boost": -3.550315625279075,
+            "evidence_support_plus_unconditioned_path": -3.2563796251144885,
+            "evidence_conditioned_pier": -3.2563796251144885
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    },
+    {
+      "issue": "matplotlib__matplotlib-24970",
+      "repo": "matplotlib/matplotlib",
+      "case": "faba85ef445cbe1e6426",
+      "gold": [
+        "S04"
+      ],
+      "rankings": {
+        "retrieval": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "history_voting": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "pier": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "centralized_once": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "evidence_logistic": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "evidence_support_logistic": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "evidence_trajectory_boost": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "evidence_conditioned_pier": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ]
+      },
+      "candidates": {
+        "S04": {
+          "scores": {
+            "evidence_logistic": 1.393323827850693,
+            "evidence_support_logistic": 1.2083398608788523,
+            "evidence_trajectory_boost": 0.5213224285658354,
+            "evidence_support_plus_unconditioned_path": 1.2083398608788523,
+            "evidence_conditioned_pier": 1.2083398608788523
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -3.0702306972612226,
+            "evidence_support_logistic": -3.005201611945576,
+            "evidence_trajectory_boost": -2.875231024671278,
+            "evidence_support_plus_unconditioned_path": -3.005201611945576,
+            "evidence_conditioned_pier": -3.005201611945576
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -3.189183133630369,
+            "evidence_support_logistic": -3.144744952594972,
+            "evidence_trajectory_boost": -3.550315625279075,
+            "evidence_support_plus_unconditioned_path": -3.144744952594972,
+            "evidence_conditioned_pier": -3.144744952594972
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S02": {
+          "scores": {
+            "evidence_logistic": -3.2486593518149416,
+            "evidence_support_logistic": -3.2145166229196698,
+            "evidence_trajectory_boost": -3.550315625279075,
+            "evidence_support_plus_unconditioned_path": -3.2145166229196698,
+            "evidence_conditioned_pier": -3.2145166229196698
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S01": {
+          "scores": {
+            "evidence_logistic": -2.46300563952479,
+            "evidence_support_logistic": -2.4344213319568375,
+            "evidence_trajectory_boost": -1.5855518832594402,
+            "evidence_support_plus_unconditioned_path": -2.4344213319568375,
+            "evidence_conditioned_pier": -2.4344213319568375
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    },
+    {
+      "issue": "sympy__sympy-23117",
+      "repo": "sympy/sympy",
+      "case": "254b27097cb761497457",
+      "gold": [
+        "S02"
+      ],
+      "rankings": {
+        "retrieval": [
+          "S02",
+          "S03",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "history_voting": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "pier": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "trajectory_logistic": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "trajectory_boost": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "centralized_once": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "evidence_logistic": [
+          "S02",
+          "S05",
+          "S01",
+          "S04",
+          "S03"
+        ],
+        "evidence_support_logistic": [
+          "S02",
+          "S05",
+          "S01",
+          "S04",
+          "S03"
+        ],
+        "evidence_trajectory_boost": [
+          "S02",
+          "S01",
+          "S05",
+          "S03",
+          "S04"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S02",
+          "S05",
+          "S01",
+          "S04",
+          "S03"
+        ],
+        "evidence_conditioned_pier": [
+          "S02",
+          "S05",
+          "S01",
+          "S04",
+          "S03"
+        ]
+      },
+      "candidates": {
+        "S02": {
+          "scores": {
+            "evidence_logistic": -0.8941664336442114,
+            "evidence_support_logistic": -0.5905419343446912,
+            "evidence_trajectory_boost": -0.6947515376906659,
+            "evidence_support_plus_unconditioned_path": -0.5905419343446912,
+            "evidence_conditioned_pier": -0.5905419343446912
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -2.8645256496269753,
+            "evidence_support_logistic": -3.1993471555217514,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -3.1993471555217514,
+            "evidence_conditioned_pier": -3.1993471555217514
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S04": {
+          "scores": {
+            "evidence_logistic": -2.74984710747587,
+            "evidence_support_logistic": -2.7234781403072637,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -2.7234781403072637,
+            "evidence_conditioned_pier": -2.7234781403072637
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S01": {
+          "scores": {
+            "evidence_logistic": -2.692507836400317,
+            "evidence_support_logistic": -2.6807500440099012,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -2.6807500440099012,
+            "evidence_conditioned_pier": -2.6807500440099012
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -2.6581042737549856,
+            "evidence_support_logistic": -2.6551131862314836,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -2.6551131862314836,
+            "evidence_conditioned_pier": -2.6551131862314836
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    },
+    {
+      "issue": "sympy__sympy-22714",
+      "repo": "sympy/sympy",
+      "case": "93703d031155fb71eb6c",
+      "gold": [
+        "S03"
+      ],
+      "rankings": {
+        "retrieval": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "history_voting": [
+          "S04",
+          "S03",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "pier": [
+          "S04",
+          "S03",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S03",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S03",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "centralized_once": [
+          "S03",
+          "S04",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "evidence_logistic": [
+          "S04",
+          "S03",
+          "S02",
+          "S05",
+          "S01"
+        ],
+        "evidence_support_logistic": [
+          "S03",
+          "S04",
+          "S02",
+          "S05",
+          "S01"
+        ],
+        "evidence_trajectory_boost": [
+          "S04",
+          "S03",
+          "S02",
+          "S01",
+          "S05"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S04",
+          "S03",
+          "S02",
+          "S05",
+          "S01"
+        ],
+        "evidence_conditioned_pier": [
+          "S03",
+          "S02",
+          "S05",
+          "S04",
+          "S01"
+        ]
+      },
+      "candidates": {
+        "S04": {
+          "scores": {
+            "evidence_logistic": -2.051363854862252,
+            "evidence_support_logistic": -2.1749560426218832,
+            "evidence_trajectory_boost": -0.6947515376906659,
+            "evidence_support_plus_unconditioned_path": -2.3107214714034328,
+            "evidence_conditioned_pier": -2.778194195804513
+          },
+          "unconditioned_path_llr": -0.1357654287815495,
+          "conditioned_path_llr": -0.6032381531826299
+        },
+        "S01": {
+          "scores": {
+            "evidence_logistic": -2.8645256496269753,
+            "evidence_support_logistic": -2.8089343329019885,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -2.8089343329019885,
+            "evidence_conditioned_pier": -2.8089343329019885
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -2.74984710747587,
+            "evidence_support_logistic": -2.7234781403072637,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -2.7234781403072637,
+            "evidence_conditioned_pier": -2.7234781403072637
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -2.113909125791297,
+            "evidence_support_logistic": -2.10543900243784,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -2.3596409902336504,
+            "evidence_conditioned_pier": -2.624114077411262
+          },
+          "unconditioned_path_llr": -0.2542019877958104,
+          "conditioned_path_llr": -0.5186750749734215
+        },
+        "S02": {
+          "scores": {
+            "evidence_logistic": -2.6581042737549856,
+            "evidence_support_logistic": -2.6551131862314836,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -2.6551131862314836,
+            "evidence_conditioned_pier": -2.6551131862314836
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    },
+    {
+      "issue": "sympy__sympy-16106",
+      "repo": "sympy/sympy",
+      "case": "a43fe99525d93317f512",
+      "gold": [
+        "S01"
+      ],
+      "rankings": {
+        "retrieval": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "history_voting": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "pier": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "centralized_once": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "evidence_logistic": [
+          "S01",
+          "S03",
+          "S02",
+          "S05",
+          "S04"
+        ],
+        "evidence_support_logistic": [
+          "S01",
+          "S03",
+          "S02",
+          "S05",
+          "S04"
+        ],
+        "evidence_trajectory_boost": [
+          "S01",
+          "S03",
+          "S05",
+          "S02",
+          "S04"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S01",
+          "S03",
+          "S02",
+          "S05",
+          "S04"
+        ],
+        "evidence_conditioned_pier": [
+          "S01",
+          "S03",
+          "S02",
+          "S05",
+          "S04"
+        ]
+      },
+      "candidates": {
+        "S01": {
+          "scores": {
+            "evidence_logistic": -0.8941664336442114,
+            "evidence_support_logistic": -0.9375755544511468,
+            "evidence_trajectory_boost": -0.6947515376906659,
+            "evidence_support_plus_unconditioned_path": -1.0733409832326963,
+            "evidence_conditioned_pier": -1.3547137178479656
+          },
+          "unconditioned_path_llr": -0.1357654287815495,
+          "conditioned_path_llr": -0.41713816339681875
+        },
+        "S04": {
+          "scores": {
+            "evidence_logistic": -2.8645256496269753,
+            "evidence_support_logistic": -2.8523135354152958,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -3.1065155232111064,
+            "evidence_conditioned_pier": -3.3742993803741506
+          },
+          "unconditioned_path_llr": -0.2542019877958104,
+          "conditioned_path_llr": -0.521985844958855
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -1.5926496862578299,
+            "evidence_support_logistic": -1.4860976521365274,
+            "evidence_trajectory_boost": -1.1303698764703376,
+            "evidence_support_plus_unconditioned_path": -1.4860976521365274,
+            "evidence_conditioned_pier": -1.4860976521365274
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -2.692507836400317,
+            "evidence_support_logistic": -2.6807500440099012,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -2.6807500440099012,
+            "evidence_conditioned_pier": -2.6807500440099012
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S02": {
+          "scores": {
+            "evidence_logistic": -2.0795055631459656,
+            "evidence_support_logistic": -2.0364229421461157,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -2.0364229421461157,
+            "evidence_conditioned_pier": -2.0364229421461157
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    },
+    {
+      "issue": "sympy__sympy-21847",
+      "repo": "sympy/sympy",
+      "case": "0ba71ce436930c5a817c",
+      "gold": [
+        "S01"
+      ],
+      "rankings": {
+        "retrieval": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ],
+        "history_voting": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "pier": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "centralized_once": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ],
+        "evidence_logistic": [
+          "S01",
+          "S03",
+          "S02",
+          "S05",
+          "S04"
+        ],
+        "evidence_support_logistic": [
+          "S01",
+          "S03",
+          "S02",
+          "S05",
+          "S04"
+        ],
+        "evidence_trajectory_boost": [
+          "S01",
+          "S04",
+          "S02",
+          "S05",
+          "S03"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S01",
+          "S03",
+          "S02",
+          "S05",
+          "S04"
+        ],
+        "evidence_conditioned_pier": [
+          "S04",
+          "S01",
+          "S03",
+          "S02",
+          "S05"
+        ]
+      },
+      "candidates": {
+        "S01": {
+          "scores": {
+            "evidence_logistic": -0.8941664336442114,
+            "evidence_support_logistic": -0.633921136857998,
+            "evidence_trajectory_boost": -0.6947515376906659,
+            "evidence_support_plus_unconditioned_path": -0.8881231246538084,
+            "evidence_conditioned_pier": -1.4176700202012296
+          },
+          "unconditioned_path_llr": -0.2542019877958104,
+          "conditioned_path_llr": -0.7837488833432316
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -2.8645256496269753,
+            "evidence_support_logistic": -2.8523135354152958,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -3.1065155232111064,
+            "evidence_conditioned_pier": -3.3742993803741506
+          },
+          "unconditioned_path_llr": -0.2542019877958104,
+          "conditioned_path_llr": -0.521985844958855
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -1.9783821599971765,
+            "evidence_support_logistic": -1.8985578148601063,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -1.8985578148601063,
+            "evidence_conditioned_pier": -1.8985578148601063
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S04": {
+          "scores": {
+            "evidence_logistic": -4.303996613853482,
+            "evidence_support_logistic": -4.664504016393054,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -4.163398708317543,
+            "evidence_conditioned_pier": -1.1676495565624814
+          },
+          "unconditioned_path_llr": 0.5011053080755108,
+          "conditioned_path_llr": 3.4968544598305726
+        },
+        "S02": {
+          "scores": {
+            "evidence_logistic": -2.6581042737549856,
+            "evidence_support_logistic": -2.6551131862314836,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -2.6551131862314836,
+            "evidence_conditioned_pier": -2.6551131862314836
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    },
+    {
+      "issue": "sympy__sympy-13773",
+      "repo": "sympy/sympy",
+      "case": "f1f897f431dbc98fb38c",
+      "gold": [],
+      "rankings": {
+        "retrieval": [
+          "S02",
+          "S04",
+          "S05",
+          "S01",
+          "S03"
+        ],
+        "history_voting": [
+          "S03",
+          "S02",
+          "S04",
+          "S05",
+          "S01"
+        ],
+        "pier": [
+          "S03",
+          "S02",
+          "S04",
+          "S05",
+          "S01"
+        ],
+        "trajectory_logistic": [
+          "S03",
+          "S02",
+          "S04",
+          "S05",
+          "S01"
+        ],
+        "trajectory_boost": [
+          "S03",
+          "S02",
+          "S04",
+          "S05",
+          "S01"
+        ],
+        "centralized_once": [
+          "S04",
+          "S02",
+          "S05",
+          "S01",
+          "S03"
+        ],
+        "evidence_logistic": [
+          "S03",
+          "S01",
+          "S05",
+          "S04",
+          "S02"
+        ],
+        "evidence_support_logistic": [
+          "S01",
+          "S05",
+          "S04",
+          "S03",
+          "S02"
+        ],
+        "evidence_trajectory_boost": [
+          "S01",
+          "S03",
+          "S02",
+          "S04",
+          "S05"
+        ],
+        "evidence_support_plus_unconditioned_path": [
+          "S01",
+          "S05",
+          "S04",
+          "S03",
+          "S02"
+        ],
+        "evidence_conditioned_pier": [
+          "S01",
+          "S05",
+          "S04",
+          "S03",
+          "S02"
+        ]
+      },
+      "candidates": {
+        "S02": {
+          "scores": {
+            "evidence_logistic": -3.208561276080292,
+            "evidence_support_logistic": -3.065302910686164,
+            "evidence_trajectory_boost": -3.2121515640958895,
+            "evidence_support_plus_unconditioned_path": -3.065302910686164,
+            "evidence_conditioned_pier": -3.065302910686164
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S04": {
+          "scores": {
+            "evidence_logistic": -2.8645256496269753,
+            "evidence_support_logistic": -2.8089343329019885,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -2.8089343329019885,
+            "evidence_conditioned_pier": -2.8089343329019885
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S05": {
+          "scores": {
+            "evidence_logistic": -2.74984710747587,
+            "evidence_support_logistic": -2.7234781403072637,
+            "evidence_trajectory_boost": -3.6477699028755604,
+            "evidence_support_plus_unconditioned_path": -2.7234781403072637,
+            "evidence_conditioned_pier": -2.7234781403072637
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S01": {
+          "scores": {
+            "evidence_logistic": -2.692507836400317,
+            "evidence_support_logistic": -2.6807500440099012,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -2.6807500440099012,
+            "evidence_conditioned_pier": -2.6807500440099012
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        },
+        "S03": {
+          "scores": {
+            "evidence_logistic": -2.6581042737549856,
+            "evidence_support_logistic": -3.0455260088512466,
+            "evidence_trajectory_boost": -2.7913099444853997,
+            "evidence_support_plus_unconditioned_path": -3.0455260088512466,
+            "evidence_conditioned_pier": -3.0455260088512466
+          },
+          "unconditioned_path_llr": 0.0,
+          "conditioned_path_llr": 0.0
+        }
+      }
+    }
+  ],
+  "evaluation": "dev-folds",
+  "engineering_features": [
+    "symbols",
+    "bm25",
+    "imports"
+  ],
+  "folds": [
+    {
+      "fold": "matplotlib/matplotlib",
+      "training_issues": 5,
+      "test_issues": 5,
+      "training_positive_candidates": 4,
+      "training_positive_informative_paths": 3,
+      "test_varying_paths": 2
+    },
+    {
+      "fold": "sympy/sympy",
+      "training_issues": 5,
+      "test_issues": 5,
+      "training_positive_candidates": 3,
+      "training_positive_informative_paths": 0,
+      "test_varying_paths": 7
+    }
+  ],
+  "dev_plan_sha256": "2813b1a8233802aa747e9a5adac1395c394ceeb5b8209de88f27b448d51b6974",
+  "eval_plan_sha256": null,
+  "retrieval_value": "reciprocal rank among the original Top-5; zero if absent",
+  "conditioning": "evidence, exact total support, observed ballot mask, training-fold slot reliability"
+}

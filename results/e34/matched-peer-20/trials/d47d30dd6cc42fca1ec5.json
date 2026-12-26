@@ -1,0 +1,156 @@
+{
+  "trial": {
+    "arm": "all-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": false,
+    "mask_target": false,
+    "id": "d47d30dd6cc42fca1ec5",
+    "block": "50a326916e25760f",
+    "question": "bbh:bbh_geometric_shapes_224",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "I'm not convinced by the options provided. The path element actually draws a line, as it consists of four consecutive line segments with the same y-coordinate.\n\nANSWER: E\nREASONING: The path element consists of four consecutive line segments, which is the defining characteristic of a line.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 948817366,
+        "prompt_tokens": 209,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: H\nREASONING: The path describes a rectangle with opposite sides equal and parallel.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2115091682,
+        "prompt_tokens": 181,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: (D)\nREASONING: The SVG path element draws a kite shape with four unequal sides and two pairs of adjacent equal-length sides.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1259940919,
+        "prompt_tokens": 230,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nREASONING: The path element is a sequence of connected line segments, indicating a line rather than a closed shape.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 528521058,
+        "prompt_tokens": 243,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: H\nREASONING: The path describes a rectangle with straight lines connecting four points.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 513863350,
+        "prompt_tokens": 217,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: (D)\nREASONING: The SVG path element draws a kite shape with four unequal sides and two pairs of adjacent sides that are equal in length. The path starts at (50, 45), goes down to (77, 45), then left to (77, 33), then up to (50, 33), and finally back to (50, 45). This sequence of points forms the shape of a kite.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 992486763,
+        "prompt_tokens": 264,
+        "completion_tokens": 103,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nREASONING: The path element draws a line, as indicated by the absence of any shape-defining commands or attributes that would suggest a closed or curved shape.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1678637744,
+        "prompt_tokens": 243,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: H\nREASONING: The path describes a closed shape with opposite sides parallel and equal in length, which is a rectangle.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 734710525,
+        "prompt_tokens": 217,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "D",
+        "correct": false,
+        "raw_text": "ANSWER: (D)\nREASONING: The path starts at a point, moves horizontally to the right, then diagonally down and to the right, and finally diagonally down to the left, forming a kite shape.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 946279815,
+        "prompt_tokens": 264,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

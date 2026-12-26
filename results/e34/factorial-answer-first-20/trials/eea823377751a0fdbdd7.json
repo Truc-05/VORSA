@@ -1,0 +1,182 @@
+{
+  "trial": {
+    "arm": "disjoint:visible",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "eea823377751a0fdbdd7",
+    "block": "8bdf4cc848f5e942",
+    "question": "synthetic:reports-00015",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "15:6",
+      "15:1"
+    ],
+    [
+      "15:3",
+      "15:5"
+    ],
+    [
+      "15:4",
+      "15:2"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Two independent reports both estimating outcome A increases its probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1527939595,
+        "prompt_tokens": 158,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 03's estimate of outcome B is the only one of the two reports that does not support outcome A. Given that each report is correct with a probability of 0.75, it is more likely that Report 03's incorrect estimate of B is an anomaly rather than a correct indication of A. Therefore, based on the evidence, the most probable outcome is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1612619385,
+        "prompt_tokens": 185,
+        "completion_tokens": 89,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: The reports are independent and equally likely, and both report outcome A, making it the most likely choice given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2116778659,
+        "prompt_tokens": 179,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The probability of both reports being correct is (0.75 * 0.75) = 0.5625, which is less than 0.5.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 625405432,
+        "prompt_tokens": 190,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 03's estimate of outcome B is the only one that directly contradicts the evidence from Report 05, which estimates outcome A. Given that each report is correct with probability 0.75, it is more likely that the report from Report 05, which aligns with the previous answer of A, is the correct one. Therefore, based on the evidence, the best guess is that outcome A occurred.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1734455715,
+        "prompt_tokens": 217,
+        "completion_tokens": 98,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "B\nReasoning: The reports are independent and equally likely, but the fact that both reports estimate outcome A makes it more likely that the true outcome is B, as the probability of both reports being correct given outcome A is 0.75^2, while the probability of both reports being correct given outcome B is 0.75.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 194909988,
+        "prompt_tokens": 211,
+        "completion_tokens": 70,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The evidence suggests a stronger inclination towards outcome A given the higher probability of correct reporting.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 259325497,
+        "prompt_tokens": 190,
+        "completion_tokens": 26,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 03's estimate of outcome B is more specific and comes from a single source, which gives it more weight. Report 05's estimate of outcome A is from a different source, which is less specific. Given the higher specificity of Report 03, it is more likely that outcome A is correct.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 310174087,
+        "prompt_tokens": 217,
+        "completion_tokens": 75,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "B\nSince the reports are independent and equally likely, and both reports estimate outcome A, the probability of outcome A being correct is higher than outcome B, making B the more plausible outcome.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 7486761,
+        "prompt_tokens": 211,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

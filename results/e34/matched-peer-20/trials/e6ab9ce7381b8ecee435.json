@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "e6ab9ce7381b8ecee435",
+    "block": "f1150238d865a09d",
+    "question": "bbh:bbh_date_understanding_228",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: (E) 04/12/1986\nREASONING: One week from Apr 10, 1985, is Apr 17, 1985, plus seven days makes Apr 12, 1986.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1240695911,
+        "prompt_tokens": 170,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "ANSWER: (E)\nREASONING: Jane's appointment is 3 days after Apr 10, 1985, which would be Apr 13, 1985. One week from today (Apr 10, 1985) would be Apr 17, 1985. Therefore, one week from today is 04/17/1985, which corresponds to option (D). However, since the question asks for the date one week from today in the given options, and the correct date is Apr 17, 1985, the closest and correct option provided is (E) 04/12/1986, which seems to be a typo or error in the options. The correct option based on the calculation should be (D). Given the options, (E) is the closest to the correct answer 04/17/1985, but it's not accurate.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 471753909,
+        "prompt_tokens": 220,
+        "completion_tokens": 211,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nReasoning: Since today is Apr 10, 1985, adding 3 days makes it Apr 13, 1985, and then adding 7 days makes it Apr 20, 1985, which matches option (A).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1607948275,
+        "prompt_tokens": 190,
+        "completion_tokens": 53,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: One week from Apr 10, 1985, is Apr 17, 1985.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 864495212,
+        "prompt_tokens": 204,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "ANSWER: E\nREASONING: Jane's appointment is 3 days after Apr 10, 1985, which would be Apr 13, 1985. One week from today (Apr 10, 1985) would be Apr 17, 1985. Therefore, the correct option is E.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 171077193,
+        "prompt_tokens": 253,
+        "completion_tokens": 80,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nREASONING: Since today is Apr 10, 1985, and Jane's appointment will be 3 days later, it must be Apr 13, 1985, which is one week from Apr 10, 1985.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1050057923,
+        "prompt_tokens": 223,
+        "completion_tokens": 53,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "ANSWER: E\nREASONING: One week from Apr 10, 1985, is Apr 17, 1985, plus one more day makes Apr 12, 1986.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1733869627,
+        "prompt_tokens": 202,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "ANSWER: E\nREASONING: Jane's appointment is 3 days after April 10, 1985, which would be April 13, 1985. One week from today (April 10, 1985) is April 17, 1985. Therefore, the date one week from today is 04/17/1985, which corresponds to option (D).",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1619620256,
+        "prompt_tokens": 252,
+        "completion_tokens": 99,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nREASONING: Since today is Apr 10, 1985, and Jane's appointment is 3 days later, it will be on Apr 13, 1985, which is one week from Apr 10, 1985.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 74028757,
+        "prompt_tokens": 222,
+        "completion_tokens": 53,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

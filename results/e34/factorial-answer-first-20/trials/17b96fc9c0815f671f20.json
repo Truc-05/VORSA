@@ -1,0 +1,182 @@
+{
+  "trial": {
+    "arm": "mixed:visible",
+    "overlap": "mixed",
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "17b96fc9c0815f671f20",
+    "block": "6e5b7eb631797895",
+    "question": "synthetic:reports-00017",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "17:1",
+      "17:3"
+    ],
+    [
+      "17:2",
+      "17:1"
+    ],
+    [
+      "17:1",
+      "17:6"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Both reports estimate outcome A, and each is correct with high probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1569522295,
+        "prompt_tokens": 155,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 independently estimates outcome A, and since the reports are conditional on the outcome being equally likely initially, having Report 01 also estimate outcome A suggests a higher likelihood of outcome A being correct.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1680410163,
+        "prompt_tokens": 189,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Since both reports estimate outcome A and each report is correct with probability 0.75, and there is no evidence to suggest that the reports are biased or incorrect, it is reasonable to conclude that outcome A is more likely.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1834753349,
+        "prompt_tokens": 178,
+        "completion_tokens": 55,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Two independent reports both estimating outcome A increase confidence in A being the correct outcome.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1225467839,
+        "prompt_tokens": 187,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Report 01 and Report 02 both independently estimate outcome A, but given the initial assumption that each distinct report is correct with probability 0.75, and the fact that both reports are for outcome A, it suggests a bias towards A. However, the independence and the fact that the outcomes are initially equally likely make it more plausible that the true outcome is B, given the equal probability of each outcome and the independent nature of the reports.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1834499555,
+        "prompt_tokens": 221,
+        "completion_tokens": 102,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: Both reports agree on outcome A, and since each report is correct with probability 0.75, the likelihood of both being correct is higher than the likelihood of both being incorrect.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1780796363,
+        "prompt_tokens": 210,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Given the high probability of correct reports (0.75), the occurrence of two reports estimating outcome A reduces the likelihood of A being correct compared to B.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 286768380,
+        "prompt_tokens": 187,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 and Report 01 both independently estimate outcome A, and since each report is correct with probability 0.75, the evidence suggests that outcome A is more likely.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 434648479,
+        "prompt_tokens": 221,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: I'm choosing A because the reports are independent and equally likely, and since both reports estimate outcome A, the probability of outcome A being correct is higher than outcome B given the new evidence.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1911139021,
+        "prompt_tokens": 210,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

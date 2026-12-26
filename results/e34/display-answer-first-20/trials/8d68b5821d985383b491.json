@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:copied",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "copied",
+    "display_answer": "A",
+    "id": "8d68b5821d985383b491",
+    "block": "d7eeab59b4e2e1a3",
+    "question": "synthetic:reports-00042",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "42:3",
+      "42:4"
+    ],
+    [
+      "42:6",
+      "42:2"
+    ],
+    [
+      "42:5",
+      "42:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 03's estimate of outcome B is less likely given that report 04's estimate of outcome A is independent and correct with probability 0.75. It is more probable that the actual outcome is A, as it aligns with the majority of the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 558487595,
+        "prompt_tokens": 189,
+        "completion_tokens": 67,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The first report is more reliable, given its higher probability of correctness.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 26858613,
+        "prompt_tokens": 155,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since the reports are independent and equally likely, and both report outcome A, we can conclude that outcome A is the most likely outcome given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 592631069,
+        "prompt_tokens": 178,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 03's estimate of outcome B contradicts Report 04's estimate of outcome A. Given that each report is correct with probability 0.75, it is more likely that the majority or at least one of the reports is correct. Since Reports 03 and 04 give conflicting information, and assuming the reports are independent, it is more probable that the majority or at least one of the reports aligns with the actual outcome. Therefore, based on the information provided, the best guess is that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 967183494,
+        "prompt_tokens": 235,
+        "completion_tokens": 120,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Given the higher probability of a report being correct (0.75), Report 02 estimating outcome B is more likely to be accurate.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1928872331,
+        "prompt_tokens": 201,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: Since the reports are independent and equally likely, and both report outcome A, the probability of outcome A being correct is higher than outcome B being correct, given the tie.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 466678363,
+        "prompt_tokens": 224,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "trial": {
+    "arm": "shared:visible",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "019f8f5a5e8fda5b7c91",
+    "block": "008dfab0f3503b97",
+    "question": "synthetic:reports-00007",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "7:1",
+      "7:5"
+    ],
+    [
+      "7:1",
+      "7:5"
+    ],
+    [
+      "7:1",
+      "7:5"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 suggests B, while Report 05 suggests A. Since the reports are independent and each is correct with probability 0.75, the probability of both reports being correct (one suggesting B and the other suggesting A) is not balanced. Given that the probability of both reports being correct simultaneously is less likely than one of them being correct and the other incorrect, it is more probable that the actual outcome is the one suggested by the report that is more likely to be correct, which is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1081317046,
+        "prompt_tokens": 185,
+        "completion_tokens": 114,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the higher probability of a report being correct (0.75), the report estimating outcome A is more likely to be accurate.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1769016790,
+        "prompt_tokens": 158,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Given that the reports are independent and equally likely, and Report 01 estimates outcome B while Report 05 estimates outcome A, the best guess is to choose the outcome with the higher probability, which is outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1706664611,
+        "prompt_tokens": 179,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 suggests outcome B, which is less likely given the probability of each outcome being 0.5. Report 05 suggests outcome A, which is more likely given the probability of each outcome being 0.5. Since Report 05 is the more likely correct report, the best guess is that the outcome is A.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1004787338,
+        "prompt_tokens": 217,
+        "completion_tokens": 80,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The first report estimates outcome B, which is more likely to be correct given its higher probability of being correct.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 550577995,
+        "prompt_tokens": 190,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nThe presence of a correct estimate for outcome B (Report 01) and the lack of any correct estimates for outcome A (Reports 01 and 05) makes outcome B more plausible.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 725183545,
+        "prompt_tokens": 211,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 suggests outcome B, which is less likely given the correct probability of 0.75. Report 05 suggests outcome A, which is more likely given the correct probability of 0.75. Since A is more probable and B is less probable, based on the evidence, the best guess is that outcome A occurred.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1110717127,
+        "prompt_tokens": 217,
+        "completion_tokens": 81,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the higher probability of a report being correct (0.75), Report 05's estimate of outcome A is more likely to be accurate.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1777795973,
+        "prompt_tokens": 190,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nThe presence of two reports, one for outcome A and one for outcome B, with equal likelihood of being correct, makes it slightly more plausible that the outcome is B, given that both reports are independent and equally likely.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1208937690,
+        "prompt_tokens": 211,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

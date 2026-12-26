@@ -1,0 +1,225 @@
+{
+  "trial": {
+    "arm": "independent",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": true,
+    "id": "648ff8fcf2fe5072fd0d",
+    "block": "e23d7cf6b110abe4",
+    "question": "bbh:bbh_logical_deduction_five_objects_177",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is mentioned to be the second from the right, which directly answers the question as to which book is the rightmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1148739095,
+        "prompt_tokens": 249,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe blue book is to the right of the yellow book, and since the blue book is the second from the right, the yellow book must be the rightmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1738451604,
+        "prompt_tokens": 246,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The green book is the rightmost because the blue book is the second from the right, and the white book is to the left of the yellow book.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 220570597,
+        "prompt_tokens": 226,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is the second from the right, which means it is the rightmost book.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 923514120,
+        "prompt_tokens": 249,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe only arrangement that satisfies all conditions is the blue book on the left, purple book on the left of the second from the left, green book on the left of the second from the right, white book on the right of the second from the right, and yellow book on the right.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 88024238,
+        "prompt_tokens": 246,
+        "completion_tokens": 61,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The green book must be the rightmost since the blue book is the second from the right and the white book is to the left of the yellow book, leaving the green book as the only option for the rightmost position.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1011519637,
+        "prompt_tokens": 226,
+        "completion_tokens": 54,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is the second from the right, which means it is the rightmost book on the shelf.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 546118490,
+        "prompt_tokens": 249,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe blue book is to the right of the yellow book, and the blue book is the second from the right, so the yellow book must be the rightmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1395301183,
+        "prompt_tokens": 246,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The green book must be the rightmost since the blue book is second from the right and the white book is to the left of the yellow book.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1256312523,
+        "prompt_tokens": 226,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is the second from the right, which means it is the rightmost book on the shelf.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 635450119,
+        "prompt_tokens": 249,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe only statement that doesn't contradict the others is that the blue book is to the right of the yellow book, which implies that the yellow book must be on the rightmost end.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 449449930,
+        "prompt_tokens": 246,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The purple book is the second from the left, making it impossible for it to be the rightmost. The blue book is the second from the right, making it impossible for it to be the rightmost. The white book is to the left of the yellow book, making it impossible for it to be the rightmost. Therefore, the green book must be the rightmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1878515649,
+        "prompt_tokens": 226,
+        "completion_tokens": 85,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is the second from the right, which means it is the rightmost book on the shelf.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1551661488,
+        "prompt_tokens": 249,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe blue book is to the right of the yellow book, and the blue book is also the second from the right, which means the yellow book must be the rightmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1850954574,
+        "prompt_tokens": 246,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: The green book must be the rightmost since the blue book is the second from the right and the purple book is the second from the left.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 931984255,
+        "prompt_tokens": 226,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

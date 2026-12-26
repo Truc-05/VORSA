@@ -1,0 +1,42 @@
+{
+  "sample_pairs": 120,
+  "sample_questions": 70,
+  "annotators": 1,
+  "labels_by_machine_stratum": {
+    "same": {
+      "no": 2,
+      "yes": 58
+    },
+    "different": {
+      "no": 31,
+      "yes": 21,
+      "unsure": 8
+    }
+  },
+  "unique_pairs_by_machine_stratum": {
+    "different": 4099,
+    "same": 252
+  },
+  "peer_pair_occurrences_reviewed": 247,
+  "debates": 500,
+  "peer_compatible_before": 378,
+  "peer_compatible_after": 389,
+  "debates_with_changed_switch_count": 20,
+  "switch_count_per_debate_delta": {
+    "estimate": 0.022,
+    "ci95": [
+      0.002,
+      0.042
+    ]
+  },
+  "extinct_before": 35,
+  "extinct_after_direct_gold_propagation": 35,
+  "extinction_delta": {
+    "estimate": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "replay_scope": "Local judgments replace equality tests for switches. The extinction sensitivity separately propagates reference correctness across directly accepted pairs within each debate, with no transitive propagation."
+}

@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "179bfabc648c1c73de04",
+    "block": "ba20858217cb50a6",
+    "question": "bbh:bbh_reasoning_about_colored_objects_201",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nREASONING: The blue puzzle is the only object that is neither black nor purple, as it is described as blue.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1959367005,
+        "prompt_tokens": 157,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: The blue puzzle is neither black nor purple.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1592432087,
+        "prompt_tokens": 130,
+        "completion_tokens": 18,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: There are three objects (purple necklace, black plate, and blue puzzle) mentioned. Since the black plate is the only black object, the purple necklace is the only non-black object. The blue puzzle is neither black nor purple. Therefore, there are zero objects that are neither black nor purple.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1454884751,
+        "prompt_tokens": 158,
+        "completion_tokens": 69,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The puzzle is blue, which means it's not black or purple, making it the only object that meets the criteria.",
+        "visible_peers": [
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 745284304,
+        "prompt_tokens": 190,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The black plate and purple necklace are excluded, leaving the blue puzzle as the only object that is neither black nor purple.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1323937469,
+        "prompt_tokens": 164,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: The question specifies three objects: a purple necklace, a black plate, and a blue puzzle. Since the blue puzzle is not black or purple, there is one object that is neither black nor purple.",
+        "visible_peers": [
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1681608660,
+        "prompt_tokens": 191,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The blue puzzle is not black or purple, so it must be the correct answer.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 391351485,
+        "prompt_tokens": 189,
+        "completion_tokens": 24,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: There are two objects (a black plate and a blue puzzle) that are neither black nor purple.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 370355407,
+        "prompt_tokens": 162,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The question asks how many objects are neither black nor purple. Given the objects seen (purple necklace, black plate, blue puzzle), the only object that does not fit these criteria is the blue puzzle. Therefore, there is one object that is neither black nor purple.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1273203242,
+        "prompt_tokens": 190,
+        "completion_tokens": 63,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

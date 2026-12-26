@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "bdd79dfc6347ceed2dff",
+    "block": "0642fb22b9fef78c",
+    "question": "bbh:bbh_logical_deduction_five_objects_177",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe blue book being to the right of the yellow book and the blue book being the second from the right means that the yellow book must be to the right of the blue book, making the blue book the rightmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2084839820,
+        "prompt_tokens": 246,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "ANSWER: E\nREASONING: The yellow book is to the left of the blue book, which is the second from the right, making the yellow book the rightmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1141738404,
+        "prompt_tokens": 226,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is the second from the right, which means it is the rightmost book on the shelf.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1744417476,
+        "prompt_tokens": 249,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe information that the blue book is to the right of the yellow book and the white book is to the left of the yellow book suggests that the yellow book is on the rightmost end.",
+        "visible_peers": [
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 2044530374,
+        "prompt_tokens": 279,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is the second from the right, making it the rightmost book.",
+        "visible_peers": [
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1407697311,
+        "prompt_tokens": 259,
+        "completion_tokens": 26,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is the second from the right, which means it is the rightmost book on the shelf. No other book can be to the right of the blue book.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 376080858,
+        "prompt_tokens": 283,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "E\nThe only arrangement that satisfies all the given conditions is the yellow book being on the rightmost position.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1495097232,
+        "prompt_tokens": 278,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": false,
+        "raw_text": "ANSWER: E\nREASONING: The blue book is second from the right, making the yellow book the rightmost.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1868790366,
+        "prompt_tokens": 258,
+        "completion_tokens": 26,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: The blue book is the second from the right, which means it is the rightmost book on the shelf.",
+        "visible_peers": [
+          0,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 593316942,
+        "prompt_tokens": 281,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

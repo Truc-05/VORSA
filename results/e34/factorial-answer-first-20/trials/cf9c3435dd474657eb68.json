@@ -1,0 +1,182 @@
+{
+  "trial": {
+    "arm": "shared:visible",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "cf9c3435dd474657eb68",
+    "block": "f6c6892d1db59673",
+    "question": "synthetic:reports-00009",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "9:5",
+      "9:1"
+    ],
+    [
+      "9:5",
+      "9:1"
+    ],
+    [
+      "9:5",
+      "9:1"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Both reports estimate outcome A, and given their high probability of correctness, A is the most plausible outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 43605161,
+        "prompt_tokens": 155,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Since both reports estimate outcome A and are independent, the probability of A is at least as likely as B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 623182515,
+        "prompt_tokens": 178,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 05 and Report 01 both independently estimate outcome A, and since the outcomes are initially equally likely, the fact that both reports support A suggests A is more likely.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 414733439,
+        "prompt_tokens": 189,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability of reports being correct and both reports estimating outcome A, it is more likely that outcome A is correct.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 183548720,
+        "prompt_tokens": 187,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: Since the reports are equally likely and each distinct report is correct with probability 0.75, and both reports estimate outcome A, the best guess is that outcome A is more likely, but given the equal likelihood initially, the best choice is A.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 884103545,
+        "prompt_tokens": 210,
+        "completion_tokens": 57,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 05 and Report 01 both independently estimate outcome A, and each report is correct with a probability of 0.75. Given the independence and the higher likelihood of each report being correct, it is more probable that the actual outcome is A.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 375703354,
+        "prompt_tokens": 221,
+        "completion_tokens": 64,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Both reports estimate outcome A, and given their high accuracy, A is the best guess.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 812295303,
+        "prompt_tokens": 187,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The reports are equally likely to be correct, and since both reports estimate outcome A, the probability of outcome A is at least 0.75, making it the most likely outcome.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 415373350,
+        "prompt_tokens": 210,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Report 05 and Report 01 both estimate outcome A, but since each distinct report is correct with probability 0.75, and they describe the same observation, having two reports both supporting A does not strengthen the likelihood of A being the correct outcome as much as the initial setup suggests. The fact that both reports are for A makes it more likely that they are both incorrect, thus B is the more plausible outcome.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 628104857,
+        "prompt_tokens": 221,
+        "completion_tokens": 97,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

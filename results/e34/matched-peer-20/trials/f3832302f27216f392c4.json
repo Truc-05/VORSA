@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "f3832302f27216f392c4",
+    "block": "6e75651ed940fb3f",
+    "question": "strategyqa:strategyqa_251",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: Argon is an inert gas and cannot be metabolized by organisms, including humans, to be \"chewed\" or digested.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2048764363,
+        "prompt_tokens": 108,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nReasoning: Argon is an inert gas, and as such, it is not digestible or chewable by humans.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 943921663,
+        "prompt_tokens": 100,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: No\nREASONING: Argon is a noble gas and cannot be chewed as it is not a solid or liquid at room temperature.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1173855275,
+        "prompt_tokens": 78,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Argon is an inert noble gas and cannot be metabolized or digested by animals, including humans.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1546572051,
+        "prompt_tokens": 140,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nREASONING: Argon is an inert gas, and humans can safely ingest air, which contains argon, without any adverse effects.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 649497412,
+        "prompt_tokens": 132,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Argon is an inert gas and cannot be chewed as it does not dissolve in water or interact with biological tissues in a way that would be digestible.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 337689095,
+        "prompt_tokens": 110,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Argo is not a food item, and it is an inert gas that cannot be consumed or chewed.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 141423695,
+        "prompt_tokens": 140,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: Argon is an inert gas, and humans do not have the necessary biological processes to break down or process argon in a way that would allow it to be \"chewed\".",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 928540971,
+        "prompt_tokens": 132,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Argon is a noble gas and is chemically inert, making it impossible for it to be chewed as it does not have a solid, chewable form.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1744548773,
+        "prompt_tokens": 110,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

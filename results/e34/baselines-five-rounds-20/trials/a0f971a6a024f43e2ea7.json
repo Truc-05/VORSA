@@ -1,0 +1,261 @@
+{
+  "trial": {
+    "arm": "debate",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "a0f971a6a024f43e2ea7",
+    "block": "ff17f4a7d111341e",
+    "question": "bbh:bbh_tracking_shuffled_objects_three_objects_83",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nREASONING: After the first swap, Claire becomes the center midfielder, then after the second swap, Claire becomes the left midfielder, and finally, after the third swap, Claire becomes the left winger again.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1852378695,
+        "prompt_tokens": 212,
+        "completion_tokens": 45,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Each player swaps positions with the other two in sequence, and since each swap returns the players to their original positions, Claire remains in her original position as a left winger.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1450017866,
+        "prompt_tokens": 213,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: (B) left midfielder\nREASONING: Claire ends up in the position of left midfielder after all the swaps.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 674038402,
+        "prompt_tokens": 185,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The initial trade between Alice and Claire, followed by the trade between Claire and Bob, and finally the trade between Bob and Alice, means that Claire has never been in the center midfielder position and is therefore not playing center midfielder.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1829485911,
+        "prompt_tokens": 245,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Each player swap positions in a sequence that ultimately returns them to their original positions. Alice, Bob, and Claire start in different positions and swap positions in a cycle. After three swaps, they return to their initial assignments. Therefore, Claire, who started as the left winger, will end as the left winger.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 817435495,
+        "prompt_tokens": 246,
+        "completion_tokens": 72,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Bob ends up as left midfielder after all the swaps.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 861559273,
+        "prompt_tokens": 219,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The initial positions are Alice (center midfielder), Bob (left midfielder), and Claire (left winger), and after the trades, Claire cannot end up as center midfielder because she started as left winger and swapped with Alice, and then swapped with Bob.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1766461457,
+        "prompt_tokens": 244,
+        "completion_tokens": 56,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Each player swap positions in a sequence that returns them to their original positions. Alice, Bob, and Claire start in different positions and swap places in a cyclic manner, meaning Claire, who started as a left winger, will end up in the same position at the start.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2022845342,
+        "prompt_tokens": 245,
+        "completion_tokens": 64,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Claire ends up in the center midfielder position after the final swap.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1316242905,
+        "prompt_tokens": 217,
+        "completion_tokens": 22,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: The correct answer is A, as Claire was initially assigned to left winger and swapped positions with Alice, then with Bob, so she can't be playing center midfielder.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1837148508,
+        "prompt_tokens": 244,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: After each player swaps positions, Claire will end up in the position she started in, which is left winger.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 579510843,
+        "prompt_tokens": 245,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Claire ends up in the left winger position after all the swaps.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 2090312601,
+        "prompt_tokens": 217,
+        "completion_tokens": 22,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since Claire is now playing left midfielder, and Bob was playing left midfielder before trading positions with Claire, Bob must have been playing center midfielder before the first trade.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 470980359,
+        "prompt_tokens": 244,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: Each swap returns the players to their original positions. Since the swaps do not change the overall team structure, Claire will still be playing the left winger at the end of the match.",
+        "visible_peers": [
+          0,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1131073452,
+        "prompt_tokens": 245,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: After all the swaps, Alice ends up as left midfielder.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 29959638,
+        "prompt_tokens": 217,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

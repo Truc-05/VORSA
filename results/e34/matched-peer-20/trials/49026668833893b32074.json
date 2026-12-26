@@ -1,0 +1,169 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "49026668833893b32074",
+    "block": "2f7e6c070ae161e2",
+    "question": "strategyqa:strategyqa_280",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nReasoning: Fair trade certification ensures that the laptop's production and supply chain meet social and environmental standards, making it a responsible choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 171021134,
+        "prompt_tokens": 102,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "No\nREASONING: Fair trade certification applies to products like coffee, chocolate, and clothing, not to electronics like laptops.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1683592238,
+        "prompt_tokens": 110,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: Yes\nREASONING: Fair trade laptops exist and can be purchased, similar to other consumer electronics.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 873245271,
+        "prompt_tokens": 80,
+        "completion_tokens": 24,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "No\nREASONING: The original answer \"yes\" was based on incomplete information, but with no additional details provided, it's impossible to confirm the availability of fair trade laptops.",
+        "visible_peers": [
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1617108424,
+        "prompt_tokens": 135,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "NO\nREASONING: Fair trade certification applies to goods like coffee, chocolate, and clothing, not to electronics like laptops.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1668808173,
+        "prompt_tokens": 144,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Fair trade certifications typically apply to agricultural products and ethical labor practices, not electronics.",
+        "visible_peers": [
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 140628509,
+        "prompt_tokens": 113,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "YES\nREASONING: This answer is possible if the laptop is sourced from a reputable fair trade organization that ensures the laptop's production and supply chain meet fair trade standards.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 963790281,
+        "prompt_tokens": 134,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Fair trade certification typically applies to products like coffee, chocolate, and clothing, not to electronics like laptops. There is no fair trade certification for electronics as it does not align with the certification's focus on labor practices and environmental sustainability in the manufacturing process.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 184355894,
+        "prompt_tokens": 142,
+        "completion_tokens": 60,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "ANSWER: yes\nREASONING: Fair trade laptops can be purchased from retailers that certify their products as fair trade.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 2005495316,
+        "prompt_tokens": 112,
+        "completion_tokens": 25,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

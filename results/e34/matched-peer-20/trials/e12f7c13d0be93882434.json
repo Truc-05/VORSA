@@ -1,0 +1,156 @@
+{
+  "trial": {
+    "arm": "all-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": false,
+    "mask_target": false,
+    "id": "e12f7c13d0be93882434",
+    "block": "5f47affcb710c30c",
+    "question": "strategyqa:strategyqa_115",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: No\nREASONING: Queen Elizabeth The Queen Mother and her daughter Elizabeth II did not share a name with any Tudor queen.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 499986706,
+        "prompt_tokens": 86,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "Yes\nThe Queen Mother and her daughter, Elizabeth II, share a name with the Tudor queen, Elizabeth I, but the question is ambiguous as it does not specify which Tudor queen is being referred to.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1043541686,
+        "prompt_tokens": 114,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "no\nREASONING: Queen Elizabeth The Queen Mother and her daughter both have the name Elizabeth, but there is no Tudor queen named Elizabeth.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 140982590,
+        "prompt_tokens": 115,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "ANSWER: yes\nREASONING: Queen Elizabeth The Queen Mother and her daughter, Princess Elizabeth, share the name Elizabeth with Elizabeth I, a Tudor queen.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1429465271,
+        "prompt_tokens": 120,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "No.\nReasoning: Queen Elizabeth The Queen Mother was the wife of King George VI, not a Tudor queen, and Queen Elizabeth II is her daughter, not a Tudor queen either.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 663320337,
+        "prompt_tokens": 148,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: Queen Elizabeth The Queen Mother and her daughter share the name Elizabeth, which is a common name, but there is no known Tudor queen named Elizabeth.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 447305985,
+        "prompt_tokens": 149,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: No\nREASONING: Queen Elizabeth The Queen Mother and her daughter did not share a name with any Tudor queen.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 191327613,
+        "prompt_tokens": 120,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nReasoning: Queen Elizabeth The Queen Mother was indeed the mother of Queen Elizabeth II, and the Tudor queen was Elizabeth I, so they share a name.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1518841442,
+        "prompt_tokens": 148,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: Queen Elizabeth The Queen Mother and her daughter both share the name Elizabeth, but this does not indicate a connection to Tudor queens, as Elizabeth I and her mother Anne Bole were not directly related to the Tudor era.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 328066525,
+        "prompt_tokens": 149,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

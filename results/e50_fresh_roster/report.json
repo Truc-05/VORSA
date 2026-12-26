@@ -1,0 +1,601 @@
+{
+  "plan_sha256": "b0a9f344c97fdc68ca602904394ae1452853b3b700f7b04b14738822cd4cfb34",
+  "test_cases": 32,
+  "calibration_questions": 32,
+  "benchmarks": [
+    "aqua",
+    "bbh",
+    "commonsenseqa",
+    "mmlu"
+  ],
+  "target_roster": "E_orig",
+  "budgets": {
+    "0": {
+      "debates": 32,
+      "questions": 32,
+      "top1": {
+        "pier": {
+          "estimate": 0.5,
+          "ci95": [
+            0.3125,
+            0.65625
+          ]
+        },
+        "round_counts": {
+          "estimate": 0.5,
+          "ci95": [
+            0.3125,
+            0.65625
+          ]
+        },
+        "trajectory_logistic": {
+          "estimate": 0.3125,
+          "ci95": [
+            0.15625,
+            0.46875
+          ]
+        },
+        "trajectory_boost": {
+          "estimate": 0.375,
+          "ci95": [
+            0.21875,
+            0.53125
+          ]
+        },
+        "competence_weighted": {
+          "estimate": 0.46875,
+          "ci95": [
+            0.28125,
+            0.625
+          ]
+        }
+      },
+      "pier_top1_minus": {
+        "round_counts": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "trajectory_logistic": {
+          "estimate": 0.1875,
+          "ci95": [
+            0.0,
+            0.375
+          ]
+        },
+        "trajectory_boost": {
+          "estimate": 0.125,
+          "ci95": [
+            0.0,
+            0.28125
+          ]
+        },
+        "competence_weighted": {
+          "estimate": 0.03125,
+          "ci95": [
+            0.0,
+            0.09375
+          ]
+        }
+      },
+      "same_total": {
+        "pairs": 12,
+        "questions": 6,
+        "concordance": {
+          "pier": {
+            "estimate": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "round_counts": {
+            "estimate": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "pier_minus": {
+          "round_counts": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.25,
+            "ci95": [
+              -0.08333333333333333,
+              0.5
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.25,
+            "ci95": [
+              -0.08333333333333333,
+              0.5
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "change_from_zero_labels": {
+          "pier": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "round_counts": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "same_round_counts": {
+        "pairs": 12,
+        "questions": 6,
+        "concordance": {
+          "pier": {
+            "estimate": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "round_counts": {
+            "estimate": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "pier_minus": {
+          "round_counts": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.25,
+            "ci95": [
+              -0.08333333333333333,
+              0.5
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.25,
+            "ci95": [
+              -0.08333333333333333,
+              0.5
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "change_from_zero_labels": {
+          "pier": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "round_counts": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "training_debates": 6200
+    },
+    "32": {
+      "debates": 32,
+      "questions": 32,
+      "top1": {
+        "pier": {
+          "estimate": 0.375,
+          "ci95": [
+            0.21875,
+            0.53125
+          ]
+        },
+        "round_counts": {
+          "estimate": 0.5,
+          "ci95": [
+            0.3125,
+            0.65625
+          ]
+        },
+        "trajectory_logistic": {
+          "estimate": 0.3125,
+          "ci95": [
+            0.15625,
+            0.46875
+          ]
+        },
+        "trajectory_boost": {
+          "estimate": 0.375,
+          "ci95": [
+            0.21875,
+            0.53125
+          ]
+        },
+        "competence_weighted": {
+          "estimate": 0.40625,
+          "ci95": [
+            0.25,
+            0.5625
+          ]
+        }
+      },
+      "pier_top1_minus": {
+        "round_counts": {
+          "estimate": -0.125,
+          "ci95": [
+            -0.28125,
+            0.0
+          ]
+        },
+        "trajectory_logistic": {
+          "estimate": 0.0625,
+          "ci95": [
+            -0.0625,
+            0.1875
+          ]
+        },
+        "trajectory_boost": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "competence_weighted": {
+          "estimate": -0.03125,
+          "ci95": [
+            -0.09375,
+            0.0
+          ]
+        }
+      },
+      "same_total": {
+        "pairs": 12,
+        "questions": 6,
+        "concordance": {
+          "pier": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "round_counts": {
+            "estimate": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          }
+        },
+        "pier_minus": {
+          "round_counts": {
+            "estimate": -0.25,
+            "ci95": [
+              -0.5,
+              0.08333333333333333
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "change_from_zero_labels": {
+          "pier": {
+            "estimate": -0.25,
+            "ci95": [
+              -0.5,
+              0.08333333333333333
+            ]
+          },
+          "round_counts": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "competence_weighted": {
+            "estimate": -0.25,
+            "ci95": [
+              -0.5,
+              0.08333333333333333
+            ]
+          }
+        }
+      },
+      "same_round_counts": {
+        "pairs": 12,
+        "questions": 6,
+        "concordance": {
+          "pier": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "round_counts": {
+            "estimate": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.25,
+            "ci95": [
+              0.0,
+              0.5833333333333334
+            ]
+          }
+        },
+        "pier_minus": {
+          "round_counts": {
+            "estimate": -0.25,
+            "ci95": [
+              -0.5,
+              0.08333333333333333
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "competence_weighted": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "change_from_zero_labels": {
+          "pier": {
+            "estimate": -0.25,
+            "ci95": [
+              -0.5,
+              0.08333333333333333
+            ]
+          },
+          "round_counts": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_logistic": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "trajectory_boost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "competence_weighted": {
+            "estimate": -0.25,
+            "ci95": [
+              -0.5,
+              0.08333333333333333
+            ]
+          }
+        }
+      },
+      "training_debates": 6296
+    }
+  },
+  "generation": {
+    "plan_sha256": "b0a9f344c97fdc68ca602904394ae1452853b3b700f7b04b14738822cd4cfb34",
+    "ollama": "http://localhost:11434",
+    "model_digests": {
+      "qwen2.5:3b-instruct": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "phi4-mini:latest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+    }
+  },
+  "primary": "concordance on identical round counts; compare trajectory logistic",
+  "scope": "small fixed fresh-archive-question check; calibration uses archived transcripts"
+}

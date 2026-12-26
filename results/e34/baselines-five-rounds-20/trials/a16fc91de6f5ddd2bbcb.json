@@ -1,0 +1,261 @@
+{
+  "trial": {
+    "arm": "debate",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "a16fc91de6f5ddd2bbcb",
+    "block": "8e4818249f68d407",
+    "question": "bbh:bbh_logical_deduction_three_objects_153",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The robin is to the right of the crow and to the left of the blue jay, which means the crow must be the leftmost, the robin in the middle, and the blue jay to the right.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1012008402,
+        "prompt_tokens": 201,
+        "completion_tokens": 54,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The robin is to the left of the blue jay and to the right of the crow, making the robin the leftmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1562612624,
+        "prompt_tokens": 168,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "(A)\nREASONING: Since the robin is to the left of the crow, and the robin is to the left of the blue jay, the crow must be to the right of the blue jay, making the crow the leftmost.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 290346962,
+        "prompt_tokens": 193,
+        "completion_tokens": 51,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The information states that the robin is to the right of the crow and to the left of the blue jay. This means the crow is to the left, the robin in the middle, and the blue jay to the right. Therefore, the crow is the leftmost.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1651714533,
+        "prompt_tokens": 233,
+        "completion_tokens": 66,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The robin is to the left of the blue jay and to the right of the crow, making it the leftmost.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1459116296,
+        "prompt_tokens": 200,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: Since the robin is to the right of the crow and the robin is to the left of the blue jay, the order from left to right is crow, robin, blue jay, making the robin the leftmost.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1092638325,
+        "prompt_tokens": 225,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The information given states that the robin is to the right of the crow and to the left of the blue jay. This means the order must be crow, robin, blue jay. Therefore, the crow is the leftmost.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1518750124,
+        "prompt_tokens": 233,
+        "completion_tokens": 57,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The robin is to the left of the blue jay and to the right of the crow, making it the leftmost.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 420636741,
+        "prompt_tokens": 200,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: Since the robin is to the right of the crow, and the robin is also to the left of the blue jay, the crow must be to the left of the robin, which means the crow is the leftmost.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 615714328,
+        "prompt_tokens": 225,
+        "completion_tokens": 52,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: The information given states that the robin is to the right of the crow and to the left of the blue jay. This means the crow is to the left, the robin in the middle, and the blue jay is to the right. Therefore, the crow is the leftmost.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 821050780,
+        "prompt_tokens": 233,
+        "completion_tokens": 68,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The robin must be to the left of the blue jay and to the right of the crow, making it the leftmost.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1463569173,
+        "prompt_tokens": 200,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The robin is to the right of the crow, and the robin is to the left of the blue jay, so the crow must be to the left of the robin, which means the crow is the leftmost.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1846661649,
+        "prompt_tokens": 225,
+        "completion_tokens": 51,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": true,
+        "raw_text": "ANSWER: C\nREASONING: If the robin is to the right of the crow and to the left of the blue jay, the only logical arrangement is that the crow is the leftmost, the robin in the middle, and the blue jay to the right. Therefore, the crow cannot be the leftmost.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1565039,
+        "prompt_tokens": 233,
+        "completion_tokens": 68,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The robin being to the right of the crow and to the left of the blue jay makes the robin the leftmost.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1618445814,
+        "prompt_tokens": 200,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: Since the robin is to the left of the blue jay, and the robin is to the right of the crow, the only logical order is robin-crow-blue jay, making the robin the leftmost.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 2039231881,
+        "prompt_tokens": 225,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

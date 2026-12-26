@@ -1,0 +1,1843 @@
+{
+  "split": "dev",
+  "plan_sha256": "2813b1a8233802aa747e9a5adac1395c394ceeb5b8209de88f27b448d51b6974",
+  "audit": {
+    "issues": 10,
+    "repositories": 2,
+    "shortlist_candidates": 50,
+    "observed_candidates": 15,
+    "unvoted_candidates": 35,
+    "shortlist_hits": 7,
+    "retrieval_hit_at_1": 4,
+    "oracle_maximum_additional_hit_at_1": 3,
+    "gold_ever_nominated": 4,
+    "history_only_hit_at_3": 4,
+    "history_plus_retrieval_fill_hit_at_3": 5,
+    "history_hit_at_3_from_retrieval_fill_only": 1,
+    "retrieval_fill_only_issues": [
+      "sympy__sympy-23117"
+    ]
+  },
+  "full_conditioned_model_fit": false,
+  "probe": {
+    "folds": [
+      {
+        "held_out_repository": "matplotlib/matplotlib",
+        "training_issues": 5,
+        "training_positive_candidates": 4,
+        "test_issues": 5,
+        "normalized_path_coefficient": 0.6493192510343295,
+        "path_scale": 0.26007559021007176,
+        "hit_at_1": {
+          "retrieval": 1,
+          "retrieval_support_logistic": 1,
+          "retrieval_support_plus_frozen_path": 1
+        }
+      },
+      {
+        "held_out_repository": "sympy/sympy",
+        "training_issues": 5,
+        "training_positive_candidates": 3,
+        "test_issues": 5,
+        "normalized_path_coefficient": -0.10987193037543284,
+        "path_scale": 0.09692930545158743,
+        "hit_at_1": {
+          "retrieval": 3,
+          "retrieval_support_logistic": 1,
+          "retrieval_support_plus_frozen_path": 1
+        }
+      }
+    ],
+    "metrics": {
+      "retrieval": {
+        "hit_at_1": 4,
+        "hit_at_3": 4,
+        "hit_at_5": 7
+      },
+      "history_voting": {
+        "hit_at_1": 2,
+        "hit_at_3": 5,
+        "hit_at_5": 7
+      },
+      "pier": {
+        "hit_at_1": 2,
+        "hit_at_3": 5,
+        "hit_at_5": 7
+      },
+      "trajectory_logistic": {
+        "hit_at_1": 2,
+        "hit_at_3": 5,
+        "hit_at_5": 7
+      },
+      "trajectory_boost": {
+        "hit_at_1": 2,
+        "hit_at_3": 5,
+        "hit_at_5": 7
+      },
+      "retrieval_logistic": {
+        "hit_at_1": 4,
+        "hit_at_3": 4,
+        "hit_at_5": 7,
+        "candidate_log_loss": 0.4294145210820245,
+        "candidate_brier": 0.12837676816301866
+      },
+      "retrieval_support_logistic": {
+        "hit_at_1": 2,
+        "hit_at_3": 4,
+        "hit_at_5": 7,
+        "candidate_log_loss": 0.4359629353474677,
+        "candidate_brier": 0.12994068025414768
+      },
+      "retrieval_trajectory_boost": {
+        "hit_at_1": 2,
+        "hit_at_3": 5,
+        "hit_at_5": 7,
+        "candidate_log_loss": 0.4050866167813201,
+        "candidate_brier": 0.1215314987541208
+      },
+      "retrieval_support_plus_frozen_path": {
+        "hit_at_1": 2,
+        "hit_at_3": 2,
+        "hit_at_5": 7,
+        "candidate_log_loss": 0.45662641371721585,
+        "candidate_brier": 0.13334863739838934
+      }
+    },
+    "paired_probe_minus_control": {
+      "retrieval_support_logistic": {
+        "delta_hits_at_1": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "retrieval": {
+        "delta_hits_at_1": -2,
+        "rescued": 0,
+        "harmed": 2
+      },
+      "history_voting": {
+        "delta_hits_at_1": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "pier": {
+        "delta_hits_at_1": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "retrieval_trajectory_boost": {
+        "delta_hits_at_1": 0,
+        "rescued": 1,
+        "harmed": 1
+      }
+    },
+    "case_rankings": {
+      "f91df33fce40db8aebe7": {
+        "retrieval": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ],
+        "history_voting": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "pier": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "retrieval_logistic": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ],
+        "retrieval_support_logistic": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ],
+        "retrieval_trajectory_boost": [
+          "S01",
+          "S04",
+          "S05",
+          "S02",
+          "S03"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ]
+      },
+      "a914ee4d53dc77d7b8e5": {
+        "retrieval": [
+          "S05",
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "history_voting": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "pier": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "trajectory_logistic": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "trajectory_boost": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "retrieval_logistic": [
+          "S05",
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "retrieval_support_logistic": [
+          "S05",
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "retrieval_trajectory_boost": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S05",
+          "S04",
+          "S01",
+          "S02",
+          "S03"
+        ]
+      },
+      "1f9e8ba24d1130106a21": {
+        "retrieval": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "history_voting": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "pier": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "retrieval_logistic": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "retrieval_support_logistic": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "retrieval_trajectory_boost": [
+          "S04",
+          "S02",
+          "S03",
+          "S05",
+          "S01"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S04",
+          "S02",
+          "S01",
+          "S03",
+          "S05"
+        ]
+      },
+      "6db16a692cbe76de7e88": {
+        "retrieval": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S02"
+        ],
+        "history_voting": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "pier": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S01",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "retrieval_logistic": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S02"
+        ],
+        "retrieval_support_logistic": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S02"
+        ],
+        "retrieval_trajectory_boost": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S02"
+        ]
+      },
+      "faba85ef445cbe1e6426": {
+        "retrieval": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "history_voting": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "pier": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "retrieval_logistic": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "retrieval_support_logistic": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ],
+        "retrieval_trajectory_boost": [
+          "S04",
+          "S03",
+          "S02",
+          "S01",
+          "S05"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S04",
+          "S03",
+          "S05",
+          "S02",
+          "S01"
+        ]
+      },
+      "254b27097cb761497457": {
+        "retrieval": [
+          "S02",
+          "S03",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "history_voting": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "pier": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "trajectory_logistic": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "trajectory_boost": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "retrieval_logistic": [
+          "S02",
+          "S03",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "retrieval_support_logistic": [
+          "S03",
+          "S05",
+          "S01",
+          "S04",
+          "S02"
+        ],
+        "retrieval_trajectory_boost": [
+          "S01",
+          "S05",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S03",
+          "S05",
+          "S01",
+          "S04",
+          "S02"
+        ]
+      },
+      "93703d031155fb71eb6c": {
+        "retrieval": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "history_voting": [
+          "S04",
+          "S03",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "pier": [
+          "S04",
+          "S03",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S03",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S03",
+          "S01",
+          "S05",
+          "S02"
+        ],
+        "retrieval_logistic": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "retrieval_support_logistic": [
+          "S04",
+          "S03",
+          "S02",
+          "S05",
+          "S01"
+        ],
+        "retrieval_trajectory_boost": [
+          "S03",
+          "S02",
+          "S04",
+          "S01",
+          "S05"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S04",
+          "S02",
+          "S05",
+          "S01",
+          "S03"
+        ]
+      },
+      "a43fe99525d93317f512": {
+        "retrieval": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "history_voting": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "pier": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "retrieval_logistic": [
+          "S01",
+          "S04",
+          "S03",
+          "S05",
+          "S02"
+        ],
+        "retrieval_support_logistic": [
+          "S01",
+          "S04",
+          "S02",
+          "S05",
+          "S03"
+        ],
+        "retrieval_trajectory_boost": [
+          "S05",
+          "S02",
+          "S01",
+          "S04",
+          "S03"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S01",
+          "S02",
+          "S05",
+          "S03",
+          "S04"
+        ]
+      },
+      "0ba71ce436930c5a817c": {
+        "retrieval": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ],
+        "history_voting": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "pier": [
+          "S04",
+          "S01",
+          "S05",
+          "S03",
+          "S02"
+        ],
+        "trajectory_logistic": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "trajectory_boost": [
+          "S04",
+          "S05",
+          "S01",
+          "S03",
+          "S02"
+        ],
+        "retrieval_logistic": [
+          "S01",
+          "S05",
+          "S03",
+          "S04",
+          "S02"
+        ],
+        "retrieval_support_logistic": [
+          "S04",
+          "S05",
+          "S01",
+          "S02",
+          "S03"
+        ],
+        "retrieval_trajectory_boost": [
+          "S02",
+          "S04",
+          "S01",
+          "S05",
+          "S03"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S04",
+          "S02",
+          "S03",
+          "S05",
+          "S01"
+        ]
+      },
+      "f1f897f431dbc98fb38c": {
+        "retrieval": [
+          "S02",
+          "S04",
+          "S05",
+          "S01",
+          "S03"
+        ],
+        "history_voting": [
+          "S03",
+          "S02",
+          "S04",
+          "S05",
+          "S01"
+        ],
+        "pier": [
+          "S03",
+          "S02",
+          "S04",
+          "S05",
+          "S01"
+        ],
+        "trajectory_logistic": [
+          "S03",
+          "S02",
+          "S04",
+          "S05",
+          "S01"
+        ],
+        "trajectory_boost": [
+          "S03",
+          "S02",
+          "S04",
+          "S05",
+          "S01"
+        ],
+        "retrieval_logistic": [
+          "S02",
+          "S04",
+          "S05",
+          "S01",
+          "S03"
+        ],
+        "retrieval_support_logistic": [
+          "S03",
+          "S01",
+          "S05",
+          "S04",
+          "S02"
+        ],
+        "retrieval_trajectory_boost": [
+          "S01",
+          "S03",
+          "S02",
+          "S04",
+          "S05"
+        ],
+        "retrieval_support_plus_frozen_path": [
+          "S03",
+          "S01",
+          "S05",
+          "S04",
+          "S02"
+        ]
+      }
+    }
+  },
+  "candidates": [
+    {
+      "case": "f91df33fce40db8aebe7",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S01",
+      "rank": 1,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f91df33fce40db8aebe7",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S05",
+      "rank": 2,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f91df33fce40db8aebe7",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S03",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f91df33fce40db8aebe7",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S04",
+      "rank": 4,
+      "support": 9,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f91df33fce40db8aebe7",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S02",
+      "rank": 5,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "a914ee4d53dc77d7b8e5",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S05",
+      "rank": 1,
+      "support": 8,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": -0.11585562253274029
+    },
+    {
+      "case": "a914ee4d53dc77d7b8e5",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S01",
+      "rank": 2,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "a914ee4d53dc77d7b8e5",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S02",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "a914ee4d53dc77d7b8e5",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S03",
+      "rank": 4,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "a914ee4d53dc77d7b8e5",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S04",
+      "rank": 5,
+      "support": 1,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.4705950819024032
+    },
+    {
+      "case": "1f9e8ba24d1130106a21",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S04",
+      "rank": 1,
+      "support": 9,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "1f9e8ba24d1130106a21",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S02",
+      "rank": 2,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "1f9e8ba24d1130106a21",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S01",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "1f9e8ba24d1130106a21",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S03",
+      "rank": 4,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "1f9e8ba24d1130106a21",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S05",
+      "rank": 5,
+      "support": 0,
+      "available": 9,
+      "gold": 1,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "6db16a692cbe76de7e88",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S01",
+      "rank": 1,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "6db16a692cbe76de7e88",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S03",
+      "rank": 2,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "6db16a692cbe76de7e88",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S04",
+      "rank": 3,
+      "support": 9,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "6db16a692cbe76de7e88",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S05",
+      "rank": 4,
+      "support": 0,
+      "available": 9,
+      "gold": 1,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "6db16a692cbe76de7e88",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S02",
+      "rank": 5,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "faba85ef445cbe1e6426",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S04",
+      "rank": 1,
+      "support": 9,
+      "available": 9,
+      "gold": 1,
+      "trajectory": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "faba85ef445cbe1e6426",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S03",
+      "rank": 2,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "faba85ef445cbe1e6426",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S05",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "faba85ef445cbe1e6426",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S02",
+      "rank": 4,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "faba85ef445cbe1e6426",
+      "repo": "matplotlib/matplotlib",
+      "candidate": "S01",
+      "rank": 5,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "254b27097cb761497457",
+      "repo": "sympy/sympy",
+      "candidate": "S02",
+      "rank": 1,
+      "support": 0,
+      "available": 9,
+      "gold": 1,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "254b27097cb761497457",
+      "repo": "sympy/sympy",
+      "candidate": "S03",
+      "rank": 2,
+      "support": 9,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "254b27097cb761497457",
+      "repo": "sympy/sympy",
+      "candidate": "S04",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "254b27097cb761497457",
+      "repo": "sympy/sympy",
+      "candidate": "S01",
+      "rank": 4,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "254b27097cb761497457",
+      "repo": "sympy/sympy",
+      "candidate": "S05",
+      "rank": 5,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "93703d031155fb71eb6c",
+      "repo": "sympy/sympy",
+      "candidate": "S04",
+      "rank": 1,
+      "support": 8,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": -0.11585562253274029
+    },
+    {
+      "case": "93703d031155fb71eb6c",
+      "repo": "sympy/sympy",
+      "candidate": "S01",
+      "rank": 2,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "93703d031155fb71eb6c",
+      "repo": "sympy/sympy",
+      "candidate": "S05",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "93703d031155fb71eb6c",
+      "repo": "sympy/sympy",
+      "candidate": "S03",
+      "rank": 4,
+      "support": 1,
+      "available": 9,
+      "gold": 1,
+      "trajectory": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.4705950819024032
+    },
+    {
+      "case": "93703d031155fb71eb6c",
+      "repo": "sympy/sympy",
+      "candidate": "S02",
+      "rank": 5,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "a43fe99525d93317f512",
+      "repo": "sympy/sympy",
+      "candidate": "S01",
+      "rank": 1,
+      "support": 8,
+      "available": 9,
+      "gold": 1,
+      "trajectory": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": -0.11585562253274029
+    },
+    {
+      "case": "a43fe99525d93317f512",
+      "repo": "sympy/sympy",
+      "candidate": "S04",
+      "rank": 2,
+      "support": 1,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.4705950819024032
+    },
+    {
+      "case": "a43fe99525d93317f512",
+      "repo": "sympy/sympy",
+      "candidate": "S03",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "a43fe99525d93317f512",
+      "repo": "sympy/sympy",
+      "candidate": "S05",
+      "rank": 4,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "a43fe99525d93317f512",
+      "repo": "sympy/sympy",
+      "candidate": "S02",
+      "rank": 5,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "0ba71ce436930c5a817c",
+      "repo": "sympy/sympy",
+      "candidate": "S01",
+      "rank": 1,
+      "support": 1,
+      "available": 9,
+      "gold": 1,
+      "trajectory": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.4705950819024032
+    },
+    {
+      "case": "0ba71ce436930c5a817c",
+      "repo": "sympy/sympy",
+      "candidate": "S05",
+      "rank": 2,
+      "support": 1,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.4705950819024032
+    },
+    {
+      "case": "0ba71ce436930c5a817c",
+      "repo": "sympy/sympy",
+      "candidate": "S03",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "0ba71ce436930c5a817c",
+      "repo": "sympy/sympy",
+      "candidate": "S04",
+      "rank": 4,
+      "support": 7,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": -0.8822124690742665
+    },
+    {
+      "case": "0ba71ce436930c5a817c",
+      "repo": "sympy/sympy",
+      "candidate": "S02",
+      "rank": 5,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f1f897f431dbc98fb38c",
+      "repo": "sympy/sympy",
+      "candidate": "S02",
+      "rank": 1,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f1f897f431dbc98fb38c",
+      "repo": "sympy/sympy",
+      "candidate": "S04",
+      "rank": 2,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f1f897f431dbc98fb38c",
+      "repo": "sympy/sympy",
+      "candidate": "S05",
+      "rank": 3,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f1f897f431dbc98fb38c",
+      "repo": "sympy/sympy",
+      "candidate": "S01",
+      "rank": 4,
+      "support": 0,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen_path": 0.0
+    },
+    {
+      "case": "f1f897f431dbc98fb38c",
+      "repo": "sympy/sympy",
+      "candidate": "S03",
+      "rank": 5,
+      "support": 9,
+      "available": 9,
+      "gold": 0,
+      "trajectory": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frozen_path": 0.0
+    }
+  ],
+  "nonzero_path_candidates": 9,
+  "issues_with_nonzero_path": 4,
+  "probe_kind": "repository-held-out, fixed base logits, one transferred path coefficient",
+  "engineering_feature": "reciprocal retrieval rank",
+  "provenance_feature": "archive PIER minus archive context support (conditioned on S,C only)"
+}

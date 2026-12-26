@@ -1,0 +1,261 @@
+{
+  "trial": {
+    "arm": "debate",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": true,
+    "sampling": false,
+    "id": "86454e7856e011965c24",
+    "block": "1bb33d7644ed708d",
+    "question": "strategyqa:strategyqa_237",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nThe Disney character Olaf, from the movie Frozen, is made entirely of living ice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 860432334,
+        "prompt_tokens": 105,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: There is no Disney character made from living ice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1865894447,
+        "prompt_tokens": 113,
+        "completion_tokens": 17,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "Yes\nREASONING: Elsa from Frozen is a popular Disney character made from living ice.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1543945929,
+        "prompt_tokens": 83,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nReasoning: The Disney character Olaf, a snowman brought to life by Elsa's magic, is made from living ice.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 639419244,
+        "prompt_tokens": 137,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: Disney does not have a character made from living ice.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1516118619,
+        "prompt_tokens": 145,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: There is no popular Disney character made from living ice.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1971500666,
+        "prompt_tokens": 115,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "Yes\nREASONING: I previously answered yes based on the available information, which included the fact that Elsa from the Disney movie \"Frozen\" is made of living ice.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1458841995,
+        "prompt_tokens": 137,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: There is no Disney character known to be made from living ice.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1142791020,
+        "prompt_tokens": 145,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "ANSWER: yes\nREASONING: Elsa from Frozen is a popular Disney character made from ice.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 558269681,
+        "prompt_tokens": 115,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "yes\nREASONING: I previously answered yes based on available information, but upon reevaluation, I realize I don't have any specific details to support this claim, so I'm retracting my previous answer without further evidence.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2067648953,
+        "prompt_tokens": 137,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: Disney has not created any popular characters made from living ice.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1257665482,
+        "prompt_tokens": 145,
+        "completion_tokens": 22,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: There is no popular Disney character made from living ice.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 889770995,
+        "prompt_tokens": 115,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nReasoning: I previously answered \"yes\" based on a prior answer, but now I'm reevaluating, and I must admit I don't have any concrete evidence to support the existence of a popular Disney character made from living ice.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 848742549,
+        "prompt_tokens": 137,
+        "completion_tokens": 51,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: Disney does not have a character made from living ice.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 177941087,
+        "prompt_tokens": 145,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: There is no popular Disney character made from living ice.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 451202127,
+        "prompt_tokens": 115,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

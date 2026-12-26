@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "shared:masked",
+    "overlap": "shared",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "fe0f0e9dbef2bb277abe",
+    "block": "6e5b7eb631797895",
+    "question": "synthetic:reports-00017",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "17:1",
+      "17:3"
+    ],
+    [
+      "17:1",
+      "17:3"
+    ],
+    [
+      "17:1",
+      "17:3"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Both reports estimate outcome A, and each is correct with high probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1569522295,
+        "prompt_tokens": 155,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 03 agreeing with Report 01 that the outcome is A suggests a stronger support for A compared to B, given the independent nature of the reports and their correctness probabilities.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1680410163,
+        "prompt_tokens": 189,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Since both reports estimate outcome A with probability 0.75, and there is no evidence to suggest that the reports are biased or contradictory, the best guess is to choose outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1834753349,
+        "prompt_tokens": 178,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Two independent reports both estimating outcome A increase its plausibility.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1225467839,
+        "prompt_tokens": 189,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 and Report 03 both independently estimate outcome A, and since they are from the same source, their agreement strengthens the likelihood that outcome A is correct. Given the initial conditions and the fact that the reports are independent conditional on the outcome, the evidence supports outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1834499555,
+        "prompt_tokens": 223,
+        "completion_tokens": 68,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: Both reports estimate outcome A, and since the reports are independent and equally likely, the probability of A is still higher than B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1780796363,
+        "prompt_tokens": 212,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: Given the high probability of a report being correct (0.75), the fact that both reports estimate the same outcome (A) is not strong evidence against A. However, since we must choose between A and B, and the question asks for the outcome that occurred, we must err on the side of caution and choose B, as it is less likely for both independent reports to agree on an incorrect outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 286768380,
+        "prompt_tokens": 189,
+        "completion_tokens": 91,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 and Report 03 both indicate outcome A, which provides stronger evidence in favor of A compared to having only one report. Given the probability of a correct report is 0.75, the consistency in reports supporting A increases the likelihood that A is the correct outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 434648479,
+        "prompt_tokens": 223,
+        "completion_tokens": 69,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": true,
+        "raw_text": "A\nREASONING: I am choosing A because the two reports are independent and equally likely, and both report outcome A, making it the most probable outcome given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1911139021,
+        "prompt_tokens": 212,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

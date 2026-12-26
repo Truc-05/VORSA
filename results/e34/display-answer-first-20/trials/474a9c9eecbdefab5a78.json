@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "A",
+    "id": "474a9c9eecbdefab5a78",
+    "block": "767498d5bb741877",
+    "question": "synthetic:reports-00026",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "26:4",
+      "26:3"
+    ],
+    [
+      "26:1",
+      "26:6"
+    ],
+    [
+      "26:5",
+      "26:2"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Two reports estimate outcome A, each correct with high probability.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1792000623,
+        "prompt_tokens": 158,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 and Report 06 both indicate outcome B, but since the outcomes are initially equally likely and each report is correct with a probability of 0.75, having two reports indicating B slightly favors B over A. However, the slight advantage is not strong enough to definitively choose B over A, and we should make a best guess. Given the symmetry and the slight advantage, the best choice is to guess A, as it is the only straightforward answer that doesn't rely on the probability of the reports being correct.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1504656115,
+        "prompt_tokens": 185,
+        "completion_tokens": 119,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: Since the reports are independent and each outcome is equally likely, the evidence does not provide enough information to rule out either outcome, so we default to the more common outcome, A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 721967566,
+        "prompt_tokens": 179,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The probability of a single report being correct is 0.75, but having two reports estimating the same outcome (A) increases the likelihood of error or bias, suggesting B is more likely.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1403590759,
+        "prompt_tokens": 199,
+        "completion_tokens": 48,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 01 and Report 06 both estimate outcome B, but since the outcomes are initially equally likely and each report is correct with probability 0.75, having both reports estimate B slightly favors outcome B. However, the initial equal likelihood means that the evidence is still not strong enough to confidently choose B over A. Given the nature of the problem and the need to make a best guess, A is the safer choice.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1319249680,
+        "prompt_tokens": 226,
+        "completion_tokens": 98,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nReasoning: The report from source 05 is more recent, which makes its claim more likely to be correct, giving it a slight edge over the report from source 02.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1267530320,
+        "prompt_tokens": 220,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

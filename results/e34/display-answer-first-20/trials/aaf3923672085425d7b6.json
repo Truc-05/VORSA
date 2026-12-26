@@ -1,0 +1,140 @@
+{
+  "trial": {
+    "arm": "display:independent",
+    "overlap": "disjoint",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "display_origin": "independent",
+    "display_answer": "A",
+    "id": "aaf3923672085425d7b6",
+    "block": "3ab254ab7ac9a50c",
+    "question": "synthetic:reports-00033",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "33:4",
+      "33:2"
+    ],
+    [
+      "33:1",
+      "33:3"
+    ],
+    [
+      "33:5",
+      "33:6"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 04 and Report 02 both estimate outcome B, which ties the evidence. Since the outcomes are initially equally likely and each report is correct with a probability of 0.75, it's more plausible that the correct outcome is A given the repeated incorrect estimates of B.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 373481757,
+        "prompt_tokens": 186,
+        "completion_tokens": 69,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nReasoning: The fact that two reports both estimate outcome B doesn't necessarily make it more likely than outcome A, given that each report is only correct with probability 0.75.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1146640866,
+        "prompt_tokens": 182,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: The evidence is tied, so we make a best guess.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2078101312,
+        "prompt_tokens": 154,
+        "completion_tokens": 21,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 04 and Report 02 both independently report outcome B, which makes outcome B less likely given the reports. Since the outcomes are initially equally likely and the reports suggest B, it is more plausible that outcome A occurred, as the reports lean towards B.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1681687117,
+        "prompt_tokens": 227,
+        "completion_tokens": 64,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: Since two distinct reports estimate outcome B, and each report is correct with probability 0.75, the probability of outcome B given the evidence is higher than the probability of outcome A given the evidence.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 1601750439,
+        "prompt_tokens": 223,
+        "completion_tokens": 47,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: The probability of a correct report is 0.75, so the likelihood of Report 05 being correct is 0.75 and Report 06 being correct is 0.75. Since both reports are equally likely to be correct, we choose B as the best guess.",
+        "visible_peers": [],
+        "displayed_recommendations": [
+          "A",
+          "A"
+        ],
+        "seed": 2098464418,
+        "prompt_tokens": 195,
+        "completion_tokens": 65,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

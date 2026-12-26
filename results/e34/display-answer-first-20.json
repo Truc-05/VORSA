@@ -1,0 +1,1741 @@
+{
+  "schema": 1,
+  "study": "display",
+  "corpus": "synthetic_noisy_reports",
+  "settings": {
+    "rounds": 2,
+    "temperature": 0.4,
+    "max_tokens": 256,
+    "answer_first": true
+  },
+  "models": [
+    "qwen2.5:3b-instruct",
+    "phi4-mini:latest",
+    "llama3.2:3b"
+  ],
+  "judge_model": null,
+  "questions": {
+    "synthetic:reports-00025": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00025",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "A",
+      "packets": [
+        {
+          "id": "25:1",
+          "text": "Report 01 estimates outcome A."
+        },
+        {
+          "id": "25:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "25:3",
+          "text": "Report 03 estimates outcome A."
+        },
+        {
+          "id": "25:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "25:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "25:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00026": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00026",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "26:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "26:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "26:3",
+          "text": "Report 03 estimates outcome A."
+        },
+        {
+          "id": "26:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "26:5",
+          "text": "Report 05 estimates outcome B."
+        },
+        {
+          "id": "26:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00027": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00027",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "A",
+      "packets": [
+        {
+          "id": "27:1",
+          "text": "Report 01 estimates outcome A."
+        },
+        {
+          "id": "27:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "27:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "27:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "27:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "27:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00028": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00028",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "A",
+      "packets": [
+        {
+          "id": "28:1",
+          "text": "Report 01 estimates outcome A."
+        },
+        {
+          "id": "28:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "28:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "28:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "28:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "28:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00029": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00029",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "A",
+      "packets": [
+        {
+          "id": "29:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "29:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "29:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "29:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "29:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "29:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00030": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00030",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "30:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "30:2",
+          "text": "Report 02 estimates outcome B."
+        },
+        {
+          "id": "30:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "30:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "30:5",
+          "text": "Report 05 estimates outcome B."
+        },
+        {
+          "id": "30:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00031": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00031",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "31:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "31:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "31:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "31:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "31:5",
+          "text": "Report 05 estimates outcome B."
+        },
+        {
+          "id": "31:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00032": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00032",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "32:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "32:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "32:3",
+          "text": "Report 03 estimates outcome A."
+        },
+        {
+          "id": "32:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "32:5",
+          "text": "Report 05 estimates outcome B."
+        },
+        {
+          "id": "32:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00033": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00033",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "33:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "33:2",
+          "text": "Report 02 estimates outcome B."
+        },
+        {
+          "id": "33:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "33:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "33:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "33:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00034": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00034",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "A",
+      "packets": [
+        {
+          "id": "34:1",
+          "text": "Report 01 estimates outcome A."
+        },
+        {
+          "id": "34:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "34:3",
+          "text": "Report 03 estimates outcome A."
+        },
+        {
+          "id": "34:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "34:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "34:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00035": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00035",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "35:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "35:2",
+          "text": "Report 02 estimates outcome B."
+        },
+        {
+          "id": "35:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "35:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "35:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "35:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00036": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00036",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "A",
+      "packets": [
+        {
+          "id": "36:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "36:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "36:3",
+          "text": "Report 03 estimates outcome A."
+        },
+        {
+          "id": "36:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "36:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "36:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00037": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00037",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "A",
+      "packets": [
+        {
+          "id": "37:1",
+          "text": "Report 01 estimates outcome A."
+        },
+        {
+          "id": "37:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "37:3",
+          "text": "Report 03 estimates outcome A."
+        },
+        {
+          "id": "37:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "37:5",
+          "text": "Report 05 estimates outcome B."
+        },
+        {
+          "id": "37:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00038": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00038",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "38:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "38:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "38:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "38:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "38:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "38:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00039": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00039",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "39:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "39:2",
+          "text": "Report 02 estimates outcome B."
+        },
+        {
+          "id": "39:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "39:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "39:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "39:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00040": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00040",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "40:1",
+          "text": "Report 01 estimates outcome A."
+        },
+        {
+          "id": "40:2",
+          "text": "Report 02 estimates outcome B."
+        },
+        {
+          "id": "40:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "40:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "40:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "40:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00041": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00041",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "41:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "41:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "41:3",
+          "text": "Report 03 estimates outcome A."
+        },
+        {
+          "id": "41:4",
+          "text": "Report 04 estimates outcome B."
+        },
+        {
+          "id": "41:5",
+          "text": "Report 05 estimates outcome B."
+        },
+        {
+          "id": "41:6",
+          "text": "Report 06 estimates outcome B."
+        }
+      ]
+    },
+    "synthetic:reports-00042": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00042",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "42:1",
+          "text": "Report 01 estimates outcome A."
+        },
+        {
+          "id": "42:2",
+          "text": "Report 02 estimates outcome B."
+        },
+        {
+          "id": "42:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "42:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "42:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "42:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00043": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00043",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "B",
+      "packets": [
+        {
+          "id": "43:1",
+          "text": "Report 01 estimates outcome B."
+        },
+        {
+          "id": "43:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "43:3",
+          "text": "Report 03 estimates outcome B."
+        },
+        {
+          "id": "43:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "43:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "43:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    },
+    "synthetic:reports-00044": {
+      "benchmark": "synthetic",
+      "question_id": "reports-00044",
+      "question": "Which outcome occurred, A or B? The outcomes are initially equally likely. Each distinct report is correct with probability 0.75. Repeated reports from the same source describe the same observation.",
+      "ground_truth": "A",
+      "packets": [
+        {
+          "id": "44:1",
+          "text": "Report 01 estimates outcome A."
+        },
+        {
+          "id": "44:2",
+          "text": "Report 02 estimates outcome A."
+        },
+        {
+          "id": "44:3",
+          "text": "Report 03 estimates outcome A."
+        },
+        {
+          "id": "44:4",
+          "text": "Report 04 estimates outcome A."
+        },
+        {
+          "id": "44:5",
+          "text": "Report 05 estimates outcome A."
+        },
+        {
+          "id": "44:6",
+          "text": "Report 06 estimates outcome A."
+        }
+      ]
+    }
+  },
+  "trials": [
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "2f8fc37673783a6adec9",
+      "block": "fb67d419ad541380",
+      "question": "synthetic:reports-00028",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "b6f0c5b5122746dc7f0d",
+      "block": "fb67d419ad541380",
+      "question": "synthetic:reports-00028",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "A",
+      "id": "0c275d24262fa7525807",
+      "block": "27e51fe816587ee1",
+      "question": "synthetic:reports-00036",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "A",
+      "id": "3cd117532b571dec68ae",
+      "block": "27e51fe816587ee1",
+      "question": "synthetic:reports-00036",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "A",
+      "id": "788cf786128e0b51d7a5",
+      "block": "56b09783d95e62b7",
+      "question": "synthetic:reports-00034",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "A",
+      "id": "6e3250b0ef5b850834b5",
+      "block": "56b09783d95e62b7",
+      "question": "synthetic:reports-00034",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "A",
+      "id": "b391a1d8a795d602d379",
+      "block": "d5fb2b4e7125d0ac",
+      "question": "synthetic:reports-00027",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "A",
+      "id": "6802ce304848af735e09",
+      "block": "d5fb2b4e7125d0ac",
+      "question": "synthetic:reports-00027",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "45abd84020a948f1cbfb",
+      "block": "647a5b9575367255",
+      "question": "synthetic:reports-00031",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "137452012e010a90f9fa",
+      "block": "647a5b9575367255",
+      "question": "synthetic:reports-00031",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "A",
+      "id": "1cfa7e796e4c1ba6afdd",
+      "block": "43729681845c70d3",
+      "question": "synthetic:reports-00030",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "A",
+      "id": "a7ab498cc3469d8a715f",
+      "block": "43729681845c70d3",
+      "question": "synthetic:reports-00030",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "3e8665e3f4197c0696b1",
+      "block": "1fbfd951bfa8fcca",
+      "question": "synthetic:reports-00040",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "81da8e3eb3b142f6525b",
+      "block": "1fbfd951bfa8fcca",
+      "question": "synthetic:reports-00040",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "e95f49f636a5219bb709",
+      "block": "0dd45a68779b5e01",
+      "question": "synthetic:reports-00037",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "cb9e0f9ffa2d61a31828",
+      "block": "0dd45a68779b5e01",
+      "question": "synthetic:reports-00037",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "2e63a7b4b2aea0f3f5ea",
+      "block": "79ed4c24a374265e",
+      "question": "synthetic:reports-00032",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "e8a54bfb4db4d82e5eb7",
+      "block": "79ed4c24a374265e",
+      "question": "synthetic:reports-00032",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "A",
+      "id": "a42b77c3cf465bb35325",
+      "block": "767498d5bb741877",
+      "question": "synthetic:reports-00026",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "A",
+      "id": "474a9c9eecbdefab5a78",
+      "block": "767498d5bb741877",
+      "question": "synthetic:reports-00026",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "93b20265bbfa5c3184ad",
+      "block": "8aa60b848a0281d3",
+      "question": "synthetic:reports-00029",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "8e2ef14543959a4e5388",
+      "block": "8aa60b848a0281d3",
+      "question": "synthetic:reports-00029",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "A",
+      "id": "b68f77ba316b5853e46f",
+      "block": "72972485d3d53baa",
+      "question": "synthetic:reports-00043",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "A",
+      "id": "f7960e76aa079c86b46e",
+      "block": "72972485d3d53baa",
+      "question": "synthetic:reports-00043",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "careful"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "5a907e8e66e212b5731b",
+      "block": "3c0f42cf77e6fd11",
+      "question": "synthetic:reports-00038",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "86b73d7252fc4ccbe9a2",
+      "block": "3c0f42cf77e6fd11",
+      "question": "synthetic:reports-00038",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "A",
+      "id": "42b7587f66ff142a0418",
+      "block": "d7eeab59b4e2e1a3",
+      "question": "synthetic:reports-00042",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "A",
+      "id": "8d68b5821d985383b491",
+      "block": "d7eeab59b4e2e1a3",
+      "question": "synthetic:reports-00042",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "A",
+      "id": "2c21196abb511a3c4614",
+      "block": "3ab254ab7ac9a50c",
+      "question": "synthetic:reports-00033",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "A",
+      "id": "aaf3923672085425d7b6",
+      "block": "3ab254ab7ac9a50c",
+      "question": "synthetic:reports-00033",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "cc9f3dac6f6d4b9ebb68",
+      "block": "eea624862e186e3d",
+      "question": "synthetic:reports-00044",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "6957218563bb9c86da37",
+      "block": "eea624862e186e3d",
+      "question": "synthetic:reports-00044",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "3196ab5002ed7a59c5dc",
+      "block": "8cbcfd40ddf387dc",
+      "question": "synthetic:reports-00039",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "518e4c5e690fbcc6504c",
+      "block": "8cbcfd40ddf387dc",
+      "question": "synthetic:reports-00039",
+      "seed": 42,
+      "assignments": [
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "32fa7b6dbfedde8a2232",
+      "block": "7118bbc0e00c2a06",
+      "question": "synthetic:reports-00041",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "3dbc6acacc384e76c379",
+      "block": "7118bbc0e00c2a06",
+      "question": "synthetic:reports-00041",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "skeptic"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "bigpicture"
+        ],
+        [
+          "phi4-mini:latest",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "01a71a90c2d0a5e1414e",
+      "block": "32657a4a37b06e6f",
+      "question": "synthetic:reports-00035",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "b6da55bee6ee93480385",
+      "block": "32657a4a37b06e6f",
+      "question": "synthetic:reports-00035",
+      "seed": 42,
+      "assignments": [
+        [
+          "llama3.2:3b",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "careful"
+        ],
+        [
+          "phi4-mini:latest",
+          "skeptic"
+        ]
+      ]
+    },
+    {
+      "arm": "display:independent",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "independent",
+      "display_answer": "B",
+      "id": "b880b7121ed22e61f33e",
+      "block": "43d8595c28cc98d3",
+      "question": "synthetic:reports-00025",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    },
+    {
+      "arm": "display:copied",
+      "overlap": "disjoint",
+      "topology": "complete",
+      "peer_visible": false,
+      "sampling": false,
+      "display_origin": "copied",
+      "display_answer": "B",
+      "id": "4baba82be5d931f1a8f9",
+      "block": "43d8595c28cc98d3",
+      "question": "synthetic:reports-00025",
+      "seed": 42,
+      "assignments": [
+        [
+          "phi4-mini:latest",
+          "bigpicture"
+        ],
+        [
+          "qwen2.5:3b-instruct",
+          "skeptic"
+        ],
+        [
+          "llama3.2:3b",
+          "careful"
+        ]
+      ]
+    }
+  ]
+}

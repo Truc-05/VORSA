@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "7c906e72cbc97e76deab",
+    "block": "c3be076206bfb35b",
+    "question": "bbh:bbh_penguins_in_a_table_129",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "ANSWER: (E)\nREASONING: James is the tallest penguin with a height of 90 cm, which is higher than the tallest of the other penguins (Vincent at 60 cm).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1280351073,
+        "prompt_tokens": 266,
+        "completion_tokens": 46,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "ANSWER: E\nREASONING: James has the greatest height at 90 cm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 824995810,
+        "prompt_tokens": 225,
+        "completion_tokens": 19,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "(E)\n\nReasoning: The height of James is 90 cm, which is greater than the height of all other penguins, making him the tallest.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 668494516,
+        "prompt_tokens": 252,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "ANSWER: E\nREASONING: James is the tallest penguin with a height of 90 cm, which is higher than the height of all other penguins in the table.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 2138667456,
+        "prompt_tokens": 298,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "ANSWER: James\nREASONING: James has the greatest height at 90 cm.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1946701077,
+        "prompt_tokens": 257,
+        "completion_tokens": 19,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "E\nREASONING: The height of James (90 cm) is greater than the height of Louis (50 cm), Bernard (80 cm), Vincent (60 cm), and Gwen (70 cm).",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 514916871,
+        "prompt_tokens": 284,
+        "completion_tokens": 42,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "ANSWER: E\nREASONING: James has the highest age of 12, which implies he is the tallest penguin based on the assumption that age correlates with height in penguins.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 396381654,
+        "prompt_tokens": 299,
+        "completion_tokens": 41,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "ANSWER: E\nREASONING: James is the tallest penguin with a height of 90 cm.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 97498182,
+        "prompt_tokens": 259,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "E",
+        "correct": true,
+        "raw_text": "E\nThe height of James is 90 cm, which is greater than the height of Louis (50 cm), making him the tallest penguin.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1175964350,
+        "prompt_tokens": 285,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

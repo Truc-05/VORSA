@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "62994e0fd9458ac25172",
+    "block": "1afa3b0e8dfd18a6",
+    "question": "bbh:bbh_temporal_sequences_216",
+    "seed": 42,
+    "assignments": [
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "bbh",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "D",
+        "correct": true,
+        "raw_text": "ANSWER: D\nREASONING: William woke up at 7am and the coffee shop was closed after 10pm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 924113744,
+        "prompt_tokens": 236,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: (B)\nREASONING: William was seen at the bike shop from 11am to 1pm, at the office from 1pm to 6pm, and at the train station from 6pm to 10pm. The coffee shop was closed after 10pm, so the only time overlap for when William could have gone to the coffee shop is between 1pm and 6pm.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 540089253,
+        "prompt_tokens": 265,
+        "completion_tokens": 91,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: William could not have gone to the coffee shop between 7am and 9am because it was closed during this time.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 765912555,
+        "prompt_tokens": 256,
+        "completion_tokens": 32,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: William was seen waiting at the train station from 6pm to 10pm, which is when the coffee shop was open.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 244967378,
+        "prompt_tokens": 268,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: William was seen at the coffee shop between 9am and 11am by Lisa, and from 11am to 1pm by Elizabeth. Therefore, the times William could have gone to the coffee shop are between 9am and 1pm, which corresponds to option B.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 119405261,
+        "prompt_tokens": 297,
+        "completion_tokens": 70,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: William could not have gone to the coffee shop between 7am and 9am because the coffee shop was closed during that time.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1579607379,
+        "prompt_tokens": 288,
+        "completion_tokens": 34,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "C",
+        "correct": false,
+        "raw_text": "ANSWER: C\nREASONING: William was seen waiting at the train station from 6pm to 10pm, which is when the coffee shop was open.",
+        "visible_peers": [
+          1,
+          2
+        ],
+        "displayed_recommendations": [],
+        "seed": 1676964194,
+        "prompt_tokens": 268,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": false,
+        "raw_text": "ANSWER: B\nREASONING: William was seen at the bike shop from 11am to 1pm, and at the train station from 6pm to 10pm. The coffee shop was closed after 10pm, so the only time overlap for when William could have gone to the coffee shop is between 11am and 1pm.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 177672461,
+        "prompt_tokens": 297,
+        "completion_tokens": 79,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\nREASONING: The coffee shop was closed after 10pm, so William couldn't have gone there between 6pm and 10pm, making option C incorrect.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 184642063,
+        "prompt_tokens": 288,
+        "completion_tokens": 38,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

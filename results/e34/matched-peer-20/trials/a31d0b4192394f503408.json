@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "visible",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": false,
+    "id": "a31d0b4192394f503408",
+    "block": "a7e14283cd1bd001",
+    "question": "strategyqa:strategyqa_495",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "bigpicture"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nReasoning: Chives are a type of herb that can be mistaken for grass due to their similar appearance and growth habit, making it plausible for someone to mistake them for the more common grass species.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 265496332,
+        "prompt_tokens": 106,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: No\nREASONING: Chives have a distinctive onion-like smell and taste that grass lacks.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 764462020,
+        "prompt_tokens": 79,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: Chives have distinct features like onion-like leaves and a strong onion smell that are not present in grass.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2122804344,
+        "prompt_tokens": 107,
+        "completion_tokens": 28,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "No\nREASONING: While visually similar, chives have a distinctive onion-like odor and a more delicate, grass-like texture that is often absent in grass, making it less likely to be mistaken for it.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1341342797,
+        "prompt_tokens": 138,
+        "completion_tokens": 44,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: Chives and grass are distinct plants with different appearances and growth habits.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 432685997,
+        "prompt_tokens": 111,
+        "completion_tokens": 23,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: Chives have distinct characteristics like a strong onion-like smell and distinctive green leaves that are not found in grass.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 500441577,
+        "prompt_tokens": 139,
+        "completion_tokens": 29,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "yes",
+        "correct": true,
+        "raw_text": "YES\nReasoning: While chives and grass are visually distinct, it's possible for someone with limited knowledge or a very close inspection to mistake chives for grass, especially if the chives are young and have a similar texture to grass.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 828974864,
+        "prompt_tokens": 138,
+        "completion_tokens": 50,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "ANSWER: no\nREASONING: Chives and grass have distinctly different appearances and textures.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 156358436,
+        "prompt_tokens": 111,
+        "completion_tokens": 20,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": false,
+        "raw_text": "NO\nREASONING: Chives have distinct characteristics like a strong onion-like smell and edible leaves, which are typically not found in grass.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1811715134,
+        "prompt_tokens": 139,
+        "completion_tokens": 30,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

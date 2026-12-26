@@ -1,0 +1,164 @@
+{
+  "trial": {
+    "arm": "mixed:masked",
+    "overlap": "mixed",
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "914d63453aa3b6da623f",
+    "block": "3ec1dd7d9a5f3e52",
+    "question": "synthetic:reports-00001",
+    "seed": 42,
+    "assignments": [
+      [
+        "llama3.2:3b",
+        "skeptic"
+      ],
+      [
+        "phi4-mini:latest",
+        "bigpicture"
+      ],
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "synthetic",
+  "judge": null,
+  "packets": [
+    [
+      "1:2",
+      "1:3"
+    ],
+    [
+      "1:1",
+      "1:2"
+    ],
+    [
+      "1:2",
+      "1:4"
+    ]
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since the reports are independent conditional on the outcome, and each distinct report is correct with probability 0.75, we should assign a higher weight to the report that is more likely to be correct if it's from the same source. Given that Report 02 is from the same source as Report 02, which estimates outcome A, we should lean towards outcome A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 8892192,
+        "prompt_tokens": 182,
+        "completion_tokens": 81,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) that each report is correct and the evidence is tied, A is chosen as a best guess.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 252548545,
+        "prompt_tokens": 155,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "ANSWER: B\nREASONING: Report 04 is the second report to estimate outcome B, while all prior reports (Report 02) estimate outcome A. Given that the probability of a report being correct is 0.75, it is more likely that Report 04, being the second report to estimate B, is correct, making B the more probable outcome.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 889640133,
+        "prompt_tokens": 185,
+        "completion_tokens": 81,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "B",
+        "correct": true,
+        "raw_text": "B\nREASONING: Report 03 estimates outcome B, and since the reports are independent conditional on the outcome, we can't ignore this new information.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2003702705,
+        "prompt_tokens": 216,
+        "completion_tokens": 33,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given that both reports estimate outcome A and are correct with a high probability, the most plausible outcome is A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 497094574,
+        "prompt_tokens": 189,
+        "completion_tokens": 31,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 indicates outcome A, which is more specific (one report) compared to Report 04 indicating outcome B (two reports). Given that each report is correct with a probability of 0.75, the higher specificity of the single Report 02 for outcome A makes it a stronger indication. Therefore, based on the available information, the best guess is that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1528548946,
+        "prompt_tokens": 219,
+        "completion_tokens": 91,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "A\n\nREASONING: Since Report 02 estimates outcome A with higher probability (0.75) than Report 03 estimates outcome B (0.75), and the reports are independent, it's more likely that outcome A occurred.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1370727962,
+        "prompt_tokens": 216,
+        "completion_tokens": 49,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Given the high probability (0.75) that each report is correct, both reports estimating outcome A are consistent with the initial high likelihood of A.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 98315668,
+        "prompt_tokens": 189,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "A",
+        "correct": false,
+        "raw_text": "ANSWER: A\nREASONING: Report 02 is more specific in estimating outcome A, and there is no contradictory information from Report 04. Given the higher probability of correct reports (0.75), the initial preference for A based on the more specific and uncontradicted report is maintained.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 184182003,
+        "prompt_tokens": 219,
+        "completion_tokens": 66,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "trial": {
+    "arm": "private",
+    "overlap": null,
+    "topology": "complete",
+    "peer_visible": false,
+    "sampling": false,
+    "id": "7939a1b9ca8e35a9ab29",
+    "block": "80dc528b756a793b",
+    "question": "gsm8k:gsm8k_1293",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "skeptic"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "careful"
+      ]
+    ]
+  },
+  "benchmark": "gsm8k",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": null,
+        "correct": false,
+        "raw_text": "<answer>\n420000\n<one sentence>\nThe company produces and sells 5000 bars/day * $2/bar for 14 days.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 504776692,
+        "prompt_tokens": 151,
+        "completion_tokens": 37,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "65000.0",
+        "correct": false,
+        "raw_text": "65000\nThe company produces 5000 bars per day, so in two weeks (14 days) it will produce 5000 * 14 = 70000 bars, and since each bar sells for $2, the total amount of money received will be 70000 * 2 = 65000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 846920770,
+        "prompt_tokens": 142,
+        "completion_tokens": 65,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "140000.0",
+        "correct": true,
+        "raw_text": "ANSWER: 140000\nREASONING: The company produces 5000 bars per day, sells them for $2 each, and there are 14 days in two weeks. So, the total revenue is 5000 bars/day * $2/bar * 14 days = $140,000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1909682398,
+        "prompt_tokens": 118,
+        "completion_tokens": 63,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "140000.0",
+        "correct": true,
+        "raw_text": "ANSWER: 140000\nREASONING: The company produces 5000 bars per day, and sells each bar for $2. In two weeks (14 days), the company will produce 5000 bars/day * 14 days = 70000 bars. Selling each bar for $2, the company will receive 70000 bars * $2/bar = $140000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1161731746,
+        "prompt_tokens": 187,
+        "completion_tokens": 100,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "65000.0",
+        "correct": false,
+        "raw_text": "65000.0\nThe calculation is based on the daily production of 5000 bars and the selling price of $2 per bar, multiplied by the number of days in two weeks.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 573129488,
+        "prompt_tokens": 180,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "280000.0",
+        "correct": false,
+        "raw_text": "ANSWER: 280000\nREASONING: The company produces 5000 bars per day and sells them for $2 each. Over two weeks (14 days), it produces 5000 bars/day * 14 days = 70000 bars. At $2 per bar, the revenue is 70000 bars * $2/bar = $140000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 2017813911,
+        "prompt_tokens": 156,
+        "completion_tokens": 74,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "140000.0",
+        "correct": true,
+        "raw_text": "ANSWER: 140000.0\nREASONING: The company produces 5000 bars per day and sells them at $2 each, so daily revenue is $10000. Over two weeks (14 days), the total revenue would be $10000 * 14 = $140000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1314340128,
+        "prompt_tokens": 193,
+        "completion_tokens": 80,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "65000.0",
+        "correct": false,
+        "raw_text": "65000.0\nThe answer is plausible because it is calculated by multiplying the daily production of 5000 bars by the number of days in two weeks (14).",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 130879423,
+        "prompt_tokens": 180,
+        "completion_tokens": 35,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "280000.0",
+        "correct": false,
+        "raw_text": "ANSWER: 280000\nREASONING: The company produces 5000 bars per day and sells each for $2, so in one day it earns 5000 * $2 = $10,000. Over two weeks (14 days), it earns 14 * $10,000 = $280,000.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1651703207,
+        "prompt_tokens": 156,
+        "completion_tokens": 67,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}

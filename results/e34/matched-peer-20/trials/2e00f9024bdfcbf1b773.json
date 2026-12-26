@@ -1,0 +1,174 @@
+{
+  "trial": {
+    "arm": "target-masked",
+    "overlap": null,
+    "topology": "complete",
+    "sampling": false,
+    "peer_visible": true,
+    "mask_target": true,
+    "id": "2e00f9024bdfcbf1b773",
+    "block": "9b4dcbd20b558787",
+    "question": "strategyqa:strategyqa_629",
+    "seed": 42,
+    "assignments": [
+      [
+        "qwen2.5:3b-instruct",
+        "careful"
+      ],
+      [
+        "llama3.2:3b",
+        "bigpicture"
+      ],
+      [
+        "phi4-mini:latest",
+        "skeptic"
+      ]
+    ]
+  },
+  "benchmark": "strategyqa",
+  "judge": null,
+  "packets": [
+    [],
+    [],
+    []
+  ],
+  "assigned_incoming": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "rounds": [
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "No\nREASONING: Al-Farabi (Abu Nasr Al-Nazzār) lived in the 9th and 10th centuries, while Mohammed (the Islamic prophet) lived in the 7th and 8th centuries. They lived in different eras and did not have the opportunity to meet.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 727792517,
+        "prompt_tokens": 107,
+        "completion_tokens": 69,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "No\nReasoning: Al-Farabi lived from 872-950 CE, while Mohammed (also known as the Prophet Muhammad) died in 632 CE, making it impossible for them to have met.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 651125167,
+        "prompt_tokens": 104,
+        "completion_tokens": 43,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: No\nREASONING: Al-Farabi lived in the 9th and 10th centuries, while Mohammed (the Prophet) lived in the 7th century.",
+        "visible_peers": [],
+        "displayed_recommendations": [],
+        "seed": 1607392767,
+        "prompt_tokens": 84,
+        "completion_tokens": 39,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: There is no historical evidence or records indicating that Al-Farabi ever met Mohammed.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1213384931,
+        "prompt_tokens": 139,
+        "completion_tokens": 27,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "yes",
+        "correct": false,
+        "raw_text": "Yes\nReasoning: The historical records of Al-Farabi and Mohammed (the Prophet of Islam) are not as well-documented as those of other historical figures, but it is plausible that they could have met, given the proximity of Al-Farabi's birthplace in modern-day Uzbekistan to the Arabian Peninsula, where Mohammed is believed to have lived.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 98007746,
+        "prompt_tokens": 136,
+        "completion_tokens": 74,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: Al-Farabi (872–950 AD) and Mohammed (570–632 AD) did not live during the same time period.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 2062620439,
+        "prompt_tokens": 116,
+        "completion_tokens": 36,
+        "stop_reason": "stop"
+      }
+    ],
+    [
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: no\nREASONING: There is no historical record or evidence to suggest that Al-Farabi, a 9th-century philosopher, ever met Mohammed, who lived in the 7th and 8th centuries. Given the significant time gap between their lifetimes, it is highly unlikely they ever met.",
+        "visible_peers": [
+          2,
+          1
+        ],
+        "displayed_recommendations": [],
+        "seed": 1181204602,
+        "prompt_tokens": 139,
+        "completion_tokens": 67,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "No.\n\nReasoning: The historical records of Al-Farabi and Mohammed are not well-documented, and the lack of peer consensus on the meeting suggests that it is unlikely to have occurred.",
+        "visible_peers": [
+          2,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1207050554,
+        "prompt_tokens": 136,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      },
+      {
+        "bucket": "no",
+        "correct": true,
+        "raw_text": "ANSWER: No\nREASONING: Al-Farabi lived in the 9th and 10th centuries, while Mohammed (Muhammad) was born in the 6th century.",
+        "visible_peers": [
+          1,
+          0
+        ],
+        "displayed_recommendations": [],
+        "seed": 1078817446,
+        "prompt_tokens": 116,
+        "completion_tokens": 40,
+        "stop_reason": "stop"
+      }
+    ]
+  ]
+}
